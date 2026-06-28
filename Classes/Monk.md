@@ -12,9 +12,39 @@ Use this page for Monk class features, Ki, martial arts, and unarmed combat.
 ## Core Abilities
 
 - Dexterity and Wisdom are the Monk's primary abilities.
-- Martial Arts: unarmed strikes deal `1d6` damage (increasing at higher levels) and use Dexterity or Strength. After an Attack action with an unarmed strike or Monk weapon, make one unarmed strike as a Bonus Action.
+- Martial Arts: unarmed strikes and Monk weapons use the Monk's Martial Arts die and may use Dexterity or Strength. After an Attack action with an unarmed strike or Monk weapon, make one unarmed strike as a Bonus Action.
 - Unarmored Defense: while wearing no armour and not using a shield, AC equals 10 + Dexterity modifier + Wisdom modifier.
-- Ki: a pool of Ki points equal to your Monk level, refreshing on a Short or Long Rest. Ki powers are gained through the advancement table.
+- Ki: a pool of Ki points equal to your Monk level, refreshing on a Short or Long Rest. The 2024 rules call this resource Focus; FifEd uses Ki.
+- Ki save DC equals 8 + proficiency bonus + Wisdom modifier.
+- Flurry of Blows: spend 1 Ki to make two unarmed strikes as a Bonus Action.
+- Patient Defense: take Disengage as a Bonus Action, or spend 1 Ki to Disengage and Dodge as the same Bonus Action.
+- Step of the Wind: take Dash as a Bonus Action, or spend 1 Ki to Disengage and Dash as the same Bonus Action and double your jump distance for the turn.
+- Unarmored Movement: while wearing no armour and not using a shield, gain the speed bonus shown in the Core Progression table.
+- Uncanny Metabolism: once per Long Rest when you roll Initiative, regain expended Ki and recover hit points based on your Monk level and Martial Arts die.
+- Slow Fall: use a Reaction to reduce falling damage by 5 times your Monk level.
+
+## Core Progression
+
+These progressions are part of the class engine and are not gained from the random advancement table.
+
+| Monk Level | Martial Arts Die | Ki Points | Unarmored Movement |
+|---:|:---:|---:|---:|
+| 1-4 | d6 | Monk level | +10 ft. |
+| 5 | d8 | Monk level | +10 ft. |
+| 6-9 | d8 | Monk level | +15 ft. |
+| 10 | d8 | Monk level | +20 ft. |
+| 11-13 | d10 | Monk level | +20 ft. |
+| 14-16 | d10 | Monk level | +25 ft. |
+| 17 | d12 | Monk level | +25 ft. |
+| 18-20 | d12 | Monk level | +30 ft. |
+
+## Fixed Core Features
+
+| Level | Feature |
+|---:|---|
+| 5 | Extra Attack: attack twice instead of once when you take the Attack action |
+| 6 | Empowered Strikes: your unarmed strikes can deal Force damage or their normal damage type |
+| 9 | Acrobatic Movement: while unarmored and not using a shield, move along vertical surfaces and across liquids during your turn |
 
 ## Starting Training
 
@@ -31,17 +61,17 @@ If a result lists a track, gain the first feature in that track that the Monk do
 
 | Roll | Result | Limit | Track |
 | ---: | --- | ---: | --- |
-| 2 | Perfect Self | 1 | Perfect Self: when you roll Initiative with 0 Ki points, regain 4 Ki |
-| 3 | Tongue of the Sun and Moon | 1 | Tongue of the Sun and Moon: you can speak with any creature that has a language |
-| 4 | Diamond Soul | 2 | Diamond Soul (proficiency in all saving throws); then Quivering Palm (spend 3 Ki to set lethal vibrations in a creature on a hit; as an Action within 30 days, force a Constitution save or deal 10d10 necrotic damage, half on success) |
-| 5 | Evasion | 2 | Evasion (no damage on successful Dexterity save; half on failure); then Stillness of Mind (Action to end one Charmed or Frightened condition on yourself) |
-| 6 | Ki Strikes | 3 | Flurry of Blows (spend 1 Ki for two Bonus Action unarmed strikes); then Patient Defense (spend 1 Ki to take the Dodge action as a Bonus Action); then Step of the Wind (spend 1 Ki to Dash or Disengage as a Bonus Action) |
+| 2 | Body and Mind | 1 | Body and Mind: increase Dexterity and Wisdom by 4, to a maximum of 25 |
+| 3 | Superior Defense | 1 | Superior Defense: spend 3 Ki at the start of your turn to gain resistance to all damage except Force for 1 minute |
+| 4 | Disciplined Survivor | 1 | Disciplined Survivor: gain proficiency in all saving throws; when you fail a saving throw, spend 1 Ki to reroll it |
+| 5 | Evasion | 2 | Evasion (no damage on successful Dexterity save; half on failure); then Self-Restoration (end Charmed, Frightened, or Poisoned on yourself at the end of your turn) |
+| 6 | Open Hand Technique | 4 | Open Hand Technique (when you hit with Flurry of Blows, choose Addle, Push, or Topple); then Wholeness of Body; then Fleet Step; then Quivering Palm |
 | 7 | Feat (Dex/Wis) | 4 | Gain a feat or ASI; a Dexterity or Wisdom increase from this result can raise to 20 |
-| 8 | Stunning Strike | 3 | Stunning Strike (spend 1 Ki on a hit to force a Constitution save; failure stuns until your next turn); then Purity of Body (immunity to poison damage, poison conditions, and disease); then Empty Body (spend 4 Ki to become Invisible for 1 minute and gain resistance to all damage except Force) |
-| 9 | Deflect Attacks | 2 | Deflect Missiles (reaction to reduce ranged attack damage by 1d10 + Dexterity modifier + Monk level; spend 1 Ki to return it as a ranged attack); then Deflect Energy (extend Deflect to melee magical attacks) |
-| 10 | Feat + Ki Pool | 2 | Gain a feat and +2 maximum Ki; then Timeless Body (you no longer age and cannot be magically aged) |
-| 11 | Feat + Slow Fall | 1 | Gain a feat; also gain Slow Fall (reaction to reduce falling damage by 5 × Monk level) if you don't already have it |
-| 12 | Chosen Discipline | — | Choose any result from this table |
+| 8 | Combat Focus | 3 | Stunning Strike; then Heightened Focus (improve Flurry of Blows, Patient Defense, and Step of the Wind); then Perfect Focus |
+| 9 | Deflect Attacks | 2 | Deflect Attacks; then Deflect Energy |
+| 10 | Mystic Discipline | 2 | Tongue of the Sun and Moon; then Timeless Body |
+| 11 | Feat (any)| 1 | Gain any feat, or ASI for any stat capped at 18 |
+| 12 | Chosen Discipline | - | Choose any result from this table |
 
 ## Level Progression
 
