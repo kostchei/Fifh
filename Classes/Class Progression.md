@@ -63,6 +63,12 @@ The Cleric gains +1 combat bonus on two levels out of every three. The Thief gai
 
 ## Hit Points
 
+### Fighter
+
+From 1st through 10th level, a Fighter gains `1d10` hit points per level, plus Constitution modifier per level. The Constitution modifier contribution is not capped.
+
+After 10th level, a Fighter gains `+3` hit points per level instead of rolling hit dice.
+
 ### Cleric
 
 From 1st through 10th level, a Cleric gains `1d8` hit points per level, plus Constitution modifier per level. The Constitution modifier contribution is capped at `+2` per level.

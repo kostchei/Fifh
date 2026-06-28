@@ -264,6 +264,23 @@
       "id": "fighter",
       "name": "Fighter",
       "source": "Classes/Fighter.md",
+      "base_abilities": [
+        {
+          "id": "attacks_per_round",
+          "name": "Attacks Per Round",
+          "level": 1,
+          "description": "Fighters increase their number of attacks per round as their core class feature."
+        }
+      ],
+      "hit_points": {
+        "levels_1_to_10": {
+          "die": "d10"
+        },
+        "levels_11_plus": {
+          "fixed_per_level": 3,
+          "constitution_applies": false
+        }
+      },
       "saving_throw_affinities": {
         "strong": ["strength", "constitution"],
         "medium": ["dexterity", "charisma"],
@@ -276,6 +293,36 @@
         },
         "rounding": "floor",
         "maximum": 20
+      },
+      "attacks_per_round": [
+        { "range": "1-4", "value": 1 },
+        { "range": "5-10", "value": 2 },
+        { "range": "11-19", "value": 3 },
+        { "range": "20+", "value": 4 }
+      ],
+      "proficiencies": {
+        "weapons": ["simple_weapons", "martial_weapons"],
+        "armor": ["light_armor", "medium_armor", "heavy_armor"],
+        "shields": true
+      },
+      "skill_proficiencies": {
+        "choices": [
+          {
+            "count": 2,
+            "source": "fighter_class_skill_list",
+            "options": [
+              "Acrobatics",
+              "Animal Handling",
+              "Athletics",
+              "History",
+              "Insight",
+              "Intimidation",
+              "Persuasion",
+              "Perception",
+              "Survival"
+            ]
+          }
+        ]
       }
     },
     {
@@ -472,10 +519,8 @@
           {
             "roll": 2,
             "name": "Feat",
-            "max_gains": 4,
-            "stages": ["feat_1", "feat_2", "feat_3", "feat_4"],
-            "effect": "Gain the Ability Score Improvement feat or another feat you qualify for.",
-            "design_note": "Feat is max 4. Rolls 2 and 7 have expected counts 0.53 + 3.17 = 3.70."
+            "effect": "Gain an ASI or feat; ability score increases from this result can raise a score to 18.",
+            "design_note": "Roll 2 is the rare general feat result. Expected count 0.53."
           },
           {
             "roll": 3,
@@ -509,11 +554,9 @@
           },
           {
             "roll": 7,
-            "name": "Feat",
-            "max_gains": 4,
-            "stages": ["feat_1", "feat_2", "feat_3", "feat_4"],
-            "effect": "Gain the Ability Score Improvement feat or another feat you qualify for.",
-            "design_note": "Feat is max 4. Rolls 2 and 7 have expected counts 0.53 + 3.17 = 3.70."
+            "name": "Feat (Wis, Cha)",
+            "effect": "Gain a feat that increases Wisdom or Charisma; that ability can increase to 20.",
+            "design_note": "Roll 7 is the common Cleric-focused feat result. Expected count 3.17."
           },
           {
             "roll": 8,

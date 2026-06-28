@@ -41,11 +41,12 @@ The Cleric `2d6` advancement table uses max counts as proportional targets, then
 |---|---:|---|
 | Domain Spells | 4 | Common track |
 | Domain Feature | 4 | Common track |
-| Feat | 4 | Common track |
+| Feat (Wis, Cha) | - | Common Cleric-focused result |
 | Channel Divinity | 3 | Frequent track |
 | Divine Intervention | 2 | Uncommon track |
 | Blessed Strikes | 2 | Uncommon track |
 | Sear Undead | 1 | Rare single feature |
+| Feat | - | Rare general result |
 | Chosen Blessing | - | Natural 12 choice result |
 
 ## 2d6 Row Assignment
@@ -57,7 +58,7 @@ The Cleric `2d6` advancement table uses max counts as proportional targets, then
 | 4 | 1.58 | Divine Intervention |
 | 5 | 2.11 | Domain Spells |
 | 6 | 2.64 | Channel Divinity |
-| 7 | 3.17 | Feat |
+| 7 | 3.17 | Feat (Wis, Cha) |
 | 8 | 2.64 | Domain Feature |
 | 9 | 2.11 | Blessed Strikes |
 | 10 | 1.58 | Domain Spells |
@@ -70,7 +71,8 @@ The Cleric `2d6` advancement table uses max counts as proportional targets, then
 |---|---|---:|---:|
 | Domain Spells | 5, 10 | 3.69 | 4 |
 | Domain Feature | 8, 11 | 3.70 | 4 |
-| Feat | 2, 7 | 3.70 | 4 |
+| Feat (Wis, Cha) | 7 | 3.17 | - |
+| Feat | 2 | 0.53 | - |
 | Channel Divinity | 6 | 2.64 | 3 |
 | Blessed Strikes | 9 | 2.11 | 2 |
 | Divine Intervention | 4 | 1.58 | 2 |
@@ -81,6 +83,8 @@ The Cleric `2d6` advancement table uses max counts as proportional targets, then
 
 - Roll `12` stays as a choice result because the rarest high roll should feel special.
 - Chosen Blessing can finish an under-filled track.
+- Roll `2` is a general ASI or feat result. Ability score increases from this result can raise any ability score to a maximum of 18.
+- Roll `7` is the Cleric-focused feat result. It must increase Wisdom or Charisma, and can raise that ability score to a maximum of 20.
 - If a rolled track is already complete, the Cleric gains 1 Piety or 1 reputation with their church.
 - The table intentionally avoids using exhausted tracks as automatic extra Feats, because that inflated Feat gains above the intended max.
 

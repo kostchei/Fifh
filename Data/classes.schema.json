@@ -225,6 +225,21 @@
       },
       "additionalProperties": false
     },
+    "levelValue": {
+      "type": "object",
+      "required": ["range", "value"],
+      "properties": {
+        "range": {
+          "type": "string",
+          "pattern": "^[0-9]+(-[0-9]+|\\+)$"
+        },
+        "value": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
     "class": {
       "type": "object",
       "required": ["id", "name", "source", "combat_bonus"],
@@ -256,6 +271,12 @@
         },
         "combat_bonus": {
           "$ref": "#/$defs/combatBonus"
+        },
+        "attacks_per_round": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/levelValue"
+          }
         },
         "spellcasting": {
           "$ref": "#/$defs/spellcasting"
@@ -321,9 +342,15 @@
         },
         "levels_11_plus": {
           "type": "object",
-          "required": ["fixed_per_level"],
           "properties": {
             "fixed_per_level": {
+              "type": "integer"
+            },
+            "die": {
+              "type": "string",
+              "pattern": "^d[0-9]+$"
+            },
+            "constitution_modifier_cap": {
               "type": "integer"
             },
             "constitution_applies": {
@@ -549,6 +576,9 @@
         },
         "source": {
           "type": "string"
+        },
+        "options": {
+          "$ref": "#/$defs/stringList"
         }
       },
       "additionalProperties": false

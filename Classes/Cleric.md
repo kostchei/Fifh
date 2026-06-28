@@ -28,19 +28,19 @@ When a Cleric gains a level, roll `2d6` and gain the result from this table.
 
 If a result lists a track, gain the first feature in that track that the Cleric does not already have. If the Cleric already has every feature in that result, gain 1 Piety or 1 reputation with your church.
 
-| Roll | Advancement Result  | Max | Track Or Effect                                                        |
-| ---: | ------------------- | --: | ---------------------------------------------------------------------- |
-|    2 | Feat                |   4 | Gain the Ability Score Improvement feat or another feat you qualify for |
-|    3 | Sear Undead         |   1 | Sear Undead                                                            |
-|    4 | Divine Intervention |   2 | Divine Intervention, then Greater Divine Intervention                  |
-|    5 | Domain Spells       |   4 | Increase prepared spells: choose one god or domain spell you can cast  |
-|    6 | Channel Divinity    |   3 | Gain another use of Channel Divinity                                   |
-|    7 | Feat                |   4 | Gain the Ability Score Improvement feat or another feat you qualify for |
-|    8 | Domain Feature      |   4 | Choose a domain feature                                                |
-|    9 | Blessed Strikes     |   2 | Blessed Strikes, then Improved Blessed Strikes                         |
-|   10 | Domain Spells       |   4 | Increase prepared spells: choose one god or domain spell you can cast  |
-|   11 | Domain Feature      |   4 | Choose a domain feature                                                |
-|   12 | Chosen Blessing     |   - | Choose any advancement result from this table                          |
+| Roll | Advancement Result  | Limit | Track Or Effect                                                                        |
+| ---: | ------------------- | ----- | -------------------------------------------------------------------------------------- |
+|    2 | Feat                | 4    | Gain an ASI or feat; ability score increases from this result can raise a score to 18. |
+|    3 | Sear Undead         | 1     | Sear Undead                                                                            |
+|    4 | Divine Intervention | 2     | Divine Intervention, then Greater Divine Intervention                                  |
+|    5 | Domain Spells       | 4     | Increase prepared spells: choose one god or domain spell you can cast                  |
+|    6 | Channel Divinity    | 3     | Gain another use of Channel Divinity                                                   |
+|    7 | Feat (Wis, Cha)     | 4    | Gain a feat that increases Wisdom or Charisma; that ability can increase to 20.        |
+|    8 | Domain Feature      | 4     | Choose a domain feature                                                                |
+|    9 | Blessed Strikes     | 2     | Blessed Strikes, then Improved Blessed Strikes                                         |
+|   10 | Domain Spells       | 4     | Increase prepared spells: choose one god or domain spell you can cast                  |
+|   11 | Domain Feature      | 4     | Choose a domain feature                                                                |
+|   12 | Chosen Blessing     | -     | Choose any advancement result from this table                                          |
 
 ## Domains
 
