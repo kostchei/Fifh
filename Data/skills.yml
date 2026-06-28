@@ -1,0 +1,233 @@
+version: 0.1.0
+system: FifEd
+source: Skills/Skill-System.md
+skills:
+  - id: knowledge
+    name: Knowledge
+    specialization_type: domain_and_subdomain
+    source: Skills/Knowledge-Domains.md
+    domains:
+      - id: survival
+        name: Survival
+        subdomains:
+          - id: desert
+            name: Desert
+          - id: temperate
+            name: Temperate
+          - id: arctic
+            name: Arctic
+          - id: jungle
+            name: Jungle
+          - id: alpine
+            name: Alpine
+          - id: underground
+            name: Underground
+          - id: aquatic
+            name: Aquatic
+      - id: nature
+        name: Nature
+        subdomains:
+          - id: beasts
+            name: Beasts
+          - id: plants
+            name: Plants
+          - id: giants
+            name: Giants
+          - id: monstrosities
+            name: Monstrosities
+          - id: humanoids
+            name: Humanoids
+          - id: geology
+            name: Geology
+          - id: metallurgy
+            name: Metallurgy
+          - id: oceanography
+            name: Oceanography
+          - id: oozes
+            name: Oozes
+      - id: arcana
+        name: Arcana
+        subdomains:
+          - id: alchemy
+            name: Alchemy
+            note: transmutation
+          - id: spellcasting
+            name: Spellcasting
+            note: invocation
+          - id: dragons
+            name: Dragons
+          - id: elementals
+            name: Elementals
+          - id: aberrations
+            name: Aberrations
+            note: psionics
+          - id: fey
+            name: Fey
+            note: enchantment
+          - id: undeath
+            name: Undeath
+            note: necromancy
+          - id: constructs
+            name: Constructs
+          - id: illusion
+            name: Illusion
+      - id: religion
+        name: Religion
+        subdomains:
+          - id: human_pantheon
+            name: Human Pantheon
+            note: Life, Light, War, Trickery
+          - id: dwarven_pantheon
+            name: Dwarven Pantheon
+          - id: giant_pantheon
+            name: Giant Pantheon
+            note: Titans
+          - id: celestials
+            name: Celestials
+            note: divination
+          - id: fiends
+            name: Fiends
+            note: conjuration
+          - id: planar_lore
+            name: Planar Lore
+          - id: primordials
+            name: Primordials
+            note: Elemental Pantheon
+          - id: outer_dark
+            name: Outer Dark
+            note: Far Realm, Aboleth, Illithid, etc.
+      - id: languages
+        name: Languages
+        subdomains:
+          - id: giant
+            name: Giant
+          - id: draconic
+            name: Draconic
+          - id: primordial
+            name: Primordial
+          - id: abyssal
+            name: Abyssal
+          - id: orcish
+            name: Orcish
+          - id: elvish
+            name: Elvish
+          - id: dwarvish
+            name: Dwarvish
+  - id: crafting
+    name: Crafting
+    specialization_type: toolkit
+    note: Artisan's Tools are used to pursue a specific craft or trade. Proficiency allows a character to craft specific adventuring gear, weapons, and armor during downtime.
+    subdomains:
+      - id: alchemists_supplies
+        name: Alchemist's Supplies
+      - id: brewers_supplies
+        name: Brewer's Supplies
+      - id: calligraphers_supplies
+        name: Calligrapher's Supplies
+      - id: carpenters_tools
+        name: Carpenter's Tools
+      - id: cartographers_tools
+        name: Cartographer's Tools
+      - id: cobblers_tools
+        name: Cobbler's Tools
+      - id: cooks_utensils
+        name: Cook's Utensils
+      - id: glassblowers_tools
+        name: Glassblower's Tools
+      - id: jewelers_tools
+        name: Jeweler's Tools
+      - id: leatherworkers_tools
+        name: Leatherworker's Tools
+      - id: masons_tools
+        name: Mason's Tools
+      - id: painters_supplies
+        name: Painter's Supplies
+      - id: potters_tools
+        name: Potter's Tools
+      - id: smiths_tools
+        name: Smith's Tools
+      - id: tinkers_tools
+        name: Tinker's Tools
+      - id: weavers_tools
+        name: Weaver's Tools
+      - id: woodcarvers_tools
+        name: Woodcarver's Tools
+  - id: tool_kits
+    name: Tool Kits
+    specialization_type: subdomain
+    subdomains:
+      - id: disguise_kit
+        name: Disguise Kit
+      - id: forgery_kit
+        name: Forgery Kit
+      - id: herbalism_kit
+        name: Herbalism Kit
+        note: Required to craft Potions of Healing and Antitoxin.
+      - id: navigators_tools
+        name: Navigator's Tools
+      - id: poisoners_kit
+        name: Poisoner's Kit
+      - id: thieves_tools
+        name: Thieves' Tools
+  - id: vehicles
+    name: Vehicles
+    specialization_type: subdomain
+    subdomains:
+      - id: land
+        name: Land
+      - id: sea
+        name: Sea
+      - id: river
+        name: River
+  - id: musical_instruments
+    name: Musical Instruments
+    specialization_type: subdomain
+    subdomains:
+      - id: bagpipes
+        name: Bagpipes
+      - id: drum
+        name: Drum
+      - id: dulcimer
+        name: Dulcimer
+      - id: flute
+        name: Flute
+      - id: lute
+        name: Lute
+      - id: horn
+        name: Horn
+      - id: lyre
+        name: Lyre
+      - id: pan_flute
+        name: Pan Flute
+      - id: shawm
+        name: Shawm
+      - id: viol
+        name: Viol
+  - id: games
+    name: Games
+    specialization_type: subdomain
+    subdomains:
+      - id: cards
+        name: Cards
+      - id: dice
+        name: Dice
+      - id: chess
+        name: Chess
+  - id: climb
+    name: Climb
+    specialization_type: none
+  - id: riding
+    name: Riding
+    specialization_type: none
+  - id: swimming
+    name: Swimming
+    specialization_type: none
+  - id: tracking
+    name: Tracking
+    specialization_type: none
+  - id: move_silently
+    name: Move Silently
+    specialization_type: none
+  - id: hide_in_shadows
+    name: Hide In Shadows
+    specialization_type: none

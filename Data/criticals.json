@@ -1,0 +1,120 @@
+{
+  "version": "0.1.0",
+  "system": "FifEd",
+  "source": "Combat/Critical-Hits.md",
+  "tables": [
+    {
+      "id": "weapon_slashing",
+      "name": "Slashing Criticals",
+      "die": "d100",
+      "applies_to": {
+        "damage_types": ["slashing"],
+        "attack_types": ["weapon"]
+      },
+      "results": [
+        {
+          "id": "slash_001",
+          "range": "1-20",
+          "severity": "minor",
+          "title": "Open Cut",
+          "effect": "The target takes the attack's critical damage and suffers a bleeding mark until treated.",
+          "conditions": ["bleeding_mark"],
+          "recovery": "A creature can remove the bleeding mark with a successful Medicine check or magical healing.",
+          "tags": ["bleeding", "injury"]
+        },
+        {
+          "id": "slash_002",
+          "range": "21-50",
+          "severity": "major",
+          "title": "Hampered Limb",
+          "effect": "The target's speed is reduced until the end of its next turn.",
+          "conditions": ["slowed"],
+          "recovery": "The effect ends automatically unless another rule extends it.",
+          "tags": ["mobility", "limb"]
+        },
+        {
+          "id": "slash_003",
+          "range": "51-80",
+          "severity": "severe",
+          "title": "Deep Wound",
+          "effect": "The target takes an additional damage die and has disadvantage on its next physical check.",
+          "conditions": ["wounded"],
+          "recovery": "The check penalty ends after it is applied once.",
+          "tags": ["damage", "injury"]
+        },
+        {
+          "id": "slash_004",
+          "range": "81-95",
+          "severity": "maiming",
+          "title": "Severing Blow",
+          "effect": "The target suffers a lasting injury appropriate to the struck body part.",
+          "conditions": ["lasting_injury"],
+          "recovery": "Requires downtime recovery or magical restoration, as defined in Death And Dying.",
+          "tags": ["maiming", "downtime"]
+        },
+        {
+          "id": "slash_005",
+          "range": "96-100",
+          "severity": "fatal",
+          "title": "Mortal Cut",
+          "effect": "The target is reduced to dying or killed outright if the attack qualifies for instant death.",
+          "conditions": ["dying"],
+          "recovery": "Resolve using Death And Dying.",
+          "tags": ["fatal", "death"]
+        }
+      ]
+    },
+    {
+      "id": "weapon_bludgeoning",
+      "name": "Bludgeoning Criticals",
+      "die": "d100",
+      "applies_to": {
+        "damage_types": ["bludgeoning"],
+        "attack_types": ["weapon"]
+      },
+      "results": [
+        {
+          "id": "bludgeon_001",
+          "range": "1-25",
+          "severity": "minor",
+          "title": "Rattled",
+          "effect": "The target takes the attack's critical damage and cannot take reactions until the start of its next turn.",
+          "conditions": ["rattled"],
+          "recovery": "The effect ends automatically.",
+          "tags": ["reaction"]
+        },
+        {
+          "id": "bludgeon_002",
+          "range": "26-60",
+          "severity": "major",
+          "title": "Knocked Off Balance",
+          "effect": "The target is pushed or knocked prone, chosen by the attacker if the target is no more than one size larger.",
+          "conditions": ["prone"],
+          "recovery": "Normal movement can stand from prone.",
+          "tags": ["forced_movement", "prone"]
+        },
+        {
+          "id": "bludgeon_003",
+          "range": "61-90",
+          "severity": "severe",
+          "title": "Stunning Impact",
+          "effect": "The target is stunned until the end of its next turn.",
+          "conditions": ["stunned"],
+          "recovery": "The effect ends automatically.",
+          "tags": ["stun"]
+        },
+        {
+          "id": "bludgeon_004",
+          "range": "91-100",
+          "severity": "maiming",
+          "title": "Crushed Bone",
+          "effect": "The target suffers a lasting injury and has reduced movement or impaired attacks until restored.",
+          "conditions": ["lasting_injury"],
+          "recovery": "Requires downtime recovery or magical restoration, as defined in Death And Dying.",
+          "tags": ["maiming", "bone"]
+        }
+      ]
+    }
+  ]
+}
+

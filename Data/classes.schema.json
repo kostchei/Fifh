@@ -1,0 +1,644 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/fifed/classes.schema.json",
+  "title": "FifEd Classes",
+  "type": "object",
+  "required": ["version", "system", "level_advancement", "class_abilities", "saving_throws", "classes"],
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "system": {
+      "type": "string",
+      "const": "FifEd"
+    },
+    "source": {
+      "type": "string"
+    },
+    "level_advancement": {
+      "$ref": "#/$defs/levelAdvancement"
+    },
+    "class_abilities": {
+      "$ref": "#/$defs/classAbilities"
+    },
+    "saving_throws": {
+      "$ref": "#/$defs/savingThrows"
+    },
+    "classes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/class"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "levelAdvancement": {
+      "type": "object",
+      "required": ["source_system", "rule", "thresholds"],
+      "properties": {
+        "source_system": {
+          "type": "string"
+        },
+        "source_reference": {
+          "type": "string",
+          "format": "uri"
+        },
+        "rule": {
+          "type": "string"
+        },
+        "thresholds": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/levelThreshold"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "levelThreshold": {
+      "type": "object",
+      "required": ["level", "xp_required", "xp_to_next_level", "proficiency_bonus"],
+      "properties": {
+        "level": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "xp_required": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "xp_to_next_level": {
+          "type": ["integer", "null"],
+          "minimum": 0
+        },
+        "proficiency_bonus": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "classAbilities": {
+      "type": "object",
+      "required": ["base_abilities_rule", "level_up_roll"],
+      "properties": {
+        "base_abilities_rule": {
+          "type": "string"
+        },
+        "level_up_roll": {
+          "$ref": "#/$defs/levelUpAbilityRoll"
+        }
+      },
+      "additionalProperties": false
+    },
+    "levelUpAbilityRoll": {
+      "type": "object",
+      "required": [
+        "timing",
+        "dice",
+        "use",
+        "duplicate_handling",
+        "expected_roll_count_2_to_20",
+        "distribution"
+      ],
+      "properties": {
+        "timing": {
+          "type": "string"
+        },
+        "dice": {
+          "type": "string",
+          "pattern": "^[0-9]+d[0-9]+$"
+        },
+        "use": {
+          "type": "string"
+        },
+        "duplicate_handling": {
+          "type": "string"
+        },
+        "expected_roll_count_2_to_20": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "distribution": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/abilityRollDistribution"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "abilityRollDistribution": {
+      "type": "object",
+      "required": [
+        "sum",
+        "combos",
+        "ways",
+        "probability",
+        "percentage",
+        "expected_count_in_19_rolls"
+      ],
+      "properties": {
+        "sum": {
+          "type": "integer",
+          "minimum": 2
+        },
+        "combos": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^[1-9][0-9]*\\+[1-9][0-9]*$"
+          }
+        },
+        "ways": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "probability": {
+          "type": "string",
+          "pattern": "^[0-9]+/[0-9]+$"
+        },
+        "percentage": {
+          "type": "number",
+          "minimum": 0
+        },
+        "expected_count_in_19_rolls": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "savingThrows": {
+      "type": "object",
+      "required": ["proficiency_application", "level_bonus"],
+      "properties": {
+        "proficiency_application": {
+          "type": "object",
+          "required": ["strong", "medium", "weak"],
+          "properties": {
+            "strong": {
+              "type": "string",
+              "const": "full"
+            },
+            "medium": {
+              "type": "string",
+              "const": "half"
+            },
+            "weak": {
+              "type": "string",
+              "const": "none"
+            },
+            "half_rounding": {
+              "type": "string",
+              "enum": ["down", "up", "nearest"]
+            }
+          },
+          "additionalProperties": false
+        },
+        "level_bonus": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/levelBonus"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "levelBonus": {
+      "type": "object",
+      "required": ["range", "bonus"],
+      "properties": {
+        "range": {
+          "type": "string",
+          "pattern": "^[0-9]+(-[0-9]+|\\+)$"
+        },
+        "bonus": {
+          "type": "integer"
+        }
+      },
+      "additionalProperties": false
+    },
+    "class": {
+      "type": "object",
+      "required": ["id", "name", "source", "combat_bonus"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "name": {
+          "type": "string"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "source": {
+          "type": "string"
+        },
+        "base_abilities": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/baseAbility"
+          }
+        },
+        "hit_points": {
+          "$ref": "#/$defs/hitPoints"
+        },
+        "combat_bonus": {
+          "$ref": "#/$defs/combatBonus"
+        },
+        "spellcasting": {
+          "$ref": "#/$defs/spellcasting"
+        },
+        "domains": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/clericDomain"
+          }
+        },
+        "proficiencies": {
+          "$ref": "#/$defs/proficiencies"
+        },
+        "skill_proficiencies": {
+          "$ref": "#/$defs/skillProficiencies"
+        },
+        "ability_roll_table": {
+          "$ref": "#/$defs/classAbilityRollTable"
+        },
+        "saving_throw_affinities": {
+          "$ref": "#/$defs/saveAffinities"
+        }
+      },
+      "additionalProperties": false
+    },
+    "baseAbility": {
+      "type": "object",
+      "required": ["id", "name", "level"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "name": {
+          "type": "string"
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "hitPoints": {
+      "type": "object",
+      "properties": {
+        "levels_1_to_10": {
+          "type": "object",
+          "required": ["die"],
+          "properties": {
+            "die": {
+              "type": "string",
+              "pattern": "^d[0-9]+$"
+            },
+            "constitution_modifier_cap": {
+              "type": "integer"
+            }
+          },
+          "additionalProperties": false
+        },
+        "levels_11_plus": {
+          "type": "object",
+          "required": ["fixed_per_level"],
+          "properties": {
+            "fixed_per_level": {
+              "type": "integer"
+            },
+            "constitution_applies": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "combatBonus": {
+      "type": "object",
+      "required": ["rate", "rounding", "maximum"],
+      "properties": {
+        "rate": {
+          "type": "object",
+          "required": ["numerator", "denominator"],
+          "properties": {
+            "numerator": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "denominator": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "additionalProperties": false
+        },
+        "rounding": {
+          "type": "string",
+          "enum": ["floor", "ceiling", "nearest"]
+        },
+        "maximum": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "spellcasting": {
+      "type": "object",
+      "properties": {
+        "casting_ability": {
+          "$ref": "#/$defs/ability"
+        },
+        "spell_level_min": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "spell_level_max": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "always_prepared_spells": {
+          "$ref": "#/$defs/stringList"
+        },
+        "spell_progression": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/spellProgression"
+          }
+        },
+        "casting_spells_provokes_attacks_of_opportunity": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "spellProgression": {
+      "type": "object",
+      "required": ["level", "cantrips", "prepared_spells", "slots"],
+      "properties": {
+        "level": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "cantrips": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "prepared_spells": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "slots": {
+          "type": "object",
+          "required": ["1", "2", "3", "4", "5", "6", "7"],
+          "properties": {
+            "1": { "type": "integer", "minimum": 0 },
+            "2": { "type": "integer", "minimum": 0 },
+            "3": { "type": "integer", "minimum": 0 },
+            "4": { "type": "integer", "minimum": 0 },
+            "5": { "type": "integer", "minimum": 0 },
+            "6": { "type": "integer", "minimum": 0 },
+            "7": { "type": "integer", "minimum": 0 }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "clericDomain": {
+      "type": "object",
+      "required": ["id", "name", "alignment_options", "domain_spells", "features"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "name": {
+          "type": "string"
+        },
+        "alignment_options": {
+          "$ref": "#/$defs/stringList"
+        },
+        "domain_spells": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/domainSpellTier"
+          }
+        },
+        "features": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/domainFeature"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "domainSpellTier": {
+      "type": "object",
+      "required": ["spell_level", "spells"],
+      "properties": {
+        "spell_level": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "spells": {
+          "$ref": "#/$defs/stringList"
+        }
+      },
+      "additionalProperties": false
+    },
+    "domainFeature": {
+      "type": "object",
+      "required": ["id", "name", "summary"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "name": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "proficiencies": {
+      "type": "object",
+      "properties": {
+        "weapons": {
+          "$ref": "#/$defs/stringList"
+        },
+        "armor": {
+          "$ref": "#/$defs/stringList"
+        },
+        "shields": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "skillProficiencies": {
+      "type": "object",
+      "properties": {
+        "fixed": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/skillProficiency"
+          }
+        },
+        "choices": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/skillChoice"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "skillProficiency": {
+      "type": "object",
+      "required": ["skill"],
+      "properties": {
+        "skill": {
+          "type": "string"
+        },
+        "domain": {
+          "type": "string"
+        },
+        "specialization": {
+          "type": "string"
+        },
+        "specialization_choice": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "skillChoice": {
+      "type": "object",
+      "required": ["count", "source"],
+      "properties": {
+        "count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "source": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "classAbilityRollTable": {
+      "type": "object",
+      "required": ["dice", "duplicate_rule", "results"],
+      "properties": {
+        "dice": {
+          "type": "string",
+          "pattern": "^[0-9]+d[0-9]+$"
+        },
+        "duplicate_rule": {
+          "type": "string"
+        },
+        "results": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/classAbilityRollResult"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "classAbilityRollResult": {
+      "type": "object",
+      "required": ["roll", "name"],
+      "properties": {
+        "roll": {
+          "type": "integer",
+          "minimum": 2
+        },
+        "name": {
+          "type": "string"
+        },
+        "max_gains": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "stages": {
+          "$ref": "#/$defs/stringList"
+        },
+        "effect": {
+          "type": "string"
+        },
+        "design_note": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "saveAffinities": {
+      "type": "object",
+      "required": ["strong", "medium", "weak"],
+      "properties": {
+        "strong": {
+          "$ref": "#/$defs/abilityList"
+        },
+        "medium": {
+          "$ref": "#/$defs/abilityList"
+        },
+        "weak": {
+          "$ref": "#/$defs/abilityList"
+        }
+      },
+      "additionalProperties": false
+    },
+    "abilityList": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ability"
+      }
+    },
+    "ability": {
+      "type": "string",
+      "enum": [
+        "strength",
+        "dexterity",
+        "constitution",
+        "intelligence",
+        "wisdom",
+        "charisma"
+      ]
+    },
+    "stringList": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

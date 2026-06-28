@@ -1,0 +1,830 @@
+version: 0.1.0
+system: FifEd
+source: Classes/Class Progression.md
+level_advancement:
+  source_system: D&D 2024
+  source_reference: https://roll20.net/compendium/dnd5e/Rules%3ALevel%20Advancement
+  rule: Total XP equal to or greater than a level threshold advances the character to that level.
+  thresholds:
+    - level: 1
+      xp_required: 0
+      xp_to_next_level: 300
+      proficiency_bonus: 2
+    - level: 2
+      xp_required: 300
+      xp_to_next_level: 600
+      proficiency_bonus: 2
+    - level: 3
+      xp_required: 900
+      xp_to_next_level: 1800
+      proficiency_bonus: 2
+    - level: 4
+      xp_required: 2700
+      xp_to_next_level: 3800
+      proficiency_bonus: 2
+    - level: 5
+      xp_required: 6500
+      xp_to_next_level: 7500
+      proficiency_bonus: 3
+    - level: 6
+      xp_required: 14000
+      xp_to_next_level: 9000
+      proficiency_bonus: 3
+    - level: 7
+      xp_required: 23000
+      xp_to_next_level: 11000
+      proficiency_bonus: 3
+    - level: 8
+      xp_required: 34000
+      xp_to_next_level: 14000
+      proficiency_bonus: 3
+    - level: 9
+      xp_required: 48000
+      xp_to_next_level: 16000
+      proficiency_bonus: 4
+    - level: 10
+      xp_required: 64000
+      xp_to_next_level: 21000
+      proficiency_bonus: 4
+    - level: 11
+      xp_required: 85000
+      xp_to_next_level: 15000
+      proficiency_bonus: 4
+    - level: 12
+      xp_required: 100000
+      xp_to_next_level: 20000
+      proficiency_bonus: 4
+    - level: 13
+      xp_required: 120000
+      xp_to_next_level: 20000
+      proficiency_bonus: 5
+    - level: 14
+      xp_required: 140000
+      xp_to_next_level: 25000
+      proficiency_bonus: 5
+    - level: 15
+      xp_required: 165000
+      xp_to_next_level: 30000
+      proficiency_bonus: 5
+    - level: 16
+      xp_required: 195000
+      xp_to_next_level: 30000
+      proficiency_bonus: 5
+    - level: 17
+      xp_required: 225000
+      xp_to_next_level: 40000
+      proficiency_bonus: 6
+    - level: 18
+      xp_required: 265000
+      xp_to_next_level: 40000
+      proficiency_bonus: 6
+    - level: 19
+      xp_required: 305000
+      xp_to_next_level: 50000
+      proficiency_bonus: 6
+    - level: 20
+      xp_required: 355000
+      xp_to_next_level:
+      proficiency_bonus: 6
+class_abilities:
+  base_abilities_rule: Each class starts with its class-specific base abilities.
+  level_up_roll:
+    timing: each_level_gained
+    dice: 2d6
+    use: Roll on the class's ability table and gain the indicated ability.
+    duplicate_handling: class_specific
+    expected_roll_count_2_to_20: 19
+    distribution:
+      - sum: 2
+        combos:
+          - 1+1
+        ways: 1
+        probability: 1/36
+        percentage: 2.78
+        expected_count_in_19_rolls: 0.53
+      - sum: 3
+        combos:
+          - 1+2
+          - 2+1
+        ways: 2
+        probability: 2/36
+        percentage: 5.56
+        expected_count_in_19_rolls: 1.06
+      - sum: 4
+        combos:
+          - 1+3
+          - 3+1
+          - 2+2
+        ways: 3
+        probability: 3/36
+        percentage: 8.33
+        expected_count_in_19_rolls: 1.58
+      - sum: 5
+        combos:
+          - 1+4
+          - 4+1
+          - 2+3
+          - 3+2
+        ways: 4
+        probability: 4/36
+        percentage: 11.11
+        expected_count_in_19_rolls: 2.11
+      - sum: 6
+        combos:
+          - 1+5
+          - 5+1
+          - 2+4
+          - 4+2
+          - 3+3
+        ways: 5
+        probability: 5/36
+        percentage: 13.89
+        expected_count_in_19_rolls: 2.64
+      - sum: 7
+        combos:
+          - 1+6
+          - 6+1
+          - 2+5
+          - 5+2
+          - 3+4
+          - 4+3
+        ways: 6
+        probability: 6/36
+        percentage: 16.67
+        expected_count_in_19_rolls: 3.17
+      - sum: 8
+        combos:
+          - 2+6
+          - 6+2
+          - 3+5
+          - 5+3
+          - 4+4
+        ways: 5
+        probability: 5/36
+        percentage: 13.89
+        expected_count_in_19_rolls: 2.64
+      - sum: 9
+        combos:
+          - 3+6
+          - 6+3
+          - 4+5
+          - 5+4
+        ways: 4
+        probability: 4/36
+        percentage: 11.11
+        expected_count_in_19_rolls: 2.11
+      - sum: 10
+        combos:
+          - 4+6
+          - 6+4
+          - 5+5
+        ways: 3
+        probability: 3/36
+        percentage: 8.33
+        expected_count_in_19_rolls: 1.58
+      - sum: 11
+        combos:
+          - 5+6
+          - 6+5
+        ways: 2
+        probability: 2/36
+        percentage: 5.56
+        expected_count_in_19_rolls: 1.06
+      - sum: 12
+        combos:
+          - 6+6
+        ways: 1
+        probability: 1/36
+        percentage: 2.78
+        expected_count_in_19_rolls: 0.53
+saving_throws:
+  proficiency_application:
+    strong: full
+    medium: half
+    weak: none
+    half_rounding: down
+  level_bonus:
+    - range: 1-4
+      bonus: 0
+    - range: 5-9
+      bonus: 1
+    - range: 10-14
+      bonus: 2
+    - range: 15-19
+      bonus: 3
+    - range: 20+
+      bonus: 4
+classes:
+  - id: fighter
+    name: Fighter
+    source: Classes/Fighter.md
+    saving_throw_affinities:
+      strong:
+        - strength
+        - constitution
+      medium:
+        - dexterity
+        - charisma
+      weak:
+        - intelligence
+        - wisdom
+    combat_bonus:
+      rate:
+        numerator: 1
+        denominator: 1
+      rounding: floor
+      maximum: 20
+  - id: cleric
+    name: Cleric
+    source: Classes/Cleric.md
+    base_abilities:
+      - id: wisdom_spellcasting
+        name: Wisdom Spellcasting
+        level: 1
+        description: Wisdom is the Cleric spellcasting ability.
+      - id: cleric_spell_levels
+        name: Cleric Spell Levels
+        level: 1
+        description: Clerics can cast spells from 1st through 7th level.
+      - id: turn_undead
+        name: Turn Undead
+        level: 1
+        description: Clerics gain Turn Undead as a Channel Divinity ability from 1st level.
+      - id: bludgeoning_weapons
+        name: Bludgeoning Weapons
+        level: 1
+        description: Clerics are proficient with bludgeoning weapons.
+      - id: armor_and_shields
+        name: Armour And Shields
+        level: 1
+        description: Clerics are proficient with all armour and shields.
+      - id: religion_training
+        name: Religion Training
+        level: 1
+        description: Clerics gain Knowledge Religion with one specialisation.
+      - id: class_skill
+        name: Class Skill
+        level: 1
+        description: Clerics gain one additional skill from their class skill list.
+    hit_points:
+      levels_1_to_10:
+        die: d8
+        constitution_modifier_cap: 2
+      levels_11_plus:
+        fixed_per_level: 2
+        constitution_applies: false
+    combat_bonus:
+      rate:
+        numerator: 2
+        denominator: 3
+      rounding: floor
+      maximum: 13
+    spellcasting:
+      casting_ability: wisdom
+      spell_level_min: 1
+      spell_level_max: 7
+      spell_progression:
+        - level: 1
+          cantrips: 3
+          prepared_spells: 4
+          slots:
+            "1": 2
+            "2": 0
+            "3": 0
+            "4": 0
+            "5": 0
+            "6": 0
+            "7": 0
+        - level: 2
+          cantrips: 3
+          prepared_spells: 5
+          slots:
+            "1": 3
+            "2": 0
+            "3": 0
+            "4": 0
+            "5": 0
+            "6": 0
+            "7": 0
+        - level: 3
+          cantrips: 3
+          prepared_spells: 6
+          slots:
+            "1": 4
+            "2": 2
+            "3": 0
+            "4": 0
+            "5": 0
+            "6": 0
+            "7": 0
+        - level: 4
+          cantrips: 4
+          prepared_spells: 7
+          slots:
+            "1": 4
+            "2": 3
+            "3": 0
+            "4": 0
+            "5": 0
+            "6": 0
+            "7": 0
+        - level: 5
+          cantrips: 4
+          prepared_spells: 9
+          slots:
+            "1": 4
+            "2": 3
+            "3": 2
+            "4": 0
+            "5": 0
+            "6": 0
+            "7": 0
+        - level: 6
+          cantrips: 4
+          prepared_spells: 10
+          slots:
+            "1": 4
+            "2": 3
+            "3": 3
+            "4": 0
+            "5": 0
+            "6": 0
+            "7": 0
+        - level: 7
+          cantrips: 4
+          prepared_spells: 11
+          slots:
+            "1": 4
+            "2": 3
+            "3": 3
+            "4": 1
+            "5": 0
+            "6": 0
+            "7": 0
+        - level: 8
+          cantrips: 4
+          prepared_spells: 12
+          slots:
+            "1": 4
+            "2": 3
+            "3": 3
+            "4": 2
+            "5": 0
+            "6": 0
+            "7": 0
+        - level: 9
+          cantrips: 4
+          prepared_spells: 14
+          slots:
+            "1": 4
+            "2": 3
+            "3": 3
+            "4": 3
+            "5": 1
+            "6": 0
+            "7": 0
+        - level: 10
+          cantrips: 5
+          prepared_spells: 15
+          slots:
+            "1": 4
+            "2": 3
+            "3": 3
+            "4": 3
+            "5": 2
+            "6": 0
+            "7": 0
+        - level: 11
+          cantrips: 5
+          prepared_spells: 16
+          slots:
+            "1": 4
+            "2": 3
+            "3": 3
+            "4": 3
+            "5": 2
+            "6": 1
+            "7": 0
+        - level: 12
+          cantrips: 5
+          prepared_spells: 16
+          slots:
+            "1": 4
+            "2": 3
+            "3": 3
+            "4": 3
+            "5": 2
+            "6": 1
+            "7": 0
+        - level: 13
+          cantrips: 5
+          prepared_spells: 17
+          slots:
+            "1": 4
+            "2": 3
+            "3": 3
+            "4": 3
+            "5": 2
+            "6": 1
+            "7": 1
+        - level: 14
+          cantrips: 5
+          prepared_spells: 17
+          slots:
+            "1": 4
+            "2": 3
+            "3": 3
+            "4": 3
+            "5": 2
+            "6": 1
+            "7": 1
+        - level: 15
+          cantrips: 5
+          prepared_spells: 18
+          slots:
+            "1": 4
+            "2": 3
+            "3": 3
+            "4": 3
+            "5": 2
+            "6": 1
+            "7": 1
+        - level: 16
+          cantrips: 5
+          prepared_spells: 18
+          slots:
+            "1": 4
+            "2": 3
+            "3": 3
+            "4": 3
+            "5": 2
+            "6": 1
+            "7": 1
+        - level: 17
+          cantrips: 5
+          prepared_spells: 19
+          slots:
+            "1": 4
+            "2": 3
+            "3": 3
+            "4": 3
+            "5": 2
+            "6": 1
+            "7": 1
+        - level: 18
+          cantrips: 5
+          prepared_spells: 20
+          slots:
+            "1": 4
+            "2": 3
+            "3": 3
+            "4": 3
+            "5": 3
+            "6": 1
+            "7": 1
+        - level: 19
+          cantrips: 5
+          prepared_spells: 21
+          slots:
+            "1": 4
+            "2": 3
+            "3": 3
+            "4": 3
+            "5": 3
+            "6": 2
+            "7": 1
+        - level: 20
+          cantrips: 5
+          prepared_spells: 22
+          slots:
+            "1": 4
+            "2": 3
+            "3": 3
+            "4": 3
+            "5": 3
+            "6": 2
+            "7": 2
+    domains:
+      - id: life
+        name: Life
+        alignment_options:
+          - law
+          - neutral
+        domain_spells:
+          - spell_level: 1
+            spells:
+              - Bless
+              - Cure Wounds
+          - spell_level: 2
+            spells:
+              - Aid
+              - Lesser Restoration
+          - spell_level: 3
+            spells:
+              - Mass Healing Word
+              - Revivify
+          - spell_level: 4
+            spells:
+              - Aura of Life
+              - Death Ward
+          - spell_level: 5
+            spells:
+              - Greater Restoration
+              - Mass Cure Wounds
+        features:
+          - id: disciple_of_life
+            name: Disciple of Life
+            summary: Healing spells cast with spell slots restore extra hit points.
+          - id: preserve_life
+            name: Preserve Life
+            summary: Channel Divinity that restores a pool of hit points to Bloodied creatures.
+          - id: blessed_healer
+            name: Blessed Healer
+            summary: Healing others with a spell slot also heals you.
+          - id: supreme_healing
+            name: Supreme Healing
+            summary: Healing dice from spells or Channel Divinity use their maximum value.
+      - id: light
+        name: Light
+        alignment_options:
+          - law
+        domain_spells:
+          - spell_level: 1
+            spells:
+              - Burning Hands
+              - Faerie Fire
+          - spell_level: 2
+            spells:
+              - Scorching Ray
+              - See Invisibility
+          - spell_level: 3
+            spells:
+              - Daylight
+              - Fireball
+          - spell_level: 4
+            spells:
+              - Arcane Eye
+              - Wall of Fire
+          - spell_level: 5
+            spells:
+              - Flame Strike
+              - Scrying
+        features:
+          - id: radiance_of_the_dawn
+            name: Radiance of the Dawn
+            summary: Channel Divinity that dispels magical darkness and damages chosen creatures nearby.
+          - id: warding_flare
+            name: Warding Flare
+            summary: Reaction that imposes disadvantage on an attack roll.
+          - id: improved_warding_flare
+            name: Improved Warding Flare
+            summary: Warding Flare refreshes on a Short or Long Rest and can grant temporary hit points.
+          - id: corona_of_light
+            name: Corona of Light
+            summary: Aura of sunlight that makes enemies weaker against fire and radiant effects.
+      - id: trickery
+        name: Trickery
+        alignment_options:
+          - neutral
+          - chaos
+        domain_spells:
+          - spell_level: 1
+            spells:
+              - Charm Person
+              - Disguise Self
+          - spell_level: 2
+            spells:
+              - Invisibility
+              - Pass without Trace
+          - spell_level: 3
+            spells:
+              - Hypnotic Pattern
+              - Nondetection
+          - spell_level: 4
+            spells:
+              - Confusion
+              - Dimension Door
+          - spell_level: 5
+            spells:
+              - Dominate Person
+              - Modify Memory
+        features:
+          - id: blessing_of_the_trickster
+            name: Blessing of the Trickster
+            summary: Grants advantage on Dexterity (Stealth) checks to you or an ally.
+          - id: invoke_duplicity
+            name: Invoke Duplicity
+            summary: Channel Divinity that creates an illusory duplicate you can cast through and use to distract enemies.
+          - id: tricksters_transposition
+            name: Trickster's Transposition
+            summary: Lets you swap places with your Invoke Duplicity illusion.
+          - id: improved_duplicity
+            name: Improved Duplicity
+            summary: Improves the illusion's distraction and healing utility.
+      - id: war
+        name: War
+        alignment_options:
+          - chaos
+        domain_spells:
+          - spell_level: 1
+            spells:
+              - Guiding Bolt
+              - Shield of Faith
+          - spell_level: 2
+            spells:
+              - Magic Weapon
+              - Spiritual Weapon
+          - spell_level: 3
+            spells:
+              - Crusader's Mantle
+              - Spirit Guardians
+          - spell_level: 4
+            spells:
+              - Fire Shield
+              - Freedom of Movement
+          - spell_level: 5
+            spells:
+              - Hold Monster
+              - Steel Wind Strike
+        features:
+          - id: guided_strike
+            name: Guided Strike
+            summary: Channel Divinity that adds a large bonus to a missed attack roll.
+          - id: war_priest
+            name: War Priest
+            summary: Bonus action weapon or unarmed attack a limited number of times per rest.
+          - id: war_gods_blessing
+            name: War God's Blessing
+            summary: Spend Channel Divinity to cast Shield of Faith or Spiritual Weapon without a spell slot or concentration.
+          - id: avatar_of_battle
+            name: Avatar of Battle
+            summary: Grants resistance to bludgeoning, piercing, and slashing damage.
+    proficiencies:
+      weapons:
+        - bludgeoning_weapons
+      armor:
+        - all_armor
+      shields: true
+    skill_proficiencies:
+      fixed:
+        - skill: knowledge
+          domain: religion
+          specialization_choice: true
+      choices:
+        - count: 1
+          source: cleric_class_skill_list
+    ability_roll_table:
+      dice: 2d6
+      duplicate_rule: Gain the first listed stage the Cleric does not already have. If all stages or effects are already known, gain 1 Piety or 1 reputation with your church.
+      results:
+        - roll: 2
+          name: Feat
+          max_gains: 4
+          stages:
+            - feat_1
+            - feat_2
+            - feat_3
+            - feat_4
+          effect: Gain the Ability Score Improvement feat or another feat you qualify for.
+          design_note: Feat is max 4. Rolls 2 and 7 have expected counts 0.53 + 3.17 = 3.70.
+        - roll: 3
+          name: Sear Undead
+          max_gains: 1
+          stages:
+            - sear_undead
+          design_note: Sear Undead is max 1. Roll 3 has expected count 1.06.
+        - roll: 4
+          name: Divine Intervention
+          max_gains: 2
+          stages:
+            - divine_intervention
+            - greater_divine_intervention
+          design_note: Divine Intervention is max 2. Roll 4 has expected count 1.58.
+        - roll: 5
+          name: Domain Spells
+          max_gains: 4
+          stages:
+            - domain_spell_1
+            - domain_spell_2
+            - domain_spell_3
+            - domain_spell_4
+          effect: Increase prepared spells. Choose one spell from the spell list of your god or domain that you are high enough level to cast; you always have that spell prepared.
+          design_note: Domain Spells is max 4. Rolls 5 and 10 have expected counts 2.11 + 1.58 = 3.69.
+        - roll: 6
+          name: Channel Divinity
+          max_gains: 3
+          stages:
+            - extra_channel_divinity_use_1
+            - extra_channel_divinity_use_2
+            - extra_channel_divinity_use_3
+          effect: Gain another use of Channel Divinity.
+          design_note: Channel Divinity is max 3. Roll 6 has expected count 2.64.
+        - roll: 7
+          name: Feat
+          max_gains: 4
+          stages:
+            - feat_1
+            - feat_2
+            - feat_3
+            - feat_4
+          effect: Gain the Ability Score Improvement feat or another feat you qualify for.
+          design_note: Feat is max 4. Rolls 2 and 7 have expected counts 0.53 + 3.17 = 3.70.
+        - roll: 8
+          name: Domain Feature
+          max_gains: 4
+          stages:
+            - domain_feature_1
+            - domain_feature_2
+            - domain_feature_3
+            - domain_feature_4
+          design_note: Domain Feature is max 4. Rolls 8 and 11 have expected counts 2.64 + 1.06 = 3.70.
+        - roll: 9
+          name: Blessed Strikes
+          max_gains: 2
+          stages:
+            - blessed_strikes
+            - improved_blessed_strikes
+          design_note: Blessed Strikes is max 2. Roll 9 has expected count 2.11.
+        - roll: 10
+          name: Domain Spells
+          max_gains: 4
+          stages:
+            - domain_spell_1
+            - domain_spell_2
+            - domain_spell_3
+            - domain_spell_4
+          effect: Increase prepared spells. Choose one spell from the spell list of your god or domain that you are high enough level to cast; you always have that spell prepared.
+          design_note: Domain Spells is max 4. Rolls 5 and 10 have expected counts 2.11 + 1.58 = 3.69.
+        - roll: 11
+          name: Domain Feature
+          max_gains: 4
+          stages:
+            - domain_feature_1
+            - domain_feature_2
+            - domain_feature_3
+            - domain_feature_4
+          design_note: Domain Feature is max 4. Rolls 8 and 11 have expected counts 2.64 + 1.06 = 3.70.
+        - roll: 12
+          name: Chosen Blessing
+          max_gains: 1
+          effect: Choose any advancement result from this table.
+          design_note: Player-directed result. Roll 12 has expected count 0.53.
+    saving_throw_affinities:
+      strong:
+        - wisdom
+        - charisma
+      medium:
+        - strength
+        - constitution
+      weak:
+        - intelligence
+        - dexterity
+  - id: thief
+    name: Thief
+    aliases:
+      - Rogue
+    source: Classes/Thief.md
+    saving_throw_affinities:
+      strong:
+        - dexterity
+        - intelligence
+      medium:
+        - constitution
+        - strength
+      weak:
+        - wisdom
+        - charisma
+    combat_bonus:
+      rate:
+        numerator: 1
+        denominator: 2
+      rounding: floor
+      maximum: 10
+  - id: magic_user
+    name: Magic-User
+    source: Classes/Magic-User.md
+    hit_points:
+      levels_1_to_10:
+        die: d4
+        constitution_modifier_cap: 2
+      levels_11_plus:
+        fixed_per_level: 1
+        constitution_applies: false
+    combat_bonus:
+      rate:
+        numerator: 1
+        denominator: 3
+      rounding: floor
+      maximum: 7
+    spellcasting:
+      casting_spells_provokes_attacks_of_opportunity: true
+    saving_throw_affinities:
+      strong:
+        - intelligence
+        - wisdom
+      medium:
+        - constitution
+        - charisma
+      weak:
+        - strength
+        - dexterity

@@ -1,0 +1,84 @@
+# FifEd — MkDocs site config
+#
+# This file lives in .mkdocs/ (hidden from Obsidian AND from MkDocs' own page
+# scan) so that the vault ROOT can be the docs source. What you write in
+# Obsidian is exactly what gets published. Build output is written outside the
+# vault (D:\Code\FifEd-Wiki-site) so Obsidian never sees it.
+#
+# Run from the vault root:
+#   mkdocs serve -f .mkdocs/mkdocs.yml      # live preview at http://127.0.0.1:8000
+#   mkdocs build -f .mkdocs/mkdocs.yml      # one-off build
+#   mkdocs gh-deploy -f .mkdocs/mkdocs.yml  # publish to GitHub Pages
+
+site_name: FifEd
+site_description: FifEd homebrew tabletop rules
+docs_dir: ..
+site_dir: ../../FifEd-Wiki-site
+use_directory_urls: true
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: slate
+      primary: deep purple
+      accent: purple
+      toggle:
+        icon: material/weather-night
+        name: Switch to light mode
+    - scheme: default
+      primary: deep purple
+      accent: purple
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to dark mode
+
+plugins:
+  - search
+  # Converts Obsidian [[wikilinks]] (and [[link|alias]]) into working relative links.
+  - roamlinks
+  # Converts Obsidian > [!note] callouts into Material admonitions.
+  - callouts
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.tabbed:
+      alternate_style: true
+
+# ── Public / DM firewall ──────────────────────────────────────────────────
+# Everything listed here is structurally incapable of being published.
+# Put secrets in DM/ and they stay private. Infrastructure (templates, raw
+# data) and the dev README are also kept out of the public site.
+# Patterns are relative to docs_dir (the vault root).
+exclude_docs: |
+  .trash/
+  DM/
+  Templates/
+  Data/
+  README.md
+  *.sql
+  *.json
+  *.yml
+  *.yaml
+
+# Suppress "page exists but not in nav" warning for the home page anchor.
+not_in_nav: |
+  /index.md
