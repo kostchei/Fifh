@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FifEd — Fantasy RPG Ruleset</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="mobile-bar">
+    <span class="brand">FifEd</span>
+    <button class="menu-btn" id="menuToggle" type="button">Menu</button>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="content">
+      <header class="page-header">
+        <div class="chapter-label">Working Draft 0.5 &mdash; Player's Rulebook</div>
+        <h1>FifEd Fantasy RPG Ruleset</h1>
+        <p class="lead">
+          An old-school fantasy ruleset calibrated to Shadowdark and AD&amp;D 1st/2nd Edition power and mortality,
+          organized into six modular HTML chapters.
+        </p>
+      </header>
+
+      <section class="rule-section" id="chapters">
+        <div class="section-head">
+          <h2>Rulebook Chapters</h2>
+        </div>
+
+        <div class="card-grid">
+          <a class="card" href="character-creation.html">
+            <h3>1. Character Creation</h3>
+            <p>Abilities, races, classes, alignment, hit points, establishing characters, languages, money, age/height/weight, and equipping.</p>
+          </a>
+          <a class="card" href="equipment.html">
+            <h3>2. Equipment</h3>
+            <p>Armor, weapons, weapon damage types, and magic item identification &amp; attunement.</p>
+          </a>
+          <a class="card" href="magic.html">
+            <h3>3. Magic &amp; Spellcasting</h3>
+            <p>Character spells, spell tables, spell explanations, casting traditions, and spellcasting mechanics.</p>
+          </a>
+          <a class="card" href="adventure.html">
+            <h3>4. The Adventure &amp; Exploration</h3>
+            <p>Encumbrance, movement, light, infravision, ultravision, stealth, surprise, traps, and mapping.</p>
+          </a>
+          <a class="card" href="combat.html">
+            <h3>5. Combat, Health &amp; Hazards</h3>
+            <p>Initiative, combat procedures, damage, critical hits, healing, death &amp; dying, and poison.</p>
+          </a>
+          <a class="card" href="social-advancement.html">
+            <h3>6. Social, Retainers &amp; Advancement</h3>
+            <p>Communication, negotiation, obedience, morale, organization, and experience &amp; leveling.</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="rule-section" id="core-resolution">
+        <div class="section-head">
+          <h2>Core Resolution &amp; Action Economy</h2>
+          <span class="badge badge-draft">Confirmed Draft</span>
+        </div>
+
+        <ul>
+          <li>
+            <strong>Shadowdark / AD&amp;D 1e&ndash;2e Power Calibration:</strong> Active class abilities
+            (<em>Kiai, Ki Frenzy, Battle Fury, Lay on Hands, Battle Chant</em>) use strict <strong>daily limits</strong>
+            (typically <strong>1/day</strong> at 1st level, +1/day every 4&ndash;5 levels) or <strong>Shadowdark roll-to-use</strong>
+            (works until a failed check locks it until a full night's rest), never Short-Rest loops. Specialized traditions
+            carry binding <strong>Codes, Honor, or Taboos</strong> whose violation revokes supernatural powers until atonement.
+          </li>
+          <li>
+            <strong>Standard Resolution:</strong> All attacks, ability checks, skill rolls, roll-to-cast checks, and saving
+            throws roll <code>1d20 + modifiers</code> against a target Armor Class (AC) or Difficulty Class (DC).
+          </li>
+          <li>
+            <strong>Stat to Hit Only (No Stat-to-Damage):</strong> Ability modifiers (STR/DEX) apply to attack rolls only,
+            never to damage rolls. Damage is rolled as the straight weapon or unarmed die; extra damage comes strictly from
+            class features (such as Fighter <em>Weapon Mastery</em>, Monk <em>+1/2 level</em> weapon damage, and Thief
+            <em>Backstab</em> multipliers) and magic items.
+          </li>
+          <li>
+            <strong>No Bonus Actions:</strong> The Bonus Action mechanic does not exist. Abilities, off-hand attacks, class
+            features, and spells that traditionally use a Bonus Action are folded into Movement, integrated into your standard
+            Action, triggered on a hit, or handled as a Reaction.
+          </li>
+          <li>
+            <strong>Difficulty Benchmarks:</strong> Easy <strong>DC 9</strong>, Normal <strong>DC 12</strong>,
+            Hard <strong>DC 15</strong>, Extreme <strong>DC 18</strong>. Prolonged arcane research uses
+            <code>DC = 5 &times; spell level</code>.
+          </li>
+        </ul>
+      </section>
+
+      <section class="rule-section" id="proficiency-tiers">
+        <div class="section-head">
+          <h2>Unified Proficiency &amp; Master Skill List</h2>
+          <span class="badge badge-draft">Confirmed Draft</span>
+        </div>
+
+        <p>
+          Class combat accuracy, roll-to-cast bonuses, and trained skills share four diminishing-bracket progression tracks
+          with hard caps:
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tier</th>
+                <th>Bracket 1 (Lv 1&ndash;10)</th>
+                <th>Bracket 2 (Lv 11&ndash;20)</th>
+                <th>Bracket 3 (Lv 21+)</th>
+                <th>Hard Cap</th>
+                <th>Primary Applications</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Specialised</strong></td>
+                <td>+1 / lv</td>
+                <td>+2/3 / lv</td>
+                <td>+1/2 / lv</td>
+                <td><strong>+20</strong> (Lv 26)</td>
+                <td>Fighter, Barbarian &amp; Duelist Combat; Cavalier &amp; Paladin (Weapons of Choice); Magic-User &amp; Specialist Wizard Spellcasting</td>
+              </tr>
+              <tr>
+                <td><strong>Expert</strong></td>
+                <td>+2/3 / lv</td>
+                <td>+1/2 / lv</td>
+                <td>+1/3 / lv</td>
+                <td><strong>+15</strong> (Lv 29)</td>
+                <td>Cleric &amp; Druid Combat &amp; Spellcasting; Ranger, Monk, Bandit &amp; Cavalier/Paladin (other melee) Combat; Thief/Assassin core skills; Sage focal specialties</td>
+              </tr>
+              <tr>
+                <td><strong>Skilled</strong></td>
+                <td>+1/2 / lv</td>
+                <td>+1/3 / lv</td>
+                <td>+1/3 / lv</td>
+                <td><strong>+10</strong> (Lv 26)</td>
+                <td>Thief, Assassin &amp; Bard Combat; general trained class skills; Sage secondary-domain specialty</td>
+              </tr>
+              <tr>
+                <td><strong>Basic</strong></td>
+                <td>+1/3 / lv</td>
+                <td>+1/3 / lv</td>
+                <td>&mdash;</td>
+                <td><strong>+6</strong> (Lv 19)</td>
+                <td>Sage, Magic-User &amp; Specialist Wizard Combat; Cavalier &amp; Paladin (ranged &amp; peasant polearms); background &amp; aging skills; class lore baselines</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Skill Stacking Rules</h3>
+        <ul>
+          <li><strong>Background + Class Stacking:</strong> Class skill proficiencies stack with background and aging <strong>Basic</strong> skills (stepping Basic up to Skilled, or Skilled up to Expert where permitted by class ceiling).</li>
+          <li><strong>Class-Locked Tracks:</strong> <strong>Combat</strong> and <strong>Spellcasting</strong> progressions are determined strictly by class features and cannot be acquired or upgraded via background or aging skill picks.</li>
+        </ul>
+
+        <details>
+          <summary>Part A: Adventuring, Subterfuge, Wilderness, Social &amp; Trade Skills (21 Skills)</summary>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Skill</th>
+                  <th>Default</th>
+                  <th>Scope &amp; Adjudication</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Athletics</strong></td><td>STR</td><td>Grappling, shoving, forcing barred doors, bending bars, hauling, jumping, scaling sheer masonry, cliffs, shafts, and rigging</td></tr>
+                <tr><td><strong>Acrobatics</strong></td><td>DEX</td><td>Balance, tumbling past foes, narrow ledges, escaping bonds, reducing fall impact</td></tr>
+                <tr><td><strong>Hide in Shadows</strong></td><td>DEX</td><td>Concealing yourself in cover, dim light, foliage, or urban crowds</td></tr>
+                <tr><td><strong>Move Silently</strong></td><td>DEX</td><td>Advancing or withdrawing without audible trace across stone, brush, or floorboards</td></tr>
+                <tr><td><strong>Pick Locks</strong></td><td>DEX</td><td>Opening mechanical padlocks, warded doors, and manacles (requires Thieves' Tools)</td></tr>
+                <tr><td><strong>Find Traps</strong></td><td>WIS</td><td>Spotting tripwires, pressure plates, gas vents, poison needles, and ward triggers</td></tr>
+                <tr><td><strong>Remove Traps</strong></td><td>DEX</td><td>Wedging, bypassing, or disarming mechanical triggers and resetting hazards</td></tr>
+                <tr><td><strong>Set Traps</strong></td><td>INT</td><td>Rigging snares, deadfalls, tripwires, caltrops, and alarm mechanisms</td></tr>
+                <tr><td><strong>Pick Pockets</strong></td><td>DEX</td><td>Palming small objects, cutting purses, ledger-of-hand, planting items unnoticed</td></tr>
+                <tr><td><strong>Disguise</strong></td><td>CHA</td><td>Altering attire, posture, cosmetics, and cadence to impersonate a persona or station</td></tr>
+                <tr><td><strong>Runes &amp; Ciphers</strong></td><td>INT</td><td>Decoding thieves' marks, arcane shorthand, damaged inscriptions, encrypted messages</td></tr>
+                <tr><td><strong>Perception</strong></td><td>WIS</td><td>Spotting ambushes, listening at doors, noticing distant movement, scent/sound cues</td></tr>
+                <tr><td><strong>Investigation</strong></td><td>INT</td><td>Systematically searching rooms, deducing hidden compartments, reconstructing scenes</td></tr>
+                <tr><td><strong>Survival</strong></td><td>WIS</td><td>Tracking, foraging, trailblazing, campcraft, and enduring exposure</td></tr>
+                <tr><td><strong>Animal Handling</strong></td><td>WIS</td><td>Calming beasts, driving teams, falconry, training mounts, mounted combat control</td></tr>
+                <tr><td><strong>Insight</strong></td><td>WIS</td><td>Reading motives, detecting lies, sensing charm/compulsion, gauging enemy morale</td></tr>
+                <tr><td><strong>Persuasion</strong></td><td>CHA</td><td>Diplomacy, parley, haggling, rallying henchmen, and courtly petition</td></tr>
+                <tr><td><strong>Deception</strong></td><td>CHA</td><td>Fast-talking, bluffing sentries, feigning weakness, maintaining cover stories</td></tr>
+                <tr><td><strong>Intimidation</strong></td><td>CHA</td><td>Coercion, battle-taunts, forcing surrender, and extracting compliance</td></tr>
+                <tr><td><strong>Performance</strong></td><td>CHA</td><td>Oratory, instrumental music, singing, epic recitation, and crowd distraction</td></tr>
+                <tr><td><strong>Craft / Profession</strong></td><td>INT</td><td>Workshop fabrication, repair, and appraisal by trade (Armorer, Weaponsmith, Bowyer, Mason, Sailor, etc.)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+
+        <details>
+          <summary>Part B: Knowledge &amp; Sage Domains (4 Domains, 16 Scholarly Specialties)</summary>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Domain</th>
+                  <th>Specialty</th>
+                  <th>Scope &amp; Absorbed Lore</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td rowspan="4"><strong>1. Humanities &amp; Statecraft</strong></td><td><strong>History &amp; Chronicles</strong></td><td>Empires, wars, ruins, legends &amp; folklore, oral epics</td></tr>
+                <tr><td><strong>Law &amp; Heraldry</strong></td><td>Jurisprudence, feudal rights, politics &amp; genealogy, noble houses, customs <em>(Cavaliers start Basic)</em></td></tr>
+                <tr><td><strong>Theology &amp; Philosophy</strong></td><td>Gods, cults, heresies, ethics, metaphysics, liturgy <em>(Clerics start Basic)</em></td></tr>
+                <tr><td><strong>Languages &amp; Letters</strong></td><td>Literacy, dead/living tongues, scripts, cryptography/ciphers, rhetoric, art &amp; music</td></tr>
+                <tr><td rowspan="4"><strong>2. The Natural World</strong></td><td><strong>Bestiaries &amp; Husbandry</strong></td><td>Wild, monstrous, and domestic fauna, hunting lore, falconry, creature habits</td></tr>
+                <tr><td><strong>Herbalism &amp; Apothecary</strong></td><td>Herbs, fungi, flowers, poisons, antidotes, simples, brewing</td></tr>
+                <tr><td><strong>Agronomy &amp; Forestry</strong></td><td>Grasses, grains, trees, soils, meteorology (weather/seasons)</td></tr>
+                <tr><td><strong>Physick &amp; Anatomy</strong></td><td>Medicine, humoral theory, surgery, plagues, battlefield trauma <em>(replaces Medicine)</em></td></tr>
+                <tr><td rowspan="4"><strong>3. Applied Arts &amp; Earth</strong></td><td><strong>Geography &amp; Navigation</strong></td><td>Cartography, topography, trade routes, sea currents, tides</td></tr>
+                <tr><td><strong>Architecture &amp; Engineering</strong></td><td>Fortifications, masonry, siegecraft, hydraulics, traps, mechanics</td></tr>
+                <tr><td><strong>Geology &amp; Metallurgy</strong></td><td>Mineralogy, mining, gems, ores, smelting, subterranean strata</td></tr>
+                <tr><td><strong>Mathematics &amp; Astronomy</strong></td><td>Geometry, accounting, calendars, star charts, celestial mechanics</td></tr>
+                <tr><td rowspan="4"><strong>4. The Arcane &amp; Esoteric</strong></td><td><strong>Alchemy</strong></td><td>Chemistry, reagents, acids, incendiaries, potions, transmutation</td></tr>
+                <tr><td><strong>Arcana &amp; Thaumaturgy</strong></td><td>Dweomercraeft, signs &amp; sigils, runes, magic items, magical theory <em>(Wizards start Basic)</em></td></tr>
+                <tr><td><strong>Astrology &amp; Divination</strong></td><td>Horoscopes, numerology, omens, prophecy, augury</td></tr>
+                <tr><td><strong>Cosmology &amp; Planar Lore</strong></td><td>Inner &amp; Outer Planes, demonology, celestials, spirits, Outer Dark</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            <strong>Class Lore Baselines:</strong> Clerics start <strong>Basic</strong> in <em>Theology &amp; Philosophy</em>;
+            Paladins start <strong>Basic</strong> in <em>Law &amp; Heraldry</em> and <em>Theology &amp; Philosophy</em>;
+            Magic-Users and Specialist Wizards start <strong>Basic</strong> in <em>Arcana &amp; Thaumaturgy</em>;
+            Druids and Rangers start <strong>Basic</strong> across <em>The Natural World</em>.
+          </p>
+        </details>
+      </section>
+
+      <footer class="chapter-footer">
+        <span></span>
+        <a href="character-creation.html">Next: 1. Character Creation &rarr;</a>
+      </footer>
+    </main>
+  </div>
+
+  <script src="nav.js"></script>
+</body>
+</html>

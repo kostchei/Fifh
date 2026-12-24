@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. Equipment — FifEd Ruleset</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="mobile-bar">
+    <span class="brand">FifEd</span>
+    <button class="menu-btn" id="menuToggle" type="button">Menu</button>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="content">
+      <header class="page-header">
+        <div class="chapter-label">Chapter 2</div>
+        <h1>Equipment</h1>
+        <p class="lead">
+          Armor, shields, weapons, damage types, and magic item identification &amp; attunement.
+        </p>
+      </header>
+
+      <!-- 2.1 Armor -->
+      <section class="rule-section" id="armor">
+        <div class="section-head">
+          <h2>Armor</h2>
+          <span class="badge badge-stub">Placeholder</span>
+        </div>
+
+        <div class="callout">
+          <strong>Existing Class Armor Constraints:</strong>
+          <ul>
+            <li><strong>Arcane Armor Prohibition:</strong> You cannot cast Wizard/arcane spells while wearing armor; feats cannot bypass this restriction.</li>
+            <li><strong>Druid &amp; Shukenja:</strong> Non-metal armor/shields only (leather, hide, wooden shields).</li>
+            <li><strong>Unarmored Formulas:</strong> Barbarian <code>10 + DEX + CON</code> (shield allowed); Monk <code>10 + DEX + WIS</code> (no shield); Kensai <code>10 + DEX + 1</code> (+1 every 4 levels); Corsair +1 AC in Light/no armor (+2 at Lv 8).</li>
+          </ul>
+        </div>
+
+        <div class="placeholder-box">
+          <strong>To Be Written:</strong> Complete Light, Medium, and Heavy armor tables (Padded, Leather, Studded, Hide,
+          Scale, Lamellar/O-Yoroi, Chain, Splint, Plate), Shield bonuses, AC values, costs, gear slots / weights,
+          stealth penalties, and donning/doffing times.
+        </div>
+      </section>
+
+      <!-- 2.2 Weapons -->
+      <section class="rule-section" id="weapons">
+        <div class="section-head">
+          <h2>Weapons</h2>
+          <span class="badge badge-draft">Damage Types Draft &middot; Tables Placeholder</span>
+        </div>
+
+        <div class="callout">
+          <strong>Stat to Hit Only:</strong> Ability modifiers (STR/DEX) apply to attack rolls only, never to damage rolls.
+          Damage is rolled as the straight weapon die; extra damage comes strictly from class features
+          (<em>Weapon Mastery</em>, Monk <em>+1/2 level</em>, Thief <em>Backstab</em>) and magic items.
+        </div>
+
+        <h3>Weapon &amp; Effect Damage Types</h3>
+        <p>Damage categories used for resistances, vulnerabilities, and Critical Hit tables:</p>
+        <ul>
+          <li><strong>Physical:</strong> Slashing, Piercing, Bludgeoning</li>
+          <li><strong>Elemental &amp; Energy:</strong> Fire, Cold, Lightning, Acid, Poison, Psychic, Necrotic, Radiant</li>
+        </ul>
+
+        <div class="placeholder-box">
+          <strong>To Be Written:</strong> Simple, Martial, Monk, Eastern (<em>Katana, Wakizashi, Daikyu, Naginata, Ninjato, Shuriken</em>),
+          and Al-Qadim (<em>Scimitar, Jambiya, Cutlass, Composite Bow</em>) weapon tables with damage dice, damage types,
+          ranges, gear slots / weights, costs, and weapon properties.
+        </div>
+      </section>
+
+      <!-- 2.3 Magic Items & Identification -->
+      <section class="rule-section" id="magic-items">
+        <div class="section-head">
+          <h2>Magic Items &amp; Identification</h2>
+          <span class="badge badge-draft">Confirmed Draft</span>
+        </div>
+
+        <p>
+          Magic items in FifEd are identified through ritual examination, not instant appraisal.
+          Two spells handle identification at very different investment levels:
+        </p>
+
+        <h3>Legend Lore (1st-Level Ritual)</h3>
+        <p><em>Component: a pearl worth 100 gp or more (consumed).</em></p>
+        <p>Cast on a magic item you can see and touch. Prolonged visual examination reveals progressively deeper lore:</p>
+        <ul>
+          <li><strong>Brief casting (10 minutes):</strong> Learn whether the item is magical and its general category (weapon, armor, wondrous item, etc.).</li>
+          <li><strong>Extended study (1 hour):</strong> Learn the item's name and basic function.</li>
+          <li><strong>Deep study (8 hours):</strong> Learn full command words, activation conditions, charges, and any special properties.</li>
+        </ul>
+        <p><em>Legend Lore does not reveal whether an item is cursed.</em></p>
+
+        <h3>Identify (5th-Level Spell)</h3>
+        <p><em>Components: incense worth 250 gp (consumed) and four strips of ivory worth 50 gp each (consumed). Casting time: 1 minute. Not a ritual.</em></p>
+        <p>
+          Immediately learn the full properties of one magic item you touch: name, all functions, charges,
+          attunement requirements, command words, and activation conditions.
+          <em>Identify does not reveal whether an item is cursed.</em>
+        </p>
+
+        <h3>Attunement &amp; Cursed Items</h3>
+        <div class="callout">
+          <strong>Attunement does not reveal whether an item is cursed.</strong> A character attunes to a cursed item
+          and only discovers the curse when attempting to remove it or when its effect triggers. Reliable detection
+          requires spells explicitly designed to detect evil or curses (e.g. <em>Detect Evil</em> or high-level Divination),
+          a successful <em>History</em> or <em>Arcana</em> check on a known item's reputation, or learning from painful experience.
+        </div>
+      </section>
+
+      <footer class="chapter-footer">
+        <a href="character-creation.html">&larr; 1. Character Creation</a>
+        <a href="magic.html">Next: 3. Magic &amp; Spellcasting &rarr;</a>
+      </footer>
+    </main>
+  </div>
+
+  <script src="nav.js"></script>
+</body>
+</html>

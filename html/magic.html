@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3. Magic &amp; Spellcasting — FifEd Ruleset</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="mobile-bar">
+    <span class="brand">FifEd</span>
+    <button class="menu-btn" id="menuToggle" type="button">Menu</button>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="content">
+      <header class="page-header">
+        <div class="chapter-label">Chapter 3</div>
+        <h1>Magic &amp; Spellcasting</h1>
+        <p class="lead">
+          Character spell ceilings, casting traditions, spell tables, spell explanations, and spellcasting procedures.
+        </p>
+      </header>
+
+      <!-- 3.1 Character Spells -->
+      <section class="rule-section" id="character-spells">
+        <div class="section-head">
+          <h2>Character Spells</h2>
+          <span class="badge badge-draft">Confirmed Draft</span>
+        </div>
+
+        <h3>The Eight Books of Magic</h3>
+        <p>All primary arcane casters are <strong>Specialised</strong> in Spellcasting, <strong>Basic</strong> in
+          Combat, and roll <strong>1d4 Concussion Hits</strong> (Lv 1&ndash;10) + Wounds.</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Book</th>
+                <th>Engine</th>
+                <th>Classes</th>
+                <th>What the Title Tells the Player</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Book of Memory</strong></td>
+                <td>Vancian</td>
+                <td>Magic-User, Wu Jen, Sage</td>
+                <td><em>You memorise spells in advance, and casting one wipes it from your mind.</em></td>
+              </tr>
+              <tr>
+                <td><strong>Book of Prayers</strong></td>
+                <td>Faith roll-to-cast</td>
+                <td>Cleric, Paladin, Shukenja, Hakima, Sohei, Faris</td>
+                <td><em>You ask, and your god may refuse.</em></td>
+              </tr>
+              <tr>
+                <td><strong>Book of Secrets</strong></td>
+                <td>Stonetop Arcana</td>
+                <td>Druid, Kahin, Ranger, Necromancer</td>
+                <td><em>You find magic, then pay to unlock it.</em></td>
+              </tr>
+              <tr>
+                <td><strong>Book of Disciplines</strong></td>
+                <td>Rolemaster Power Points</td>
+                <td>Mentalist, Divine Channeler, Spellfire Caster, Bard</td>
+                <td><em>You train in set paths and tire as you draw on them.</em></td>
+              </tr>
+              <tr>
+                <td><strong>Book of Birthrights</strong></td>
+                <td>5e spell slots</td>
+                <td>Sorcerer</td>
+                <td><em>You were born with it.</em></td>
+              </tr>
+              <tr>
+                <td><strong>Book of Fickle Arts</strong></td>
+                <td>Shadowdark roll-to-cast</td>
+                <td>Illusionist, Alchemist, Diviner, Zakharan Elemental Mage</td>
+                <td><em>It works until it doesn't.</em></td>
+              </tr>
+              <tr>
+                <td><strong>Book of Ruin</strong></td>
+                <td>Charge &amp; Backlash</td>
+                <td>Evoker, Dark Magist, Defiler, Ghul Lord</td>
+                <td><em>Power builds until it ruins your enemy or you.</em></td>
+              </tr>
+              <tr>
+                <td><strong>Book of Pacts</strong></td>
+                <td>Patron Debt</td>
+                <td>Warlock (including Sha'ir &amp; Dark Sun Templar)</td>
+                <td><em>You borrowed it, and the debt will be called in.</em></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <ul>
+          <li><strong>1. Book of Memory (Vancian &mdash; Magic-User, Wu Jen, Sage):</strong> AD&amp;D known and prepared
+            Vancian spellcasting. <strong>Magic-User</strong> (Cap 9th, max spell level <code>floor(INT / 2)</code>;
+            only class with 8th&ndash;9th arcane spells), <strong>Wu Jen</strong> (Cap 7th, Five Elements &amp; Taboos),
+            and <strong>Sage</strong> (Cap 6th, unlocks 1 spell level via research at Lv 1, 3, 7, 11, 15, 19; up to INT
+            mod spells known/researched per level; max <strong>1 memorized spell per spell level</strong>; max spell
+            level <code>INT &minus; 12</code>).</li>
+          <li><strong>2. Book of Prayers (Faith Roll-to-Cast &mdash; Cleric, Paladin, Shukenja, Hakima, Sohei,
+              Faris):</strong> Governed by <strong>Faith</strong> (starts equal to WIS, can diverge in play).
+            <strong>Stat-Gated Ceiling:</strong> capped at <strong>5th-level</strong> prayers by default, rising to
+            <strong>6th</strong> at Faith/WIS 17 and <strong>7th</strong> at Faith/WIS 18+ (within class tier caps).
+            Roll <code>1d20 + Spellcasting + Faith mod</code>; works until failure (locks until Long Rest), nat 20
+            doubles a numerical effect, and nat 1 triggers <strong>Divine Displeasure</strong> (prayer locks until
+            <strong>Penance / Atonement</strong>). Covers <strong>Cleric</strong> (Cap 7th + 1&times; 8th Intervention),
+            <strong>Shukenja</strong> &amp; <strong>Hakima</strong> (Cap 7th), <strong>Paladin</strong> (Cap 4th, Lv 9),
+            and <strong>Sohei</strong> &amp; <strong>Faris</strong> (Cap 3rd, Lv 5).</li>
+          <li><strong>3. Book of Secrets (Stonetop Arcana &mdash; Druid, Kahin, Ranger, Necromancer):</strong> Major and
+            Minor Arcana unearthed from sacred groves, ancient idols, ruins, or dark tomes as player-facing double-sided
+            cards with 1&ndash;5 concrete unlock prerequisites/sacrifices and baked-in risks. <strong>Druid</strong>
+            (Cap 7th) and <strong>Necromancer</strong> (Cap 7th) are primary Arcana users; <strong>Kahin</strong> (Cap
+            7th) and <strong>Ranger</strong> (Cap 3rd, Lv 5) are <strong>lower-speed Arcana users</strong>.</li>
+          <li><strong>4. Book of Disciplines (Rolemaster Power Points &mdash; Mentalist, Divine Channeler, Spellfire
+              Caster, Bard):</strong> Learned spell lists cast via skill roll from a Power Point pool (pool depletion
+            imposes &minus;2 / &minus;4 / &minus;6). Full progression for <strong>Mentalist</strong>, <strong>Divine
+              Channeler</strong>, and <strong>Spellfire Caster</strong> (Cap 7th); <strong>slow-progression</strong> for
+            <strong>Bard</strong> (Cap 3rd, starts Lv 2).</li>
+          <li><strong>5. Book of Birthrights (5e Spell Slots &mdash; Sorcerer):</strong> Abjuration &amp; Air specialist
+            using <strong>5e spell slots</strong> (Cap 7th) with a <strong>Sorcerous Origin (Subclass)</strong>:
+            <ul>
+              <li><strong>Draconic Bloodline (Draconic Sorcery):</strong> Dragon-blooded scales, extra vitality, and
+                elemental affinity.</li>
+              <li><strong>Wild Magic:</strong> Chaotic surges, Tides of Chaos, and reality-warping fortune.</li>
+              <li><strong>Storm Sorcery:</strong> Air, wind, and lightning mastery with tempestuous mobility.</li>
+              <li><strong>Shadow Magic:</strong> Shadowfell lineage with darkvision, death-warding, and Hound of Ill
+                Omen.</li>
+              <li><strong>Divine Soul:</strong> Celestial or planar bloodline granting access to Cleric prayers
+                alongside Sorcerer spells.</li>
+              <li><strong>Aberrant Mind (Aberrant Sorcery):</strong> Far-Realm psionic telepathy and psychic spells.</li>
+              <li><strong>Lunar Sorcery:</strong> Shifting Full, New, and Crescent moon phases with phase-bound spells.</li>
+            </ul>
+          </li>
+          <li><strong>6. Book of Fickle Arts (Shadowdark Roll-to-Cast &mdash; Illusionist, Alchemist, Diviner, Zakharan
+              Elemental Mage):</strong> Pure Shadowdark roll-to-cast ("it works until it doesn't", Cap 7th).
+            <strong>Illusionist</strong> (ongoing illusions require Focus checks), <strong>Alchemist</strong>
+            (Transmutation + object Divination with crafter rules), <strong>Diviner</strong> (Mythic Theros Oracle on
+            Cleric chassis), and <strong>Zakharan Elemental Mage</strong> (Flame, Sand, Sea, or Wind; barred from
+            opposing element).</li>
+          <li><strong>7. Book of Ruin (Charge &amp; Backlash &mdash; Evoker, Dark Magist, Defiler, Ghul Lord):</strong>
+            Standalone book (<code>Classes/Evoker-and-Dark-Magist.md</code>, Cap 7th). Shadowdark roll-to-cast paired
+            with a 0&ndash;5 <strong>Charge &amp; Backlash</strong> meter (<strong>Combustion</strong> for Evokers,
+            <strong>Dark Magic / Dhar</strong> for Dark Magists, self-inclusive necrotic/CHA-save defiling +
+            <em>Ash-Mantle</em> ritual for <em>Dark Sun</em> <strong>Defilers</strong>, and grave-corruption for
+            <strong>Ghul Lords</strong>) widening both critical cast range (up to 15&ndash;20) and backlash range (up to
+            1&ndash;6).</li>
+          <li><strong>8. Book of Pacts (Patron Debt &mdash; Warlock):</strong> Standalone book
+            (<code>Classes/Warlock.md</code>, Cap 7th). Fewer known spells (Shadowdark roll-to-cast with Charisma),
+            <strong>Eldritch Invocations</strong>, <strong>Otherworldly Patrons</strong> (<em>Noble Genie / Sha'ir</em>,
+            <em>Dark Sun Templar / Sorcerer-King</em>, <em>Fiend</em>, <em>Archfey</em>, <em>Great Old One</em>,
+            <em>Celestial</em>, <em>Hexblade</em>, <em>Fathomless</em>, <em>Undead</em>, and <em>The Vestige</em>),
+            and the <em>Edge of the Empire</em> <strong>Patron Debt (Obligation)</strong> system.</li>
+        </ul>
+      </section>
+
+      <!-- 3.2 Spell Tables -->
+      <section class="rule-section" id="spell-tables">
+        <div class="section-head">
+          <h2>Spell Tables</h2>
+          <span class="badge badge-stub">Placeholder</span>
+        </div>
+
+        <div class="placeholder-box">
+          <strong>To Be Written:</strong> Class spell slot / spells known progression tables by level for
+          Magic-Users, Clerics, Druids, Specialist Wizards, Sages, Bards, Rangers, Paladins, Shukenja, Wu Jen,
+          and Power Point progression tables for Mentalists / Divine Channelers / Spellfire Casters.
+        </div>
+      </section>
+
+      <!-- 3.3 Spell Explanations -->
+      <section class="rule-section" id="spell-explanations">
+        <div class="section-head">
+          <h2>Spell Explanations</h2>
+          <span class="badge badge-stub">Placeholder</span>
+        </div>
+
+        <div class="placeholder-box">
+          <strong>To Be Written:</strong> Full alphabetical spell descriptions by tradition and spell level
+          (casting time, range, duration, components, saving throw, and reversible variants).
+          Currently confirmed spells: <em>Legend Lore</em> (1st-level ritual) and <em>Identify</em> (5th-level
+          spell)&mdash;see
+          <a href="equipment.html#magic-items">Magic Items &amp; Identification</a>.
+        </div>
+      </section>
+
+      <!-- 3.4 Spell Casting -->
+      <section class="rule-section" id="spell-casting">
+        <div class="section-head">
+          <h2>Spell Casting</h2>
+          <span class="badge badge-draft">Confirmed Draft</span>
+        </div>
+
+        <ul>
+          <li><strong>Armor Prohibition:</strong> You cannot cast Wizard/arcane spells while wearing armor. Acquiring
+            armor training via feats does not bypass this restriction. Divine casters and Bards in light armor follow
+            their class rules.</li>
+          <li><strong>Book of Memory (Magic-User, Wu Jen, Sage):</strong> Prepare spells in advance; casting wipes the
+            spell from memory until re-prepared. Prolonged arcane research uses <code>DC = 5 &times; spell level</code>.</li>
+          <li><strong>Book of Prayers (Cleric, Paladin, Shukenja, Hakima, Sohei, Faris):</strong> Roll
+            <code>1d20 + Spellcasting bonus + Faith modifier</code>, capped at <strong>5th-level</strong> prayers by
+            default (<strong>6th</strong> at Faith/WIS 17; <strong>7th</strong> at Faith/WIS 18+). Success keeps the
+            prayer; failure locks it until Long Rest; a natural 1 incurs <strong>Divine Displeasure</strong>, locking
+            the prayer until <strong>Penance / Atonement</strong>.</li>
+          <li><strong>Book of Secrets (Druid, Kahin, Ranger, Necromancer):</strong> Stonetop Major and Minor Arcana
+            unearthed from sacred groves, ancient idols, ruins, or dark tomes as double-sided cards with 1&ndash;5
+            unlock prerequisites/sacrifices and baked-in risks.</li>
+          <li><strong>Book of Disciplines (Mentalist, Divine Channeler, Spellfire Caster; slow-progression:
+              Bard):</strong> Rolemaster Power Points &amp; skill roll. Depleting your pool degrades rolls by
+            <strong>&minus;2</strong> at 3/4 or less, <strong>&minus;4</strong> at 1/2 or less, and
+            <strong>&minus;6</strong> at 1/4 or less. A failed roll does not expend the spell unless you roll a natural
+            1 or miss by 20+, triggering a mishap.</li>
+          <li><strong>Book of Birthrights (Sorcerer):</strong> 5e spell slot progression capped at 7th-level spells,
+            paired with a chosen Sorcerous Origin (Draconic, Wild Magic, Storm, Shadow, Divine Soul, Aberrant Mind, or
+            Lunar Sorcery).</li>
+          <li><strong>Book of Fickle Arts (Illusionist, Alchemist, Diviner, Zakharan Elemental Mage):</strong>
+            Shadowdark roll-to-cast (<code>1d20 + Spellcasting bonus + casting stat modifier</code> vs. spell DC).
+            Success keeps the spell (ongoing illusions require round-by-round Focus checks); failure locks it until Long
+            Rest; nat 20 doubles a numerical effect; nat 1 triggers an arcane mishap.</li>
+          <li><strong>Book of Ruin (Evoker, Dark Magist, Defiler, Ghul Lord):</strong> Shadowdark roll-to-cast with a
+            0&ndash;5 Charge meter. Each volatile cast adds +1 Charge, widening both Critical Cast range (20 &rarr;
+            15&ndash;20) and Backlash range (1 &rarr; 1&ndash;6); Backlash deals <code>1d4</code> Concussion Hits per
+            Charge tier, locks the spell, and resets Charge to 0.</li>
+          <li><strong>Book of Pacts (Warlock &amp; Sha'ir):</strong> Track a 0&ndash;100 <strong>Debt</strong> score
+            (starting at 10) and accrue +5 or +10 Debt for Pact Leverage (rerolling a failed cast, deflecting a mishap,
+            unlocking a locked spell, or petitioning your Patron); at session start, the GM rolls <code>d100</code>
+            against Debt. For the <em>Noble Genie (Sha'ir)</em> patron, dispatch your Gen to fetch Recognized Arcane
+            (1d4 + spell level rounds, DC <code>10 + spell level</code>) or Unfamiliar Arcane/Priest (1d6 &times; spell
+            level turns, DC <code>13 + 2 &times; spell level</code>) spells, roll
+            <code>1d20 + Spellcasting + CHA mod</code> on return, and cast within 3 turns (30 min).</li>
+        </ul>
+
+        <div class="placeholder-box">
+          <strong>To Be Expanded:</strong> Spell interruption in combat, material components, spellbook transcription
+          costs,
+          scroll creation, and full Arcane Mishap tables.
+        </div>
+      </section>
+
+      <footer class="chapter-footer">
+        <a href="equipment.html">&larr; 2. Equipment</a>
+        <a href="adventure.html">Next: 4. The Adventure &amp; Exploration &rarr;</a>
+      </footer>
+    </main>
+  </div>
+
+  <script src="nav.js"></script>
+</body>
+
+</html>

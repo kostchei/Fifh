@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5. Combat, Health &amp; Hazards — FifEd Ruleset</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="mobile-bar">
+    <span class="brand">FifEd</span>
+    <button class="menu-btn" id="menuToggle" type="button">Menu</button>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="content">
+      <header class="page-header">
+        <div class="chapter-label">Chapter 5</div>
+        <h1>Combat, Health &amp; Hazards</h1>
+        <p class="lead">
+          Initiative, core combat resolution, combat procedures, damage &amp; critical hits, healing, and poison.
+        </p>
+      </header>
+
+      <!-- 5.1 Initiative -->
+      <section class="rule-section" id="initiative">
+        <div class="section-head">
+          <h2>Initiative</h2>
+          <span class="badge badge-stub">Stub</span>
+        </div>
+
+        <div class="placeholder-box">
+          <strong>To Be Written:</strong> Initiative timing (individual vs. side-based / group initiative),
+          tie-breakers, delaying, readying actions, spellcasting timing, and class bonuses
+          (Kensai +1 Initiative; Wu Jen <em>Elemental Ki Surge</em> +3 Initiative).
+        </div>
+      </section>
+
+      <!-- 5.2 Combat -->
+      <section class="rule-section" id="combat">
+        <div class="section-head">
+          <h2>Combat</h2>
+          <span class="badge badge-draft">Confirmed Draft</span>
+        </div>
+
+        <ul>
+          <li><strong>Attack Resolution:</strong> Roll <code>1d20 + Combat Proficiency + STR/DEX modifier + situational modifiers</code> against the target's Armor Class (AC).</li>
+          <li><strong>Stat to Hit Only:</strong> STR and DEX modifiers apply to attack rolls only, never to damage rolls.</li>
+          <li><strong>No Bonus Actions:</strong> Each combatant gets Movement, one standard Action, and applicable Reactions (such as Duelist <em>Parry</em>, Monk <em>Deflect Missiles</em>, or Yakuza <em>Ki Grit</em>).</li>
+          <li><strong>Combat Proficiency Tracks:</strong> Fighters/Barbarians/Duelists/Samurai/Bushi/Mamluks/Corsairs/Desert Riders use <strong>Specialised</strong> (+1/lv Lv 1&ndash;10, cap +20); Clerics/Druids/Rangers/Monks/Bandits/Sohei/Faris use <strong>Expert</strong> (+2/3/lv, cap +15); Thieves/Assassins/Bards/Yakuza/Ninja/Barbers use <strong>Skilled</strong> (+1/2/lv, cap +10); Wizards/Sages use <strong>Basic</strong> (+1/3/lv, cap +6).</li>
+        </ul>
+      </section>
+
+      <!-- 5.3 Combat Procedures -->
+      <section class="rule-section" id="combat-procedures">
+        <div class="section-head">
+          <h2>Combat Procedures</h2>
+          <span class="badge badge-stub">Placeholder</span>
+        </div>
+
+        <div class="placeholder-box">
+          <strong>To Be Written:</strong> Step-by-step combat round sequence, melee vs. missile cover and range penalties,
+          firing into melee, flanking, grappling/shoving (<em>Athletics</em>), Opportunity Attacks, mounted charges
+          (&times;2 lance damage), Fighter <em>Sweep vs. Rabble</em>, Backstab positioning, and nonlethal knockout attacks.
+        </div>
+      </section>
+
+      <!-- 5.4 Damage -->
+      <section class="rule-section" id="damage">
+        <div class="section-head">
+          <h2>Damage</h2>
+          <span class="badge badge-draft">Split Vitality &amp; Criticals Draft</span>
+        </div>
+
+        <h3>Concussion Hits vs. Wounds</h3>
+        <p>
+          Normal hits reduce <strong>Concussion Hits</strong> first. Once Concussion Hits are depleted&mdash;or when
+          bypassed directly by deadly features (such as Monk <em>Death Blow</em>, <em>Quivering Palm</em>, or Assassin
+          <em>Death Study</em>)&mdash;damage strikes <strong>Wounds</strong> directly.
+        </p>
+
+        <h3>Critical Hits</h3>
+        <p>
+          Critical hits represent unusually decisive attacks creating extra damage, tactical openings, lasting injuries,
+          or death spiral pressure.
+        </p>
+        <ol>
+          <li>Resolve whether the attack hits.</li>
+          <li>Determine whether the hit is critical (default triggers: natural 20, exceeding AC by a threshold, or class/weapon/spell upgrade).</li>
+          <li>Identify the damage type (Slashing, Piercing, Bludgeoning, Fire, Cold, Lightning, Acid, Poison, Psychic, Necrotic, Radiant).</li>
+          <li>Roll or select a critical result from the matching table (backed by <code>Data/criticals.yml</code>).</li>
+          <li>Apply immediate effects and record ongoing conditions, injuries, recovery checks, or death effects.</li>
+        </ol>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Severity</th>
+                <th>Effect Band</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Minor</strong></td><td>Short tactical disruption or small damage rider.</td></tr>
+              <tr><td><strong>Major</strong></td><td>Strong combat effect or meaningful injury.</td></tr>
+              <tr><td><strong>Severe</strong></td><td>Fight-changing injury, heavy condition, or high damage rider.</td></tr>
+              <tr><td><strong>Maiming</strong></td><td>Lasting injury, permanent mark, or major recovery requirement.</td></tr>
+              <tr><td><strong>Fatal</strong></td><td>Death, incapacitation, or survival only through special rules.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Death &amp; Dying</h3>
+        <div class="placeholder-box">
+          <strong>To Be Written:</strong> Unconsciousness at 0 Concussion Hits (note: Sohei Lv 5+ fights on Wounds),
+          0 Wounds death/dying checks, bleeding out, stabilizing fallen allies, instant death, and permanent injury recovery.
+        </div>
+      </section>
+
+      <!-- 5.5 Healing -->
+      <section class="rule-section" id="healing">
+        <div class="section-head">
+          <h2>Healing</h2>
+          <span class="badge badge-stub">Placeholder</span>
+        </div>
+
+        <div class="placeholder-box">
+          <strong>To Be Written:</strong> Natural recovery of Concussion Hits vs. Wounds on a full night's rest (Long Rest),
+          extended bed rest, <strong>Physick &amp; Anatomy</strong> battlefield triage, magical healing spells, and class abilities
+          (Paladin/Faris <em>Lay on Hands</em>, Barber <em>Chirurgeon's Chair</em> &amp; Lv 7 Wound surgery, Monk <em>Self-Healing</em>, Druid <em>Wild Shape</em>).
+        </div>
+      </section>
+
+      <!-- 5.6 Poison -->
+      <section class="rule-section" id="poison">
+        <div class="section-head">
+          <h2>Poison</h2>
+          <span class="badge badge-stub">Placeholder</span>
+        </div>
+
+        <div class="placeholder-box">
+          <strong>To Be Written:</strong> Poison delivery methods (ingested, injected/blade-venom, contact, inhaled),
+          onset times, Constitution saving throws, damage/Wound/incapacitation effects, antidotes (<em>Herbalism &amp; Apothecary</em>),
+          crafting rules (Assassin, Ninja, Holy Slayer), and immunities (Monk <em>Venom Immunity</em>, Shroomfolk resistance).
+        </div>
+      </section>
+
+      <footer class="chapter-footer">
+        <a href="adventure.html">&larr; 4. The Adventure &amp; Exploration</a>
+        <a href="social-advancement.html">Next: 6. Social, Retainers &amp; Advancement &rarr;</a>
+      </footer>
+    </main>
+  </div>
+
+  <script src="nav.js"></script>
+</body>
+</html>

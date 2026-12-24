@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1. Character Creation — FifEd Ruleset</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="mobile-bar">
+    <span class="brand">FifEd</span>
+    <button class="menu-btn" id="menuToggle" type="button">Menu</button>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="content">
+      <header class="page-header">
+        <div class="chapter-label">Chapter 1</div>
+        <h1>Character Creation</h1>
+        <p class="lead">
+          Abilities, playable races, the complete class roster, alignment, split-vitality hit points,
+          languages, money, aging, and starting gear.
+        </p>
+      </header>
+
+      <!-- 1.1 Character Abilities -->
+      <section class="rule-section" id="character-abilities">
+        <div class="section-head">
+          <h2>Character Abilities</h2>
+          <span class="badge badge-draft">Confirmed Draft</span>
+        </div>
+
+        <ul>
+          <li>
+            <strong>Starting Range &amp; Modifiers:</strong> Ability scores begin in the range <strong>3&ndash;18</strong>.
+            Your ability modifier equals <code>floor((Ability Score - 10) / 2)</code>.
+            <em>Examples: 3 = &minus;4; 10&ndash;11 = +0; 16&ndash;17 = +3; 18&ndash;19 = +4; 20&ndash;21 = +5; 30 = +10.</em>
+          </li>
+          <li>
+            <strong>Primary Stat Caps:</strong> You may raise your class's <strong>primary ability scores</strong>
+            (those tied to your class's +2 Strong saving throws, or Faith for Clerics/Paladins) above 18 via even-level
+            Class Talent progression, up to a hard cap of <strong>20</strong> below level 20 and <strong>30</strong>
+            from level 20 onward.
+          </li>
+          <li>
+            <strong>Non-Primary Stat Ceiling:</strong> Non-primary ability scores cannot exceed <strong>18</strong>.
+            You cannot select or apply a feat whose ability increase would push a non-primary score above 18.
+          </li>
+          <li>
+            <strong>Physical Stat Feat Restriction:</strong> Only Fighters (and Fighter subclasses or variants) may take
+            feats that increase Strength or Constitution.
+          </li>
+        </ul>
+
+        <h3>Saving Throws by Class</h3>
+        <p>
+          Saving throws are rolled by ability score using three class-assigned progression tracks:
+          <strong>+2</strong> Strong (Primary), <strong>+1</strong> Medium, and <strong>+0</strong> Weak.
+          All three tracks improve by <strong>+1 every five levels</strong> (levels 5, 10, 15, 20, 25, etc.).
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Class</th>
+                <th>Strong (+2 Base)</th>
+                <th>Medium (+1 Base)</th>
+                <th>Weak (+0 Base)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Fighter / Cavalier / Bushi / Mamluk</strong></td><td>Strength, Constitution</td><td>Dexterity, Charisma</td><td>Intelligence, Wisdom</td></tr>
+              <tr><td><strong>Samurai</strong></td><td>Strength, Wisdom</td><td>Constitution, Charisma</td><td>Dexterity, Intelligence</td></tr>
+              <tr><td><strong>Paladin</strong></td><td>Strength, Wisdom (Faith)</td><td>Constitution, Charisma</td><td>Dexterity, Intelligence</td></tr>
+              <tr><td><strong>Barbarian / Desert Rider</strong></td><td>Strength, Constitution</td><td>Dexterity, Wisdom</td><td>Intelligence, Charisma</td></tr>
+              <tr><td><strong>Duelist / Corsair</strong></td><td>Dexterity, Charisma</td><td>Strength, Intelligence</td><td>Constitution, Wisdom</td></tr>
+              <tr><td><strong>Kensai / Ranger / Monk</strong></td><td>Dexterity, Wisdom</td><td>Strength, Constitution</td><td>Intelligence, Charisma</td></tr>
+              <tr><td><strong>Faris / Sohei</strong></td><td>Charisma, Wisdom (Faith)</td><td>Strength, Constitution</td><td>Dexterity, Intelligence</td></tr>
+              <tr><td><strong>Cleric / Shukenja / Hakima / Diviner</strong></td><td>Wisdom (Faith), Charisma</td><td>Strength, Constitution</td><td>Dexterity, Intelligence</td></tr>
+              <tr><td><strong>Druid / Kahin</strong></td><td>Wisdom, Constitution</td><td>Dexterity, Intelligence</td><td>Strength, Charisma</td></tr>
+              <tr><td><strong>Bandit / Sa'luk</strong></td><td>Dexterity, Constitution</td><td>Strength, Charisma</td><td>Intelligence, Wisdom</td></tr>
+              <tr><td><strong>Bard / Rawun</strong></td><td>Charisma, Dexterity</td><td>Intelligence, Wisdom</td><td>Strength, Constitution</td></tr>
+              <tr><td><strong>Rogue (Thief) / Assassin / Ninja / Holy Slayer</strong></td><td>Dexterity, Intelligence</td><td>Strength, Constitution</td><td>Wisdom, Charisma</td></tr>
+              <tr><td><strong>Yakuza / Barber</strong></td><td>Dexterity, Charisma</td><td>Intelligence, Constitution</td><td>Strength, Wisdom</td></tr>
+              <tr><td><strong>Sage / Magic-User / Wu Jen / Evoker / Dark Magist / Defiler / Necromancer / Alchemist / Ghul Lord</strong></td><td>Intelligence, Wisdom</td><td>Constitution, Charisma</td><td>Strength, Dexterity</td></tr>
+              <tr><td><strong>Illusionist / Zakharan Elemental Mage</strong></td><td>Intelligence, Dexterity</td><td>Wisdom, Charisma</td><td>Strength, Constitution</td></tr>
+              <tr><td><strong>Mentalist</strong></td><td>Intelligence, Charisma</td><td>Wisdom, Constitution</td><td>Strength, Dexterity</td></tr>
+              <tr><td><strong>Sha'ir / Sorcerer / Warlock / Spellfire Caster</strong></td><td>Charisma, Constitution</td><td>Dexterity, Wisdom</td><td>Strength, Intelligence</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 1.2 Character Races -->
+      <section class="rule-section" id="character-races">
+        <div class="section-head">
+          <h2>Character Races</h2>
+          <span class="badge badge-draft">Working Collection</span>
+        </div>
+
+        <p>
+          Alongside Humans and classic fantasy ancestries, FifEd supports a wide roster of distinctive,
+          cultural, alien, and uplifted playable peoples. Mechanical racial traits and ability adjustments
+          are still being finalized.
+        </p>
+
+        <h3>Featured Homebrew Peoples</h3>
+        <ul>
+          <li><strong>Shroomfolk:</strong> Collective fungal beings existing as a unified colony ("they/them"). Instead of eating or drinking normally, they "imbide" by standing in a bucket of slurry or alcohol to absorb it through their feet. Hardy, poison-resistant bruisers or druidic types.</li>
+          <li><strong>Aviar:</strong> Flightless speaking bird-folk encompassing corvid-types and hunched shadow/alchemy outcasts with distinct social standings and rivalries. Agile scouts, rogues, messengers, or charismatic urbanites.</li>
+          <li><strong>The Forged:</strong> Immortal war constructs built for the Last Elven War. Disconnected from mortal biology, many develop eccentricities or wartime trauma over the centuries. Tireless frontline fighters and relic-hunters.</li>
+          <li><strong>Tuskarr (The Kalu'ak):</strong> Sturdy, walrus-like coastal humanoids from icy shores; peaceful fishermen, whalers, and soup-makers fiercely resilient in extreme cold.</li>
+          <li><strong>Murlocs &amp; Kobolds:</strong> Amphibious, gurgling coastal raiders (Murlocs) and subterranean, candle-obsessed rat-folk (Kobolds).</li>
+        </ul>
+
+        <h3>Distinctive Playable Races</h3>
+        <ul>
+          <li><strong>Tauren (and Highmountain Tauren):</strong> Massive, nomadic bovine humanoids; deeply spiritual druids, shamans, and hunters who become terrifying warriors when provoked.</li>
+          <li><strong>Pandaren:</strong> Stout, agile bear-folk centered on martial arts, brewing, cooking, and emotional balance.</li>
+          <li><strong>Forsaken:</strong> Free-willed undead broken free from necromantic control; grim, pragmatic, and alchemically inclined.</li>
+          <li><strong>Trolls (Darkspear &amp; Zandalari):</strong> Tall, tusked people with rapid regeneration and deep ties to animal-spirit gods (the Loa).</li>
+          <li><strong>Worgen:</strong> Victorian werewolf-cursed humans.</li>
+        </ul>
+
+        <h3>Human-Adjacent &amp; Exotic Cultural Peoples</h3>
+        <ul>
+          <li><strong>Aamanians:</strong> Stern, caste-bound desert monotheists devoted to the Orthodoxy of Aa (inquisitors, warrior-priests, paladins).</li>
+          <li><strong>Arimites:</strong> Pragmatic traders, mercenaries, assassins, and knife-fighters known for dry wit and survivalism.</li>
+          <li><strong>Quan:</strong> Hyper-decadent aristocratic former rulers of the old Quan Empire; surviving Quan are notorious schemers, exiled nobles, and slavers.</li>
+        </ul>
+
+        <h3>Alien, Engineered &amp; Organic Non-Humanoids</h3>
+        <ul>
+          <li><strong>Ahazu:</strong> Four-armed tribal warriors, swamp-hunters, and arena gladiators.</li>
+          <li><strong>Aeriad (Green &amp; Blue):</strong> Slender avian-descended folk with metallic-sheened skin and vestigial gliding membranes.</li>
+          <li><strong>Gryphs &amp; Stryx:</strong> True winged avian humanoids (proud territorial Gryphs; nocturnal owl-like Stryx).</li>
+          <li><strong>Jaka, Ferrans &amp; Saurans:</strong> Feline hunters (Jaka), nimble rodent scavengers (Ferrans), and tough reptilian fighters (Saurans).</li>
+          <li><strong>Gnomekin:</strong> Subterranean, diminutive alien warriors crafting and fighting with crystal shortswords.</li>
+          <li><strong>Kang:</strong> Tall, red-skinned quasi-reptilian military conquerors who overthrew the Quan Empire.</li>
+          <li><strong>Mandalans:</strong> Austere, disciplined warrior-mystics famed for monastic martial arts and mental focus.</li>
+        </ul>
+
+        <h3>The Iscin Races (Uplifted Earth Animals)</h3>
+        <p>
+          <em>Origin recipe: cast "Awaken" on an animal, let it earn a living, gain a class and levels&mdash;and owe someone 1,000 gp.</em>
+        </p>
+        <ul>
+          <li><strong>Bronth:</strong> Uplifted bears&mdash;massive, stoic warriors, guards, and frontier laborers.</li>
+          <li><strong>Woffen:</strong> Uplifted wolves&mdash;keen-sensed, agile, pack-oriented hunters and skirmishers.</li>
+          <li><strong>Crugar (and Cygra):</strong> Uplifted cougars&mdash;fierce nomadic raiders (with the calmer Cygra offshoot).</li>
+          <li><strong>Blount:</strong> Uplifted toads&mdash;hardy, amphibious wetland and river traders.</li>
+          <li><strong>Tologra:</strong> Uplifted lions&mdash;proud apex feline humanoids.</li>
+        </ul>
+      </section>
+
+      <!-- 1.3 Character Classes -->
+      <section class="rule-section" id="character-classes">
+        <div class="section-head">
+          <h2>Character Classes</h2>
+          <span class="badge badge-draft">Working Draft 0.5</span>
+        </div>
+
+        <div class="callout">
+          <strong>Signature Stat Advantage (Level 1 &mdash; Core Quartet Only):</strong>
+          Only four baseline classes gain permanent <strong>Advantage on all d20 rolls</strong> with their signature stat
+          from Level 1: <strong>Fighter (Strength)</strong>, <strong>Rogue/Thief (Dexterity)</strong>,
+          <strong>Bard (Charisma)</strong>, and <strong>Sage (Intelligence)</strong>.
+        </div>
+
+        <h3>Part I: Core Western / OSR Classes</h3>
+
+        <details open>
+          <summary>Fighter &mdash; 1d8 Concussion | Specialised Combat | Strong: STR, CON</summary>
+          <ul>
+            <li><strong>Gear &amp; Skills:</strong> All armor, shields, and weapons. Skilled in 1 choice (<em>Athletics, Riding, Climb,</em> or <em>Architecture &amp; Engineering</em>).</li>
+            <li><strong>Strength Advantage &amp; Hauler (Lv 1):</strong> Permanent Advantage on all STR d20 rolls; add positive CON modifier to gear slots.</li>
+            <li><strong>Weapon Mastery (Lv 1):</strong> Master 1 weapon (+1 at Lv 5, 9, 13, 17) for +1 damage, increasing by +1 per 5 levels (+2 Lv 5, +3 Lv 10, +4 Lv 15, +5 Lv 20).</li>
+            <li><strong>Sweep vs. Rabble (Lv 1):</strong> Against foes of 1 HD or less, make up to 1 melee attack per Fighter level per round.</li>
+            <li><strong>Extra Attacks &amp; Stronghold:</strong> 2 attacks/round at Lv 5, 3 at Lv 13. Stronghold and men-at-arms at Name Level (Lv 9). Exclusive eligibility for STR/CON-boosting feats.</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Barbarian &mdash; 1d10 Concussion | Specialised Combat | Strong: STR, CON</summary>
+          <ul>
+            <li><strong>Gear &amp; Skills:</strong> Leather, hide, or chain/scale (no plate) and shields; all weapons. Expert in native Survival terrain; Skilled in Climb and Swimming.</li>
+            <li><strong>Fleet &amp; Sixth Sense (Lv 1):</strong> +10 ft Speed in Light/no armor (Unarmored AC = <code>10 + DEX + CON</code>, shield allowed). Surprised only on 1-in-6; immune to flanking/Backstab from behind.</li>
+            <li><strong>Arcane Distrust (Lv 1):</strong> Refuse arcane scrolls/wands below Lv 9, gaining +1 to saves vs. arcane magic (+1 per 5 levels).</li>
+            <li><strong>Battle Fury (Lv 1 &mdash; 1/day, +1 at Lv 6 &amp; 12):</strong> For 5 rounds gain +2 melee damage, +2 vs. Fear/Charm, and 1d6 temp Concussion Hits, at &minus;2 AC (followed by &minus;1 fatigue for 1 turn).</li>
+            <li><strong>Springing &amp; Extra Attack:</strong> Double standing jump (Lv 3); 2 attacks/round at Lv 5.</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Duelist &mdash; 1d10 Concussion | Specialised Combat (Duelist Blades) | Strong: DEX, CHA</summary>
+          <ul>
+            <li><strong>Gear &amp; Skills:</strong> Light/no armor (no shields); Longsword, Shortsword, Scimitar, Rapier, Dagger. Skilled in Acrobatics and Insight.</li>
+            <li><strong>Unencumbered Guard (Lv 1):</strong> Off-hand empty grants +1 AC (+2 Lv 6, +3 Lv 12) and +1 damage (+1/5 levels).</li>
+            <li><strong>Blade Bind (Lv 3) &amp; Parry (Lv 7):</strong> +1 to hit foes wielding blades; 2 attacks/round at Lv 5; 1/round Reaction contested attack roll to deflect one melee hit (1/day riposte at Lv 13).</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Ranger &mdash; 1d8 Concussion | Expert Combat | Cap 3rd-Lv Druid Spells | Strong: DEX, WIS</summary>
+          <ul>
+            <li><strong>Gear &amp; Skills:</strong> Light/Medium armor, shields, all weapons. Basic Natural World; Expert 1 Survival terrain &amp; Bestiaries (Tracking); Skilled Move Silently &amp; Hide in Shadows. Must own only what mount/pack can carry.</li>
+            <li><strong>Features:</strong> Surprise foes 1&ndash;3 on d6 in wilds (surprised only on 1 on d6). Giant &amp; Raider Enemy (+1 damage per 3 levels vs. goblinoids/giant-kin). 2 attacks/round at Lv 5. Delayed 1st&ndash;3rd-level Druid magic starting at Lv 5 (1st Lv 5, 2nd Lv 9, 3rd Lv 13) as a <strong>lower-speed Stonetop Arcana</strong> user.</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Cavalier &mdash; 1d8 Concussion | Specialised (Weapons of Choice) | Strong: STR, CON</summary>
+          <ul>
+            <li><strong>Weapon Tiers:</strong> Specialised with Lance (Lv 1), 1 chosen sword (Lv 3), 1 chosen horseman's weapon (Lv 5); Expert with other melee weapons; Basic with ranged/peasant polearms.</li>
+            <li><strong>Code of Chivalry:</strong> Must engage worthy foes honorably and eschew cowardly ranged or ambush tactics.</li>
+            <li><strong>Features:</strong> &times;2 mounted lance charge damage; +2 vs. unhorsing; Immune to Fear and +2 vs. Charm/Illusion (allies within 10 ft gain +1 vs. Fear); 2 attacks/round at Lv 5 (Lv 7 other melee), 3 at Lv 13 with Weapons of Choice.</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Paladin &mdash; 1d8 Concussion | Specialised (Weapons of Choice) | Cap 4th-Lv Prayers | Strong: STR, WIS (Faith)</summary>
+          <ul>
+            <li><strong>Vow &amp; Virtues:</strong> Strictly Lawful Good (Honor, Truth, Mercy, Valor, Humility, Charity). Must tithe 10%+ of treasure, retain &le;10 magic items, and refuse evil associates. Breach revokes powers until Atonement; deliberate evil permanently reduces to Fighter.</li>
+            <li><strong>Features:</strong> Detect Evil 60 ft; Disease Immunity; permanent Protection from Evil (&minus;1 to evil attacks, +1 all saves; 10-ft aura at Lv 7). Lay on Hands (1/day, 2 Concussion Hits/lv or 1 Wound at Lv 5+); Cure Disease (1/week per 5 levels). Turn Undead at Lv 3 (as Cleric &minus;2); Warhorse at Lv 4; 2 attacks/round at Lv 5 (3 at Lv 13 with Weapons of Choice).</li>
+            <li><strong>1e Cleric Prayers (Lv 9):</strong> 1st&ndash;4th-level non-reversed prayers via Shadowdark roll-to-cast (1d20 + Faith mod; natural 1 requires Atonement).</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Cleric &amp; Druid &mdash; 1d6 Concussion | Expert Combat &amp; Spellcasting | Cap 7th</summary>
+          <ul>
+            <li><strong>Cleric:</strong> Light/Medium armor &amp; shields (Heavy for militant orders); <strong>Faith</strong> stat governs reversible prayers via <strong>Book of Prayers</strong> (max 5th-level prayers by default, 6th at Faith/WIS 17, 7th at Faith/WIS 18+; nat 1 requires Penance/Atonement) and Turn Undead (roll-to-turn, locks on failure per encounter); Greater Divine Intervention (Lv 15, single 8th-level cast).</li>
+            <li><strong>Druid:</strong> Non-metal leather/wooden shields; sickle, staff, spear, sling; Druidic; Basic Natural World (Expert Herbalism). Uses <strong>Stonetop Major &amp; Minor Arcana</strong> (Wisdom-governed primal rite/relic cards). Lv 3: identify flora/fauna/pure water &amp; pass overgrowth. Lv 5: +2 saves vs. fire/lightning/fey. Lv 7 Wild Shape (bird, reptile, mammal 1/day each, healing 1d6 Concussion Hits).</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Monk (The Open Hand) &mdash; 1d6 Concussion | Expert Combat | Strong: DEX, WIS</summary>
+          <ul>
+            <li><strong>Baseline (Lv 1):</strong> No armor/shields. Unarmored AC = <code>10 + DEX + WIS</code>. Open-Hand strikes (DEX or STR to hit; no stat mod to damage); beating AC by 5+ Stuns target (1 round no save, or CON save vs. 1d4 rounds). Monk Weapon damage bonus: +1 per 2 Monk levels.</li>
+            <li><strong>Odd-Level Progression:</strong> Unarmed die 1d4 (Lv 1), 1d6 (Lv 3), 1d8 (Lv 5), 1d10 (Lv 9), 1d12 (Lv 13), 2d6 (Lv 17). Open-Hand attacks: 1 (Lv 1), 2 (Lv 7), 3 (Lv 11), 4 (Lv 15). Weapon attacks: 1 (Lv 1), 2 (Lv 9), 3 (Lv 17). Movement: +5 ft (Lv 3) up to +20 ft (Lv 15).</li>
+            <li><strong>Even-Level 2d6 Talent Table:</strong> 2 Quivering Palm; 3 Death Blow; 4 Evasion; 5 Iron Mind; 6 Agile Defense (Deflect Missiles / Slow Fall); 7 Attribute/Feat (DEX/WIS); 8 Weapon Mastery; 9 Body Purity (Disease/Venom Immunity); 10 Ascetic Trance (Feign Death / Self-Healing); 11 Voice of Nature; 12 Grandmaster's Choice.</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Bandit, Bard, Rogue (Thief), Assassin, Sage &amp; Primary Wizards</summary>
+          <ul>
+            <li><strong>Bandit (1d6 | Expert Combat):</strong> Light/Medium armor &amp; shields. +1 to hit and +1d4 damage when outnumbering 2-to-1 or in Round 1 ambush; 1/encounter Dirty Trick; 2 attacks at Lv 7.</li>
+            <li><strong>Bard (1d6 | Skilled Combat | Cap 3rd):</strong> Light armor (no shield); Charisma Advantage; Expert Performance &amp; Persuasion; Battle Chant/Fascinate (1/day + 1/4 lv); slow-progression Power Point spells from Lv 2 (or spell-less <em>Warden</em>).</li>
+            <li><strong>Rogue / Thief (1d4 | Skilled Combat):</strong> Light armor (no shield); Dexterity Advantage; Expert in 8 core thief skills; Backstab (+4 to hit; &times;2 Lv 1, &times;3 Lv 5, &times;4 Lv 9, &times;5 Lv 13); Decipher Script (Lv 4); Read Scrolls (Lv 10).</li>
+            <li><strong>Assassin (1d4 | Skilled Combat):</strong> Expert thief skills + Disguise &amp; Poisons; Advantage on Disguise, Hide, Move Silently; 1 Weapon Mastery; Backstab (&times;2&rarr;&times;5); Lv 3 Death Study (3-round study + Backstab forces CON save or 1d4 direct Wounds).</li>
+            <li><strong>Sage (1d4 | Basic Combat | Cap 6th):</strong> No armor; Intelligence Advantage; Basic 1 Knowledge Domain, Expert 1&ndash;2 specialties, Skilled 1 cross-domain specialty; scholarly Vancian magic unlocking 1 spell level via research at Lv 1, 3, 7, 11, 15, 19 (up to INT mod spells known/researched per level; max 1 memorized spell per spell level; max spell level <code>INT &minus; 12</code>).</li>
+            <li><strong>Primary Arcane Casters (1d4 | Specialised Spellcasting, Basic Combat):</strong> Magic-User (Cap 9th Vancian), Specialist Wizards (Illusionist, Necromancer, Alchemist, Diviner, Mentalist, Spellfire Caster &mdash; Cap 7th), and <strong>Sorcerer</strong> (Cap 7th, 5e spell slots; Origins: Draconic, Wild Magic, Storm, Shadow, Divine Soul, Aberrant Mind, Lunar Sorcery). <strong>Warlock</strong> (<code>Classes/Warlock.md</code> &mdash; Patrons: Noble Genie/Sha'ir, Dark Sun Templar, Fiend, Archfey, Great Old One, Celestial, Hexblade, Fathomless, Undead, Vestige) and <strong>Evoker, Dark Magist, Defiler &amp; Ghul Lord</strong> (<code>Classes/Evoker-and-Dark-Magist.md</code>) each have standalone class books. See <a href="magic.html#character-spells">Chapter 3: Magic &amp; Spellcasting</a>.</li>
+          </ul>
+        </details>
+
+        <h3>Part II: 1st Edition <em>Oriental Adventures</em> Classes</h3>
+        <p>Eastern / Kara-Tur classes observe <strong>Honor</strong> (dishonorable acts impose &minus;4 on clan/caste reaction rolls and strip noble patronage).</p>
+        <ul>
+          <li><strong>Samurai (1d8 | Specialised | Strong STR, WIS):</strong> Sworn under <em>Bushido</em>; Ancestral Daisho mastery (Katana Lv 1, Daikyu Lv 4); Kiai Shout (1/day + 1/4 lv: effective STR 18 or +2/+2 for 1 round); Wary Spirit (Lv 3); 2 attacks &amp; Fear Immunity (Lv 5; 3 attacks Lv 13).</li>
+          <li><strong>Bushi (1d8 | Specialised | Strong STR, CON):</strong> Common-born soldier; Battlefield Scavenger (+1 AC in piecemeal Light/Medium armor); Desperate Lunge (+2 to hit &amp; damage, 1/day + Lv 5/9); Fighter Sweep; 2 attacks Lv 5, 3 Lv 13.</li>
+          <li><strong>Kensai (1d8 | Specialised chosen weapon | Strong DEX, WIS):</strong> No armor, shields, or magic weapons; Unarmored AC <code>10 + DEX + 1</code> (+1 every 4 lv); +1 Initiative &amp; +1 damage (+1/4 lv, magical at Lv 5); Ki Maximization (max weapon die, 1/day + 1/4 lv); 2 attacks &amp; Fear Immunity Lv 5 (3 Lv 13).</li>
+          <li><strong>Sohei (1d8 | Expert | Cap 3rd Prayers | Strong WIS, CHA):</strong> Temple warrior-monk; Temple Weapon Focus (+1/+1); Ki Frenzy (Lv 3, 1 turn); fight on Wounds at 0 Concussion Hits (Lv 5); delayed Shukenja prayers (Lv 5, Book of Prayers); 2 attacks Lv 7.</li>
+          <li><strong>Shukenja (1d6 | Expert Spellcasting, Skilled Combat | Cap 7th | Strong WIS, CHA):</strong> Wandering mountain priest bound by Poverty, Non-Violence &amp; Vegetarianism; Book of Prayers (Faith); 4-hr meditation; Ki Saving Grace (+3 to a save, 1/day + 1/4 lv).</li>
+          <li><strong>Wu Jen (1d4 | Specialised Spellcasting | Cap 7th | Strong INT, WIS):</strong> Vancian Five Elements sorcerer bound by eccentric Personal Taboos (+1 Taboo at Lv 1, 4, 8, 12); Elemental Ki Surge (+3 Initiative or maximize 1st&ndash;3rd-level spell).</li>
+          <li><strong>Yakuza (1d6 | Skilled Combat | Strong DEX, CHA):</strong> Tattooed <em>kumi</em> fixer; Underworld Contacts (1 per 2 lv); Ki Grit (Reaction halve incoming Concussion Hit damage, 1/day + 1/4 lv).</li>
+          <li><strong>Ninja (1d4 | Skilled Combat | Strong DEX, INT):</strong> Mandatory mundane cover identity; Backstab (&times;2&rarr;&times;5) + poisons; Shinobi Ki Arts (hold breath, wall-fall, water-walk, shadow-meld).</li>
+        </ul>
+
+        <h3>Part III: 2nd Edition <em>Al-Qadim</em> Classes</h3>
+        <ul>
+          <li><strong>Sha'ir (1d4 | Specialised Spellcasting | Cap 7th | Strong CHA, CON):</strong> Genie-Pact Warlock Patron (<code>Classes/Warlock.md</code>) or standalone summoner; bonded Elemental Gen familiar fetches spells across the planes on demand; Genie Parley (Lv 3/5); Petition Noble Genie (Lv 9) with Debt/hospitality costs.</li>
+          <li><strong>Barber (1d4 | Skilled Combat | Strong DEX, CHA):</strong> Urban chirurgeon &amp; gossip-broker; Chirurgeon's Chair (1d4 + INT mod Concussion Hits 1/day/patient; restore 1 Wound at Lv 7); Ear of the Souk; Arterial Cut (&times;2 die + bleed at Lv 3).</li>
+          <li><strong>Holy Slayer (1d4 | Skilled Combat | Strong DEX, INT):</strong> Sectarian vow-assassin (no private coin); Marked by Fate (+2 to hit &amp; Backstab vs. contract/studied foe); Zealot's Silence (+3 vs. ESP/charm + blade-venom).</li>
+          <li><strong>Mamluk (1d8 | Specialised | Strong STR, CON):</strong> Tattooed regiment soldier; Shield-Brother Wall (+1 AC &amp; anti-flanking beside ally); Weapon Mastery; +2 vs. Fear under banner; 2 attacks Lv 5, 3 Lv 13.</li>
+          <li><strong>Corsair (1d8 | Specialised | Strong DEX, CHA):</strong> Light/no armor swashbuckler; Sea-Legs (+1 AC, +2 Lv 8) &amp; Paired Steel (+1 to hit with scimitar + jambiya, off-hand 1d4 on natural 16+); 2 attacks Lv 5.</li>
+          <li><strong>Desert Rider (1d8 | Specialised | Strong STR, CON) &amp; Faris (1d8 | Expert | Cap 3rd Prayers):</strong> Horse/camel mounted archers &amp; lancers; Faris bound by the Law of Salt &amp; Hospitality with Lay on Hands and delayed prayers (Book of Prayers).</li>
+          <li><strong>Hakima, Kahin, Rawun, Zakharan Elemental Mage &amp; Ghul Lord:</strong> Tribal seeress (passive save vs. illusions/lies; Book of Prayers), desert idol-priest (lower-speed Stonetop Arcana; Beast Form Lv 7), poet of fate (Verse of Fate), four-element roll-to-cast mage, and taboo desert necromancer (Critical &amp; Backlash caster).</li>
+        </ul>
+      </section>
+
+      <!-- 1.4 Alignment -->
+      <section class="rule-section" id="alignment">
+        <div class="section-head">
+          <h2>Alignment</h2>
+          <span class="badge badge-stub">Placeholder</span>
+        </div>
+
+        <div class="placeholder-box">
+          <strong>To Be Written:</strong> Define the alignment axis (Lawful / Neutral / Chaotic and Good / Evil, or
+          three-point OSR alignment), how alignment interacts with Detect Evil and Protection from Evil,
+          and how Codes of Chivalry, Paladin Virtues, Eastern Honor, and Personal Taboos supersede or refine alignment.
+        </div>
+      </section>
+
+      <!-- 1.5 Character Hit Points -->
+      <section class="rule-section" id="character-hitpoints">
+        <div class="section-head">
+          <h2>Character Hit Points</h2>
+          <span class="badge badge-draft">Confirmed Draft</span>
+        </div>
+
+        <p>FifEd uses a <strong>Split Vitality</strong> system separating <strong>Concussion Hits</strong> (luck, stamina, bruising) from <strong>Wounds</strong> (actual bodily trauma).</p>
+
+        <ul>
+          <li>
+            <strong>Concussion Hits (First 10 Levels Only):</strong> Roll 1 die per level for Levels 1&ndash;10
+            (no fixed averages) and add your Constitution modifier <strong>once</strong> to the total pool:
+            <ul>
+              <li><strong>1d10:</strong> Barbarian, Duelist</li>
+              <li><strong>1d8:</strong> Fighter, Cavalier, Samurai, Bushi, Kensai, Sohei, Mamluk, Corsair, Desert Rider, Faris, Ranger, Paladin</li>
+              <li><strong>1d6:</strong> Cleric, Druid, Shukenja, Hakima, Kahin, The Open Hand (Monk), Bandit, Yakuza, Bard, Rawun</li>
+              <li><strong>1d4:</strong> Rogue (Thief), Assassin, Ninja, Holy Slayer, Barber, Sage, Magic-User, Wu Jen, Sha'ir, Zakharan Elemental Mage, Ghul Lord, Specialist Wizards</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Wounds (Uncapped):</strong> Gain <strong>1 Wound per level</strong> across all levels, plus your
+            <strong>highest ability modifier added once</strong> (which may also be Constitution).
+          </li>
+        </ul>
+      </section>
+
+      <!-- 1.6 Establishing the Characters -->
+      <section class="rule-section" id="establishing-the-characters">
+        <div class="section-head">
+          <h2>Establishing the Characters</h2>
+          <span class="badge badge-stub">Placeholder</span>
+        </div>
+
+        <div class="placeholder-box">
+          <strong>To Be Written:</strong> Step-by-step character generation procedure:
+          (1) Ability score rolling method (3d6 in order vs. 4d6 drop lowest),
+          (2) Choosing race and applying modifiers,
+          (3) Selecting class and recording Saving Throw tracks &amp; Proficiency tiers,
+          (4) Choosing starting age category &amp; stacking background/aging Basic skills,
+          (5) Rolling Level 1 Concussion Hits &amp; calculating Wounds,
+          (6) Recording starting languages, money, and equipment.
+        </div>
+      </section>
+
+      <!-- 1.7 Character Languages -->
+      <section class="rule-section" id="character-languages">
+        <div class="section-head">
+          <h2>Character Languages</h2>
+          <span class="badge badge-stub">Placeholder</span>
+        </div>
+
+        <div class="placeholder-box">
+          <strong>To Be Written:</strong> Number of starting languages (base Common + racial tongue + bonus languages
+          from Intelligence modifier or the <em>Languages &amp; Letters</em> scholarly specialty), literacy rules,
+          and secret class tongues (<em>Thieves' Cant</em>, <em>Druidic</em>, Wu Jen <em>Tengu &amp; Oni</em>).
+        </div>
+      </section>
+
+      <!-- 1.8 Money -->
+      <section class="rule-section" id="money">
+        <div class="section-head">
+          <h2>Money</h2>
+          <span class="badge badge-stub">Placeholder</span>
+        </div>
+
+        <div class="placeholder-box">
+          <strong>To Be Written:</strong> Coinage denominations (cp, sp, ep, gp, pp) and exchange rates,
+          starting wealth rolls by class, cost of living / upkeep between adventures,
+          and class-specific wealth obligations (Paladin 10% tithe, Shukenja vow of poverty, Yakuza tribute, Iscin 1,000 gp awakening debt).
+        </div>
+      </section>
+
+      <!-- 1.9 Age, Height, and Weight -->
+      <section class="rule-section" id="age-height-weight">
+        <div class="section-head">
+          <h2>Age, Height, and Weight</h2>
+          <span class="badge badge-draft">Aging Confirmed &middot; H/W Placeholder</span>
+        </div>
+
+        <h3>Human Aging Modifiers</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Human Age</th>
+                <th>Incremental Change</th>
+                <th>Cumulative Net Total</th>
+                <th>Basic Skills</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Young Adult</strong></td><td>14&ndash;20</td><td>+1 CON, &minus;1 WIS</td><td>+1 CON, &minus;1 WIS</td><td>2</td></tr>
+              <tr><td><strong>Mature</strong></td><td>21&ndash;40</td><td>+1 STR, +1 WIS</td><td>+1 STR, +1 CON</td><td>3</td></tr>
+              <tr><td><strong>Middle Aged</strong></td><td>41&ndash;60</td><td>&minus;1 STR*, &minus;1 CON, +1 INT, +1 WIS</td><td>+1 INT, +1 WIS</td><td>4</td></tr>
+              <tr><td><strong>Old</strong></td><td>61&ndash;90</td><td>&minus;2 STR, &minus;2 DEX, &minus;1 CON, +1 WIS</td><td>&minus;2 STR, &minus;2 DEX, &minus;1 CON, +1 INT, +2 WIS</td><td>5</td></tr>
+              <tr><td><strong>Venerable</strong></td><td>91&ndash;120</td><td>&minus;1 STR, &minus;1 DEX, &minus;1 CON, +1 INT, +1 WIS</td><td>&minus;3 STR, &minus;3 DEX, &minus;2 CON, +2 INT, +3 WIS</td><td>6</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="placeholder-box">
+          <strong>To Be Written:</strong> Non-human aging brackets, maximum lifespans, and racial Height &amp; Weight tables.
+        </div>
+      </section>
+
+      <!-- 1.10 Equipping the Characters -->
+      <section class="rule-section" id="equipping-the-characters">
+        <div class="section-head">
+          <h2>Equipping the Characters</h2>
+          <span class="badge badge-stub">Placeholder</span>
+        </div>
+
+        <div class="placeholder-box">
+          <strong>To Be Written:</strong> Starting gear packages vs. purchasing from <a href="equipment.html">Chapter 2: Equipment</a>,
+          base gear-slot limits (plus Fighter <em>Hauler</em> CON modifier bonus), and class restrictions
+          (Wizard arcane armor prohibition, Druid non-metal rule, Kensai mundane-only weapon rule, Ranger mount/pack limit).
+        </div>
+      </section>
+
+      <footer class="chapter-footer">
+        <a href="index.html">&larr; Home &amp; Core Rules</a>
+        <a href="equipment.html">Next: 2. Equipment &rarr;</a>
+      </footer>
+    </main>
+  </div>
+
+  <script src="nav.js"></script>
+</body>
+</html>

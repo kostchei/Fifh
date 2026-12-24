@@ -12,7 +12,7 @@ Use this page for Magic-User class features, arcane spellcasting, spellbook, and
 ## Core Abilities
 
 - Intelligence is the Magic-User spellcasting ability.
-- Magic-Users can cast Intelligence spells up to 9th level.
+- Magic-Users can cast Intelligence spells up to 9th level, with a maximum spell level equal to `floor(INT / 2)` (half Intelligence rounded down, up to 9th).
 - Spellbook: start with 6 1st-level spells plus your Intelligence modifier in additional spells. Add 2 spells of castable level per level gained, or more through the advancement table.
 - Arcane Recovery: once per Short Rest, regain expended spell slots with combined levels equal to half your Magic-User level (round up, minimum 1 level). No slot above 5th level.
 - Ritual Casting: cast any ritual spell in your spellbook without a spell slot; add 10 minutes to the casting time.

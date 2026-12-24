@@ -8,6 +8,7 @@ Design status: Confirmed core rules appear in Sections 1–5 and 7\. Section 6 r
 
 * **Shadowdark / AD\&D 1e–2e Power Calibration:** Active class abilities (*Kiai, Ki Frenzy, Battle Fury, Lay on Hands, Battle Chant*) use strict **daily limits** (typically **1/day** at 1st level, \+1/day every 4–5 levels) or **Shadowdark roll-to-use** (works until a failed check locks it until a full night's rest), never Short-Rest loops. Specialized traditions carry binding **Codes, Honor, or Taboos** whose violation revokes supernatural powers until atonement.  
 * **Standard Resolution:** All attacks, ability checks, skill rolls, roll-to-cast checks, and saving throws roll **1d20 \+ modifiers** against a target Armor Class (AC) or Difficulty Class (DC).  
+* **Stat to Hit Only (No Stat-to-Damage):** Ability modifiers (STR/DEX) apply to attack rolls only, never to damage rolls (Shadowdark rule). Damage is rolled as the straight weapon or unarmed die; extra damage comes strictly from class features (such as Fighter *Weapon Mastery*, Monk *+1/2 level* weapon damage, and Thief *Backstab* multipliers) and magic items.  
 * **No Bonus Actions:** The Bonus Action mechanic does not exist. Abilities, off-hand attacks, class features, and spells that traditionally use a Bonus Action are folded into your Movement, integrated into your standard Action, triggered on a hit, or handled as a Reaction.  
 * **Difficulty Benchmarks:** Easy **DC 9**, Normal **DC 12**, Hard **DC 15**, Extreme **DC 18** (Shadowdark scale). Prolonged arcane research uses **DC \= 5 x spell level**.
 
@@ -51,7 +52,7 @@ Saving throws are rolled by ability score using three class-assigned progression
 | **Rogue (Thief) / Assassin / Ninja / Holy Slayer** | Dexterity, Intelligence | Strength, Constitution | Wisdom, Charisma |
 | **Yakuza / Barber** | Dexterity, Charisma | Intelligence, Constitution | Strength, Wisdom |
 | **Sage** | Intelligence, Wisdom | Constitution, Charisma | Strength, Dexterity |
-| **Magic-User / Wu Jen / Evoker / Necromancer / Alchemist / Ghul Lord** | Intelligence, Wisdom | Constitution, Charisma | Strength, Dexterity |
+| **Magic-User / Wu Jen / Evoker / Dark Magist / Defiler / Necromancer / Alchemist / Ghul Lord** | Intelligence, Wisdom | Constitution, Charisma | Strength, Dexterity |
 | **Illusionist / Zakharan Elemental Mage** | Intelligence, Dexterity | Wisdom, Charisma | Strength, Constitution |
 | **Mentalist** | Intelligence, Charisma | Wisdom, Constitution | Strength, Dexterity |
 | **Sha'ir / Sorcerer / Warlock / Spellfire Caster** | Charisma, Constitution | Dexterity, Wisdom | Strength, Intelligence |
@@ -129,32 +130,85 @@ Standard 5e knowledge skills (*Arcana, History, Religion, Nature*) and *Medicine
 
 ## Global Magic Rules
 
-* **Four-Tier Spell Level Ceiling:**  
-  * **9th-Level Cap:** Generalist Magic-Users (1st–9th level).  
-  * **7th-Level Cap:** All Specialist Wizards (8 schools), Wu Jen, Sha'ir, Zakharan Elemental Mages, Ghul Lords, Shukenja, Hakima, Kahin, Clerics, Druids, Divine Channelers, and Spellfire Casters. *(Clerics may access a single 8th-level spell cast via Greater Divine Intervention.)*  
-  * **6th-Level Cap:** Sages (1st–6th level).  
-  * **3rd-Level Cap:** Bards, Rawuns, Rangers, Faris, and Sohei (1st–3rd level). *(Paladins access delayed **1st–4th-level** 1e Cleric prayers starting at **Level 9**.)*  
 * **Armor Prohibition:** You cannot cast Wizard/arcane spells while wearing armor. Acquiring armor training through feats or other features does not bypass this restriction. *(Divine casters—Clerics, Druids, Rangers, Paladins—and Bards in light armor follow their class armor rules.)*  
 * **Identifying & Attuning Magic Items:**  
   * *Legend Lore* is a **1st-level ritual** requiring a pearl worth 100+ GP; prolonged visual examination reveals progressively deeper lore.  
   * *Identify* is a **5th-level spell** (not a ritual) that consumes 250+ GP of incense and four ivory strips worth 50+ GP each.  
   * **Cursed Items:** Attuning to a magic item does not reveal whether it is cursed.
 
-## Casting Traditions & The Eight Specialist Schools
+## The Eight Books of Magic
 
 All primary arcane casters are **Specialised** in Spellcasting, **Basic** in Combat, and roll **1d4 Concussion Hits** (Lv 1–10) \+ Wounds.
 
-* **Magic-User (Generalist — Cap 9th):** Uses AD\&D known and prepared Vancian spellcasting. Only class capable of 8th- and 9th-level arcane spells.  
-* **Cleric (Divine — Cap 7th \+ 1x 8th Intervention):** Expert in Spellcasting and Combat. Casts healing, buff, and reversible spells governed by a **Faith** ability score (starts equal to Wisdom, can diverge in play, and serves as the Cleric's primary level-up stat for attack rolls and save DCs). *Greater Divine Intervention* grants a single 8th-level spell cast.  
-* **Druid (Primal — Cap 7th):Expert** in Spellcasting and Combat. Casts nature, weather, beast, and elemental spells using Wisdom (see Section 6).  
-* **Mentalist \[Enchantment\], Divine Channeler & Spellfire Caster (Cap 7th):** Uses Rolemaster Power Points, learned spell lists, and a skill roll to cast. Depleting your Power Point pool degrades your casting roll: **\-2** at 3/4 or less, **\-4** at 1/2 or less, and **\-6** at 1/4 or less. A failed roll does not expend the spell unless you roll a natural 1 or miss the required total by 20 or more, which triggers a mishap.  
-* **Sorcerer \[Abjuration\] (Cap 7th):** Abjuration and Air specialist using 5e spell slots and equivalent subclasses.  
-* **Illusionist \[Illusion\] (Cap 7th):** Standalone Illusion specialist using pure Shadowdark roll-to-cast ("it works until it doesn't"). Roll 1d20 \+ Spellcasting bonus \+ Intelligence modifier against the spell DC. On a success, the spell takes effect and is not expended; ongoing illusions require a Focus check each round to sustain. On a failure, the spell fails and cannot be cast again until you finish a Long Rest. A natural 20 doubles a numerical effect; a natural 1 triggers an arcane mishap.  
-* **Evoker \[Evocation\] (Cap 7th):** Uses Shadowdark roll-to-cast paired with the Bright Wizard Combustion/charge mechanic—continued casting builds charge that widens both your critical hit range and your fumble/backlash range.  
-* **Necromancer \[Necromancy\] (Cap 7th):** Uses Stonetop Major and Minor Arcana rules. Spells are unearthed in ruins, ancient tomes, or dark folk traditions (late-Numenorean style) as fully player-facing double-sided cards with 1–5 concrete unlock prerequisites/sacrifices and baked-in risks.  
-* **Alchemist \[Transmutation\] (Cap 7th):** Covers all Wizard Transmutation spells plus object-focused Divination spells, combining WoW crafter rules with Shadowdark roll-to-cast.  
-* **Diviner \[Divination\] (Cap 7th):** Combines Mythic Theros Oracle mechanics with Shadowdark roll-to-cast on a Cleric-style chassis.  
-* **Warlock \[Conjuration\] (Cap 7th):** Conjuration specialist granted spells through a dark patron, governed by Shadowdark roll-to-cast and *Edge of the Empire* cost/threat construction to keep patron power in check.
+| Book | Engine | Classes | What the Title Tells the Player |
+| :--- | :--- | :--- | :--- |
+| **Book of Memory** | Vancian | Magic-User, Wu Jen, Sage | *You memorise spells in advance, and casting one wipes it from your mind.* |
+| **Book of Prayers** | Faith roll-to-cast | Cleric, Paladin, Shukenja, Hakima, Sohei, Faris | *You ask, and your god may refuse.* |
+| **Book of Secrets** | Stonetop Arcana | Druid, Kahin, Ranger, Necromancer | *You find magic, then pay to unlock it.* |
+| **Book of Disciplines** | Rolemaster Power Points | Mentalist, Divine Channeler, Spellfire Caster, Bard | *You train in set paths and tire as you draw on them.* |
+| **Book of Birthrights** | 5e spell slots | Sorcerer | *You were born with it.* |
+| **Book of Fickle Arts** | Shadowdark roll-to-cast | Illusionist, Alchemist, Diviner, Zakharan Elemental Mage | *It works until it doesn't.* |
+| **Book of Ruin** | Charge & Backlash | Evoker, Dark Magist, Defiler, Ghul Lord | *Power builds until it ruins your enemy or you.* |
+| **Book of Pacts** | Patron Debt | Warlock (including Sha'ir & Dark Sun Templar) | *You borrowed it, and the debt will be called in.* |
+
+### 1. Book of Memory *(Vancian)*
+*You memorise spells in advance, and casting one wipes it from your mind.*
+* **Magic-User (Cap 9th):** AD\&D known and prepared Vancian spellcasting; the only class capable of 8th- and 9th-level arcane spells, with maximum spell level equal to **`floor(INT / 2)`** (half Intelligence rounded down, up to 9th).
+* **Wu Jen (Cap 7th):** Vancian prepared Five Elements & spirit magic, bound by progressive eccentric Personal Taboos.
+* **Sage (Cap 6th):** Unlocks 1 spell level via research at **Lv 1, 3, 7, 11, 15, and 19**, may learn or research up to their **INT modifier** spells per spell level (max spell level **`INT − 12`**; research `DC = 5 x spell level`), and may memorize at most **1 spell per spell level**.
+
+### 2. Book of Prayers *(Faith Roll-to-Cast)*
+*You ask, and your god may refuse.*
+* Governed by the **Faith** ability score (starts equal to Wisdom, can diverge in play, and serves as the primary casting stat). **Stat-Gated Ceiling:** capped at **5th-level** prayers by default, rising to **6th level** with **Faith or Wisdom 17**, and **7th level** with **Faith or Wisdom 18+** (within each class's own tier cap). Roll `1d20 + Spellcasting bonus + Faith modifier` against the spell DC: on a success, the prayer takes effect and is not expended; on a failure, it locks until a Long Rest; on a **natural 20**, double one numerical effect; on a **natural 1**, you incur **Divine Displeasure**—the prayer fails and remains locked until you perform **Penance / Atonement** (sacrifice, charity, prayer, or a rite of contrition) rather than triggering an arcane mishap.
+* **Cleric (Cap 7th + 1x 8th Intervention):** Expert in Spellcasting and Combat; healing, buff, and reversible prayers + *Turn Undead* (roll-to-turn); *Greater Divine Intervention* grants a single 8th-level cast at Lv 15.
+* **Shukenja & Hakima (Cap 7th):** Expert in Spellcasting; Shukenja channels mountain-spirit, purification, weather, and healing prayers; Hakima channels divination, water, protection, and healing prayers.
+* **Paladin (Cap 4th, starts Lv 9):** Delayed non-reversed 1e Cleric prayers (1st Lv 9, 2nd Lv 11, 3rd Lv 13, 4th Lv 15).
+* **Sohei & Faris (Cap 3rd, starts Lv 5):** Delayed temple/faith prayers (1st Lv 5, 2nd Lv 9, 3rd Lv 13).
+
+### 3. Book of Secrets *(Stonetop Arcana)*
+*You find magic, then pay to unlock it.*
+* Uses **Stonetop Major and Minor Arcana** rules: spells and rites are unearthed from ruins, dark tomes, sacred groves, ancient idols, or old-world traditions as player-facing double-sided cards with 1–5 concrete unlock prerequisites/sacrifices and baked-in risks.
+* **Druid (Cap 7th):** Expert in Spellcasting and Combat; Wisdom-governed nature, weather, beast, and elemental Arcana.
+* **Kahin (Cap 7th) & Ranger (Cap 3rd, starts Lv 5):** **Lower-speed Arcana users** who unlock and accumulate primal Arcana at a slower pace.
+* **Necromancer (Cap 7th):** Dark folk and late-Numenorean necromantic Arcana unearthed from ruins and forbidden tomes.
+
+### 4. Book of Disciplines *(Rolemaster Power Points)*
+*You train in set paths and tire as you draw on them.*
+* Uses Rolemaster Power Points, learned spell lists, and a skill roll to cast. Depleting your Power Point pool degrades your casting roll: **\-2** at 3/4 or less, **\-4** at 1/2 or less, and **\-6** at 1/4 or less. A failed roll does not expend the spell unless you roll a natural 1 or miss the required total by 20 or more, which triggers a mishap.
+* **Mentalist \[Enchantment\], Divine Channeler & Spellfire Caster (Cap 7th):** Full Power Point progression.
+* **Bard (Cap 3rd, starts Lv 2):** **Slow-progression** Power Point casting.
+
+### 5. Book of Birthrights *(5e Spell Slots)*
+*You were born with it.*
+* **Sorcerer \[Abjuration & Air\] (Cap 7th):** Uses **5e spell slots** (capped at 7th level) and chooses a **Sorcerous Origin (Subclass)** at Level 1:
+  * **Draconic Bloodline (Draconic Sorcery):** Dragon-blooded resilience (natural scales/extra vitality) and elemental affinity.
+  * **Wild Magic:** Chaotic surges, Tides of Chaos, and fate-bending rolls.
+  * **Storm Sorcery:** Air, wind, and lightning mastery with tempestuous mobility.
+  * **Shadow Magic:** Shadowfell lineage with darkvision, death-warding, and Hound of Ill Omen.
+  * **Divine Soul:** Celestial or planar bloodline granting access to Cleric prayers alongside Sorcerer spells.
+  * **Aberrant Mind (Aberrant Sorcery):** Far-Realm psionic telepathy and mind-warping spells.
+  * **Lunar Sorcery:** Shifting Full, New, and Crescent moon phases granting phase-bound spell sets.
+
+### 6. Book of Fickle Arts *(Shadowdark Roll-to-Cast)*
+*It works until it doesn't.*
+* Roll `1d20 + Spellcasting bonus + casting stat modifier` against the spell DC. On a success, the spell takes effect and is not expended; on a failure, it locks until a Long Rest. A natural 20 doubles a numerical effect; a natural 1 triggers an arcane mishap.
+* **Illusionist \[Illusion\] (Cap 7th):** Pure Shadowdark roll-to-cast; ongoing illusions require a Focus check each round to sustain.
+* **Alchemist \[Transmutation\] (Cap 7th):** Wizard Transmutation + object-focused Divination spells, combining WoW crafter rules with Shadowdark roll-to-cast.
+* **Diviner \[Divination\] (Cap 7th):** Mythic Theros Oracle mechanics with Shadowdark roll-to-cast on a Cleric-style chassis.
+* **Zakharan Elemental Mage (Cap 7th):** Masters Flame, Sand, Sea, or Wind (+1 chosen element; barred from opposing element).
+
+### 7. Book of Ruin *(Charge & Backlash)*
+*Power builds until it ruins your enemy or you.*
+* Standalone class book: [`Classes/Evoker-and-Dark-Magist.md`](Classes/Evoker-and-Dark-Magist.md). Uses Shadowdark roll-to-cast paired with a 0–5 **Charge & Backlash** meter—continued volatile casting widens both your Critical Cast range (up to 15–20) and your self-damaging Backlash range (up to 1–6).
+* **Evoker (Cap 7th):** *Combustion* (flame, lightning, force).
+* **Dark Magist (Cap 7th):** *Dark Magic / Dhar* (shadow, frost, curse, soul-siphon).
+* **Defiler (Cap 7th — *Dark Sun*):** Self-inclusive necrotic/Charisma-save defiling radius paired with the *Ash-Mantle* concentration ritual.
+* **Ghul Lord (Cap 7th — *Al-Qadim*):** Taboo desert necromancer commanding 1 HD/level undead with progressive corruption.
+
+### 8. Book of Pacts *(Patron Debt)*
+*You borrowed it, and the debt will be called in.*
+* Standalone class book: [`Classes/Warlock.md`](Classes/Warlock.md).
+* **Warlock (Cap 7th):** Fewer known spells (2–10, Shadowdark roll-to-cast with Charisma), **Eldritch Invocations**, **Otherworldly Patrons** (**Noble Genie / *Sha'ir***, **Sorcerer-King / *Dark Sun* Templar**, **Fiend**, **Archfey**, **Great Old One**, **Celestial**, **Hexblade**, **Fathomless**, **Undead**, and **The Vestige**), and the ***Edge of the Empire* Patron Debt (Obligation) system**.
 
 # 6\. Complete Class Roster (Shadowdark & AD\&D 1e/2e Scale)
 
@@ -194,7 +248,7 @@ Only four baseline classes gain permanent **Advantage on all d20 rolls** with th
 
 * **Vitality & Saves:** **1d8** Concussion Hits (Lv 1–10) \+ Wounds \| **Strong (+2):** DEX, WIS \| **Medium (+1):** STR, CON \| **Weak (+0):** INT, CHA.  
 * **Gear & Skills:** Light/Medium armor, shields, all weapons. **Expert** Combat; **Basic** *The Natural World*; **Expert** 1 *Survival* terrain & *Bestiaries (Tracking)*; **Skilled** *Move Silently* & *Hide in Shadows*.  
-* **Features (1e AD\&D):** Surprise foes 1–3 on d6 in wilds (surprised only on 1 on d6). *Giant & Raider Enemy:* **\+1 damage per 3 levels** vs. humanoids/giant-kin (*goblins, orcs, gnolls, ogres, trolls, giants*). **2 attacks/round at Lv 5**. Delayed **1st–3rd-level** Druid spells starting at **Level 5** (1st Lv 5, 2nd Lv 9, 3rd Lv 13). Must own only what mount/pack can carry.
+* **Features (1e AD\&D):** Surprise foes 1–3 on d6 in wilds (surprised only on 1 on d6). *Giant & Raider Enemy:* **\+1 damage per 3 levels** vs. humanoids/giant-kin (*goblins, orcs, gnolls, ogres, trolls, giants*). **2 attacks/round at Lv 5**. Delayed **1st–3rd-level** Druid magic starting at **Level 5** (1st Lv 5, 2nd Lv 9, 3rd Lv 13) as a **lower-speed Stonetop Arcana** user. Must own only what mount/pack can carry.
 
 ### **Cavalier (1e *Unearthed Arcana*)**
 
@@ -224,28 +278,44 @@ Only four baseline classes gain permanent **Advantage on all d20 rolls** with th
 
 ### **Cleric & Druid**
 
-* **Cleric (1d6 Concussion \| Expert Combat & Spellcasting \| Cap 7th \+ 1x 8th):** Light/Medium armor & shields (Heavy for militant orders); **Faith** stat governs reversible spells and *Turn Undead* (roll-to-turn, locks on failure per encounter); *Greater Divine Intervention* (Lv 15, 1x 8th-level cast).  
-* **Druid (1d6 Concussion \| Expert Combat & Spellcasting \| Cap 7th):** Non-metal leather/wooden shields; sickle, staff, spear, sling; *Druidic*; **Basic** *Natural World* (**Expert** *Herbalism*). Lv 3: identify flora/fauna/pure water & pass through overgrowth. Lv 5: \+2 saves vs. fire/lightning/fey. **Lv 7 Wild Shape (1e AD\&D):** Shift into normal bird, reptile, or mammal (**1/day each**, healing 1d6 Concussion Hits, keeping own Wounds).
+* **Cleric (1d6 Concussion \| Expert Combat & Spellcasting \| Cap 7th \+ 1x 8th):** Light/Medium armor & shields (Heavy for militant orders); **Faith** stat governs reversible prayers via **Book of Prayers** (nat 1 requires Penance/Atonement) and *Turn Undead* (roll-to-turn, locks on failure per encounter); *Greater Divine Intervention* (Lv 15, 1x 8th-level cast).  
+* **Druid (1d6 Concussion \| Expert Combat & Spellcasting \| Cap 7th):** Non-metal leather/wooden shields; sickle, staff, spear, sling; *Druidic*; **Basic** *Natural World* (**Expert** *Herbalism*). Channels primal magic via **Stonetop Major and Minor Arcana** (double-sided unearthed rite/relic cards with prerequisites and risks). Lv 3: identify flora/fauna/pure water & pass through overgrowth. Lv 5: \+2 saves vs. fire/lightning/fey. **Lv 7 Wild Shape (1e AD\&D):** Shift into normal bird, reptile, or mammal (**1/day each**, healing 1d6 Concussion Hits, keeping own Wounds).
 
-### **The Open Hand (Monk — Subclass-Free 1e OA Modular Styles, Recalibrated)**
+### **Monk (1e AD\&D — Odd-Level Chassis & 2d6 Talent Table)**
 
 * **Vitality & Saves:** **1d6** Concussion Hits (Lv 1–10) \+ Wounds \| **Strong (+2):** DEX, WIS \| **Medium (+1):** STR, CON \| **Weak (+0):** INT, CHA.  
-* **Gear & Baseline:** No armor/shields; Unarmed (1d4, DEX or STR—stat mod applies to **first** unarmed hit per round only) & **Open Hand Weapons** (*staff/bo, spear, club/tonfa, dagger, shortsword, kama, shuriken, kusari*). **Expert** Combat, *Acrobatics*, *Climb*. Unarmored AC \= 10 \+ DEX \+ WIS; **2 unarmed attacks/round** as your Attack action (**3 at Lv 13**); \+5 ft Speed at Lv 3, 7, 11, 15\.  
-* **Odd-Level Style Ranks (1 Tier at Lv 1, 3, 5, 7, 9, 11, 13, 15, 17, 19 \| Save DC \= 10 \+ half level \+ WIS/DEX):**  
-  * **1\. Hard Style (4 Tiers):** *I (Lv 1+):* Unarmed **1d6**. *II (Lv 3+):* Unarmed **1d8**; smash wood/tile unharmed. *III (Lv 7+):* Unarmed **1d10**, counts as **\+1 magic weapon**. *IV (Lv 11+):* Unarmed **1d12** (+1 magic); **1/day** *Weapon-Shatter* strike vs. nonmagical weapon/shield (save negates).  
-  * **2\. Grappling Style (4 Tiers):** *I (Lv 1+):* Unarmed hit may start a contested **grapple**; Reaction **DC 15 DEX save** to deflect 1 physical missile. *II (Lv 3+):* Move at **normal Speed** with a grappled foe of your size or smaller; deal base unarmed die hold damage OR contested **disarm** on maintained grapple. *III (Lv 7+):* Forgo 1 attack vs. held foe to **Throw** 10 ft Prone (1d6) or **Choke** (CON save after 2 held rounds or unconscious 1d4 rounds). *IV (Lv 11+):* **1/round Reaction** on adjacent melee miss to trip or grapple.  
-  * **3\. Shadow Style (4 Tiers — 1e OA):** *I (Lv 1+):* **Expert** *Hide in Shadows* & *Move Silently*; palm-weapon concealment. *II (Lv 3+):* **0 fall damage up to 20 ft** (40 ft Lv 9\) within 1 ft of a wall; **1/day** hold breath 1 round/level. *III (Lv 7+):* **1/day** run across calm water 5 ft/level; **1/day** ambush hit silences target 1 round (CON save). *IV (Lv 11+):* Unseen while motionless in natural shadow; **1/day** 20-ft shadow-slip.  
-  * **4\. Drunken Style (3 Tiers):** *I (Lv 1+):* Fight **Prone** with no penalty (foes gain no melee bonus); stand for 5 ft move; jugs/benches count as 1d4 weapons. *II (Lv 5+):* \+2 AC vs. Opportunity Attacks; Advantage to feign stupor & resist alcohol/toxins. *III (Lv 9+):* **1/day** (+1 Lv 15\) Reaction on melee miss near 2+ foes to redirect attack onto adjacent creature.  
-  * **5\. Internal Style (3 Tiers):** *I (Lv 1+):* 4-hr meditation \= sleep; *Catalepsy* feign death 10 min/level; **1/day** out-of-combat breath-heal 1d4 \+ WIS Concussion Hits. *II (Lv 5+):* **1/day** (+1 Lv 11\) *Nerve Pinch* CON save or Stunned 1 round; \+2 saves vs. fear/hypnosis/ESP. *III (Lv 13+):* **1/week** *Quivering Palm* vs. \<= your HD/level (CON save within 1 day/level or 1d6 direct Wounds, 0 on save).
+* **Gear & Skills:** No armor or shields. Proficient with **Monk Weapons** (*bo/staff, club, dagger, hand axe, javelin, spear, shortsword, crossbow, polearms*). **Expert** Combat, *Acrobatics, Athletics*; **Skilled** *Move Silently, Hide in Shadows, Perception*; **Basic** *Find Traps, Remove Traps, Pick Locks*.  
+* **Automatic Level 1 Baseline:**  
+  * *Unarmored Defense:* `AC = 10 + DEX + WIS` while unarmored without a shield.  
+  * *Open-Hand Combat:* Unarmed strikes (fists, kicks, knees, elbows—no free hand required) use DEX or STR **to-hit** and roll the Monk's unarmed die (no stat mod to damage).  
+  * *Open-Hand Stun:* Whenever an unarmed attack beats the target's AC by **5 or more**, the target is **Stunned** (1 round no save, or CON save vs. 1d4 rounds).  
+  * *Monk Weapon Damage Bonus:* Add **\+1 damage per 2 Monk levels** (+1/2 level, rounded down) to successful attacks with Monk weapons.  
+* **Automatic Odd-Level Progression:**  
+  * *Unarmed Die:* **1d4** (Lv 1), **1d6** (Lv 3), **1d8** (Lv 5), **1d10** (Lv 9), **1d12** (Lv 13), **2d6** (Lv 17).  
+  * *Open-Hand Attacks/Round:* **1** (Lv 1–6), **2** (Lv 7), **3** (Lv 11), **4** (Lv 15).  
+  * *Monk Weapon Attacks/Round:* **1** (Lv 1–8), **2** (Lv 9), **3** (Lv 17; +1 every 8 levels open-ended).  
+  * *Unarmored Movement:* \+5 ft at Lv 3, \+10 ft at Lv 7, \+15 ft at Lv 11, \+20 ft at Lv 15.  
+* **Even-Level 2d6 Talent Table (Gain Next Unowned Step in Track):**  
+  * **2 — Quivering Palm (Limit 1):** **1/week** unarmed strike sets lethal vibrations in a living foe of **HD \<= your level**; trigger within 1 day/level (CON save or death / 1d6 direct Wounds).  
+  * **3 — Death Blow (Limit 1):** Against a **Stunned** foe (or on a hit beating AC by 10+), unarmed strikes deal **1 direct Wound** bypassing Concussion Hits.  
+  * **4 — Evasion (Limit 2):** (1) **0 damage** on a successful save vs. area effects; (2) **half damage** even on a failed save.  
+  * **5 — Iron Mind (Limit 3):** (1) *Mind Mask* (Advantage vs. ESP/mind-reading); (2) *Calm Spirit* (+2 saves vs. Charm/Hypnosis/Suggestion/Beguiling); (3) *Unbreakable Will* (immune to *Geas/Quest*, treated as 18 INT vs. telepathy/psionics).  
+  * **6 — Agile Defense (Limit 3):** (1) *Deflect Missiles* (Reaction DEX save to deflect 1 non-magical missile/round); (2) *Slow Fall* (0 fall damage up to 30 ft near a wall); (3) *Feather Descent* (0 fall damage from any height within 8 ft of a wall).  
+  * **7 — Attribute / Feat (DEX/WIS, Limit 4):** \+2 to DEX or WIS (or \+1 to both), up to 20, or a Feat.  
+  * **8 — Weapon Mastery (5e, Limit 3):** Unlock the **5e Weapon Mastery property** for 1 proficient Monk weapon per roll.  
+  * **9 — Body Purity (Limit 2):** (1) *Immaculate Body* (immune to disease, *Haste*, and *Slow*); (2) *Venom Immunity* (immune to all poisons).  
+  * **10 — Ascetic Trance (Limit 2):** (1) *Feign Death* (cataleptic trance 2 turns/level); (2) *Self-Healing* (**1/day** out-of-combat heal `1d4 + 1 + Lv/2` Concussion Hits).  
+  * **11 — Voice of Nature (Limit 2):** (1) *Speak with Animals* at will; (2) *Speak with Plants* at will.  
+  * **12 — Grandmaster's Choice:** Choose any result on this table.
 
 ### **Bandit, Bard, Rogue (Thief), Assassin, Sage & Primary Wizards (Recalibrated)**
 
 * **Bandit (1d6 Concussion \| Expert Combat):** Light/Medium armor & shields. \+1 to hit and \+1d4 damage when outnumbering 2-to-1 or in Round 1 ambush (may deal nonlethal knockout); 1/encounter *Dirty Trick* (grit/trip, DEX save); **2 attacks at Lv 7**.  
-* **Bard (1d6 Concussion \| Skilled Combat \| Cap 3rd-Lv Spells):** Light armor (no shield); **Charisma Advantage**; **Expert** *Performance & Persuasion*. *Battle Chant / Fascinate* (**1/day** \+ 1/4 levels: allies within 30 ft gain \+1 to hit and Fear saves while chanting). 1st–3rd level spells from Lv 2 *(or spell-less* **Warden**: Medium armor/shield, Expert Combat, rumor network).  
+* **Bard (1d6 Concussion \| Skilled Combat \| Cap 3rd-Lv Spells):** Light armor (no shield); **Charisma Advantage**; **Expert** *Performance & Persuasion*. *Battle Chant / Fascinate* (**1/day** \+ 1/4 levels: allies within 30 ft gain \+1 to hit and Fear saves while chanting). 1st–3rd level **slow-progression Power Point** spells from Lv 2 *(or spell-less* **Warden**: Medium armor/shield, Expert Combat, rumor network).  
 * **Rogue / Thief (1d4 Concussion \| Skilled Combat):** Light armor (no shield); **Dexterity Advantage**; **Expert** in 8 core thief skills; **Basic** *Runes & Ciphers*; *Thieves' Cant*. **Backstab:** Unaware/behind melee strike (or hidden shot \<=30 ft) grants **\+4 to hit** and **x2 weapon die** (Lv 1), **x3** (Lv 5), **x4** (Lv 9), **x5** (Lv 13). *Decipher Script* (Lv 4); *Read Scrolls* (Lv 10, backfire on fail). *(No Uncanny Dodge/Evasion.)*  
 * **Assassin (1d4 Concussion \| Skilled Combat):** Light armor (no shield); **Expert** thief skills \+ *Disguise* & *Poisons*; Advantage on *Disguise, Hide, Move Silently* (no blanket DEX Advantage); 1 Weapon Mastery; Backstab (x2\-\>x5); **Lv 3 Death Study:** 3-round unseen study \+ melee Backstab forces CON save or 1d4 direct Wounds.  
-* **Sage (1d4 Concussion \| Basic Combat \| Cap 6th-Lv Spells):** No armor; **Intelligence Advantage**; **Basic** 1 Knowledge Domain, **Expert** 1–2 specialties, **Skilled** 1 cross-domain specialty. \+2 on 10-min+ book inquiry; **1/day** *Held Spell* (Lv 3); \+2 *Monograph* tome (Lv 5); 1st–5th level scholarly spells \+ 6th-level *Research Arcanum* rituals (DC \= 5 x spell level).  
-* **Primary Arcane Casters (1d4 Concussion \| Specialised Spellcasting, Basic Combat):** No armor; governed by Section 5 engines (*Magic-User* \[9th Vancian\], *Illusionist, Evoker, Necromancer, Alchemist, Diviner, Warlock, Sorcerer, Mentalist, Spellfire Caster* \[7th cap\]).
+* **Sage (1d4 Concussion \| Basic Combat \| Cap 6th-Lv Spells):** No armor; **Intelligence Advantage**; **Basic** 1 Knowledge Domain, **Expert** 1–2 specialties, **Skilled** 1 cross-domain specialty. \+2 on 10-min+ book inquiry; **1/day** *Held Spell* (Lv 3); \+2 *Monograph* tome (Lv 5); scholarly **Vancian** magic unlocking 1 spell level from research at **Lv 1, 3, 7, 11, 15, and 19** (up to **INT modifier** spells known/researched per spell level; max **1 memorized spell per spell level**; max spell level **`INT − 12`**; research `DC = 5 x spell level`).  
+* **Primary Arcane Casters (1d4 Concussion \| Specialised Spellcasting, Basic Combat):** No armor; governed by Section 5 engines (*Magic-User* \[9th Vancian\], *Illusionist, Necromancer, Alchemist, Diviner, Sorcerer, Mentalist, Spellfire Caster* \[7th cap\]). **Warlock** ([`Classes/Warlock.md`](Classes/Warlock.md)) and **Evoker & Dark Magist** ([`Classes/Evoker-and-Dark-Magist.md`](Classes/Evoker-and-Dark-Magist.md)) each have their own standalone class books.
 
 ## Part II: 1st Edition *Oriental Adventures* Classes
 
@@ -280,13 +350,13 @@ Eastern / Kara-Tur classes observe **Honor** (dishonorable acts impose \-4 on cl
 * **Features:**  
   * *Temple Weapon Focus (Lv 1):* **\+1 to hit and \+1 damage** with one chosen monastery weapon.  
   * *Ki Frenzy (Lv 3 — 1/day, \+1/day at Lv 8 & 13):* For 1 turn (10 rounds), gain **\+1 AC**, **\+10 ft Speed**, **\+1 to hit/damage**, **\+1 all saves**, and deflect 1 missile/round on a **DC 15 DEX save**.  
-  * *Final Word & Minor Prayers (Lv 5+):* At **0 Concussion Hits**, remain conscious and keep fighting on Wounds (\+1 to hit/damage) until combat ends or Wounds reach 0\. Cast **1st–3rd-level** Shukenja warding/healing prayers starting at **Level 5** (1st Lv 5, 2nd Lv 9, 3rd Lv 13); **2 attacks/round at Level 7**.
+  * *Final Word & Minor Prayers (Lv 5+):* At **0 Concussion Hits**, remain conscious and keep fighting on Wounds (\+1 to hit/damage) until combat ends or Wounds reach 0\. Channel **1st–3rd-level** Shukenja warding/healing prayers starting at **Level 5** via **Book of Prayers** (1st Lv 5, 2nd Lv 9, 3rd Lv 13); **2 attacks/round at Level 7**.
 
 ### **Shukenja (Wandering Mountain Priest — 1e OA)**
 
 * **Vitality & Saves:** **1d6** Concussion Hits (Lv 1–10) \+ Wounds \| **Strong (+2):** WIS (Faith), CHA \| **Medium (+1):** STR, CON \| **Weak (+0):** DEX, INT.  
 * **Ascetic Vows:** Padded/leather robes (no metal armor/shields); staff, spear, sling (max 2 weapons). Bound by **Poverty, Non-Violence & Vegetarianism** (must donate excess wealth to shrines/poor and avoid needless killing of living mortals; full zeal against evil spirits/undead). **Expert** Spellcasting, **Skilled** Combat (1d4 basic unarmed defense).  
-* **Features:** Casts 1st–7th level spirit, divination, purification, weather, and healing prayers (*Augury, Advice, Commune with Spirit, Cure, Calm, Abjure*). 4-hr meditation \= full sleep. *Ki Saving Grace:* **1/day** (+1/4 levels) declare before rolling to add **\+3 to any saving throw**.
+* **Features:** Channels 1st–7th level spirit, divination, purification, weather, and healing prayers (*Augury, Advice, Commune with Spirit, Cure, Calm, Abjure*) via **Book of Prayers** (Faith). 4-hr meditation \= full sleep. *Ki Saving Grace:* **1/day** (+1/4 levels) declare before rolling to add **\+3 to any saving throw**.
 
 ### **Wu Jen (Sorcerer of the Five Elements — 1e OA)**
 
@@ -308,7 +378,9 @@ Eastern / Kara-Tur classes observe **Honor** (dishonorable acts impose \-4 on cl
 
 ## Part III: 2nd Edition *Al-Qadim* Classes (Expanded from *Arabian Adventures* Kits)
 
-### **Sha'ir (Genie-Pact Summoner)**
+### **Sha'ir (Genie-Pact Warlock Patron / Summoner)**
+
+*Can be played as the **Noble Genie Patron** for the standalone **Warlock** class (see [`Classes/Warlock.md`](Classes/Warlock.md)), combining Gen spell-fetching with Invocations and the Edge of the Empire Debt system, or standalone as below:*
 
 * **Vitality & Saves:** **1d4** Concussion Hits (Lv 1–10) \+ Wounds \| **Strong (+2):** CHA, CON \| **Medium (+1):** DEX, WIS \| **Weak (+0):** STR, INT.  
 * **Gear & Skills:** No armor; mandatory Quarterstaff \+ *jambiya*/dagger, dart, sling. **Specialised** Spellcasting, **Basic** Combat; **Expert** *Cosmology & Planar Lore (Genies)*; **Skilled** *Persuasion*. Cannot craft permanent magic items.  
@@ -347,15 +419,15 @@ Eastern / Kara-Tur classes observe **Honor** (dishonorable acts impose \-4 on cl
 ### **Desert Rider & Faris**
 
 * **Desert Rider (1d8 Concussion \| Strong STR, CON \| Specialised Combat):** Light armor & hide shield; lance, scimitar, composite bow. **Expert** *Riding (Horse/Camel)* & *Survival (Desert)*. Fire bows at full gallop with **no penalty**; **x2 mounted lance charge damage** (Lv 1); swift desert steed (1.5x overland travel, Lv 3); **2 attacks/round at Lv 5**.  
-* **Faris — Holy Cavalier of Fate (1d8 Concussion \| Strong WIS/Faith, CHA \| Expert Combat \| Cap 3rd-Lv Prayers):** Bound by the **Law of Salt & Hospitality** (3-day sanctuary even to blood-enemies). \+2 Insight vs. deceit; **1/day** *Lay on Hands* (2 Concussion Hits/level); bonded desert war-mount & **2 attacks/round at Lv 5**; delayed **1st–3rd-level** faith prayers starting at **Level 5**.
+* **Faris — Holy Cavalier of Fate (1d8 Concussion \| Strong WIS/Faith, CHA \| Expert Combat \| Cap 3rd-Lv Prayers):** Bound by the **Law of Salt & Hospitality** (3-day sanctuary even to blood-enemies). \+2 Insight vs. deceit; **1/day** *Lay on Hands* (2 Concussion Hits/level); bonded desert war-mount & **2 attacks/round at Lv 5**; delayed **1st–3rd-level** faith prayers starting at **Level 5** via **Book of Prayers**.
 
 ### **Hakima, Kahin, Rawun, Elemental Mage & Ghul Lord**
 
-* **Hakima — Wise Woman (1d6 Concussion \| Expert Spellcasting, Basic Combat \| Cap 7th):** Unarmored tribal seeress; **Expert** *Insight* & *Astrology/Divination*. Immediate passive WIS save against any illusion, magical disguise, or lie; **1/day** *Evil Eye Ward Tea* (\+2 vs. curses/charms); casts divination, water, protection, and healing magic.  
-* **Kahin — Idol-Priest (1d6 Concussion \| Expert Spellcasting, Skilled Combat \| Cap 7th):** Cloth/leather desert nature-priest; **Expert** *Survival (Desert)* & *Geology*. Sense water/oases & sandstorms within 5 miles (**1/day**); sun/sand/stone/beast magic via ancient idols; **Lv 7 Desert Beast Form** (2/day hawk, jackal, or serpent).  
+* **Hakima — Wise Woman (1d6 Concussion \| Expert Spellcasting, Basic Combat \| Cap 7th):** Unarmored tribal seeress; **Expert** *Insight* & *Astrology/Divination*. Immediate passive WIS save against any illusion, magical disguise, or lie; **1/day** *Evil Eye Ward Tea* (\+2 vs. curses/charms); channels divination, water, protection, and healing prayers via **Book of Prayers** (Faith).  
+* **Kahin — Idol-Priest (1d6 Concussion \| Expert Spellcasting, Skilled Combat \| Cap 7th):** Cloth/leather desert nature-priest; **Expert** *Survival (Desert)* & *Geology*. Sense water/oases & sandstorms within 5 miles (**1/day**); sun/sand/stone/beast magic via ancient idols as a **lower-speed Stonetop Arcana** user; **Lv 7 Desert Beast Form** (2/day hawk, jackal, or serpent).  
 * **Rawun — Poet of Fate (1d6 Concussion \| Skilled Combat \| Cap 3rd-Lv Spells):** **Expert** *Performance (Poetry), History, Law & Heraldry* (trades blanket CHA Advantage for the *Evil Eye*). **1/day** (+1/4 levels) *Verse of Fate*: grant allies within 30 ft \+1 to hit/saves for 1 turn OR curse a foe with \-2 to attacks/checks for 1 turn (CHA save negates). 1st–3rd level spells from Lv 2\.  
 * **Zakharan Elemental Mage (1d4 Concussion \| Specialised Spellcasting \| Cap 7th):** Masters **Flame, Sand, Sea, or Wind** (barred from opposing element) via **Shadowdark roll-to-cast** (\+1 to chosen element; mundane element hazard immunity at Lv 5).  
-* **Ghul Lord (1d4 Concussion \| Specialised Spellcasting \| Cap 7th):** Taboo necromancer (*Complete Sha'ir's Handbook*) commanding 1 HD/level desert undead/ghuls with darkvision, paying progressive corruption costs (cadaverous pallor, \-2 reaction with living folk/beasts, \-1 in direct midday sun from Lv 5).  
+* **Ghul Lord (1d4 Concussion \| Specialised Spellcasting \| Cap 7th):** Taboo necromancer (*Complete Sha'ir's Handbook*) using the **Critical & Backlash** casting engine ([`Classes/Evoker-and-Dark-Magist.md`](Classes/Evoker-and-Dark-Magist.md)); commands 1 HD/level desert undead/ghuls with darkvision, paying progressive corruption costs (cadaverous pallor, \-2 reaction with living folk/beasts, \-1 in direct midday sun from Lv 5).  
 * *Kit Variants:* **Askar** (city-watch Fighter), **Sa'luk** (freebooter Bandit), **Matrud** (outcast Ranger/Bandit), **Beggar-Thief / Merchant-Rogue** (urban Thieves), **Pragmatist / Ethoist / Moralist** (Cleric orders).
 
 # 7\. Hit Points & Level Advancement
@@ -366,7 +438,7 @@ Eastern / Kara-Tur classes observe **Honor** (dishonorable acts impose \-4 on cl
   * **1d10:** Barbarian, Duelist  
   * **1d8:** Fighter, Cavalier, Samurai, Bushi, Kensai, Sohei, Mamluk, Corsair, Desert Rider, Faris, Ranger, Paladin  
   * **1d6:** Cleric, Druid, Shukenja, Hakima, Kahin, The Open Hand (Monk), Bandit, Yakuza, Bard, Rawun  
-  * **1d4:** Rogue (Thief), Assassin, Ninja, Holy Slayer, Barber, Sage, Magic-User, Wu Jen, Sha'ir, Zakharan Elemental Mage, Ghul Lord, Specialist Wizards  
+  * **1d4:** Rogue (Thief), Assassin, Ninja, Holy Slayer, Barber, Sage, Magic-User, Wu Jen, Sha'ir, Zakharan Elemental Mage, Ghul Lord, Dark Magist, Defiler, Specialist Wizards  
 * **Wounds (Uncapped):** Gain **1 Wound per level** across all levels, plus your **highest ability modifier added once** (which may also be Constitution).
 
 ## Odd & Even Level Progression
