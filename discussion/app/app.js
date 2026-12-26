@@ -171,7 +171,12 @@ async function tryAuthenticate(token) {
   const savedName = localStorage.getItem(NAME_STORAGE_KEY) || data.defaultName || '';
   $('comment-author').value = savedName;
 
-  await loadPosts();
+  try {
+    await loadPosts();
+  } catch (err) {
+    showToast(err.message || 'Could not load threads.');
+    $('threads-container').innerHTML = `<div class="error-banner">${escapeHtml(err.message || 'Backend error loading threads.')}</div>`;
+  }
 }
 
 function showGate(errorMessage = '') {

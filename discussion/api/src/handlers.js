@@ -31,6 +31,33 @@ async function readJsonBody(req) {
   return req.body || {};
 }
 
+// GET /api/health (Admin diagnostic)
+async function handleHealth(req) {
+  const session = await authenticate(req);
+  if (!session) return json(401, { error: 'Access token required.' });
+  if (session.role !== 'admin') return json(403, { error: 'Admin token required.' });
+
+  const hasConn = Boolean((process.env.STORAGE_CONNECTION_STRING || '').trim());
+  try {
+    const storage = getStorage();
+    await storage.init();
+    const posts = await storage.listPosts();
+    return json(200, {
+      ok: true,
+      mode: hasConn ? 'azure-storage' : 'local-file',
+      postCount: posts.length,
+    });
+  } catch (err) {
+    return json(500, {
+      ok: false,
+      mode: hasConn ? 'azure-storage' : 'local-file',
+      error: err?.message || String(err),
+      code: err?.code || null,
+      statusCode: err?.statusCode || null,
+    });
+  }
+}
+
 // GET /api/auth/me
 async function handleAuthMe(req) {
   const session = await authenticate(req);
@@ -348,6 +375,7 @@ async function handleDeleteToken(req, tokenId) {
 }
 
 module.exports = {
+  handleHealth,
   handleAuthMe,
   handleListPosts,
   handleGetPost,

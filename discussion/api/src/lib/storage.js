@@ -211,29 +211,55 @@ class AzureStorageBackend {
     const { TableClient } = require('@azure/data-tables');
     const { BlobServiceClient } = require('@azure/storage-blob');
 
-    this.postsClient = TableClient.fromConnectionString(this.connectionString, TABLES.posts);
-    this.commentsClient = TableClient.fromConnectionString(this.connectionString, TABLES.comments);
-    this.tokensClient = TableClient.fromConnectionString(this.connectionString, TABLES.tokens);
+    const retryOptions = { maxRetries: 1, retryDelayInMs: 500, maxRetryDelayInMs: 2000 };
+    this.postsClient = TableClient.fromConnectionString(this.connectionString, TABLES.posts, { retryOptions });
+    this.commentsClient = TableClient.fromConnectionString(this.connectionString, TABLES.comments, { retryOptions });
+    this.tokensClient = TableClient.fromConnectionString(this.connectionString, TABLES.tokens, { retryOptions });
 
-    const blobService = BlobServiceClient.fromConnectionString(this.connectionString);
+    const blobService = BlobServiceClient.fromConnectionString(this.connectionString, { retryOptions });
     this.containerClient = blobService.getContainerClient(IMAGE_CONTAINER);
 
-    await Promise.all([
-      this.postsClient.createTable().catch(() => {}),
-      this.commentsClient.createTable().catch(() => {}),
-      this.tokensClient.createTable().catch(() => {}),
-      this.containerClient.createIfNotExists(),
-    ]);
+    const withTimeout = (promise, label, ms = 10000) =>
+      Promise.race([
+        promise,
+        new Promise((_, reject) =>
+          setTimeout(() => reject(new Error(`Timeout (${ms}ms) during ${label}`)), ms)
+        ),
+      ]);
+
+    await withTimeout(
+      Promise.all([
+        this.postsClient.createTable().catch((err) => {
+          if (err?.statusCode !== 409) throw err;
+        }),
+        this.commentsClient.createTable().catch((err) => {
+          if (err?.statusCode !== 409) throw err;
+        }),
+        this.tokensClient.createTable().catch((err) => {
+          if (err?.statusCode !== 409) throw err;
+        }),
+        this.containerClient.createIfNotExists(),
+      ]),
+      'storage table/blob setup'
+    );
 
     // Seed initial post if posts table is empty
     let hasAny = false;
-    for await (const _ of this.postsClient.listEntities()) {
-      hasAny = true;
-      break;
-    }
+    await withTimeout(
+      (async () => {
+        for await (const _ of this.postsClient.listEntities()) {
+          hasAny = true;
+          break;
+        }
+      })(),
+      'posts seed check'
+    );
     if (!hasAny) {
       const now = new Date().toISOString();
-      await this.savePost({ ...INITIAL_POST, createdAt: now, updatedAt: now });
+      await withTimeout(
+        this._upsertPost({ ...INITIAL_POST, createdAt: now, updatedAt: now }),
+        'initial post seed'
+      );
     }
 
     this.initialized = true;
@@ -286,8 +312,7 @@ class AzureStorageBackend {
     }
   }
 
-  async savePost(post) {
-    await this.init();
+  async _upsertPost(post) {
     await this.postsClient.upsertEntity(
       {
         partitionKey: 'post',
@@ -304,6 +329,11 @@ class AzureStorageBackend {
       'Replace'
     );
     return post;
+  }
+
+  async savePost(post) {
+    await this.init();
+    return this._upsertPost(post);
   }
 
   async deletePost(id) {
@@ -479,9 +509,10 @@ let cachedStorage = null;
 
 function getStorage() {
   if (cachedStorage) return cachedStorage;
-  const connStr = process.env.STORAGE_CONNECTION_STRING;
-  if (connStr && connStr.trim().length > 0) {
-    cachedStorage = new AzureStorageBackend(connStr.trim());
+  const rawConn = (process.env.STORAGE_CONNECTION_STRING || '').trim();
+  const connStr = rawConn.replace(/^["']|["']$/g, '');
+  if (connStr.length > 0) {
+    cachedStorage = new AzureStorageBackend(connStr);
   } else {
     const localDir =
       process.env.LOCAL_DATA_DIR || path.resolve(__dirname, '../../../.local-data');

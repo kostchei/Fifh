@@ -10,11 +10,22 @@ function wrap(fn) {
       return {
         status: 500,
         headers: { 'Content-Type': 'application/json; charset=utf-8' },
-        body: JSON.stringify({ error: 'Internal server error.' }),
+        body: JSON.stringify({
+          error: err?.message || 'Internal server error.',
+          code: err?.code || undefined,
+          statusCode: err?.statusCode || undefined,
+        }),
       };
     }
   };
 }
+
+app.http('health', {
+  methods: ['GET'],
+  authLevel: 'anonymous',
+  route: 'health',
+  handler: wrap((req) => handlers.handleHealth(req)),
+});
 
 app.http('authMe', {
   methods: ['GET'],
