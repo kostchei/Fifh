@@ -73,6 +73,7 @@ exclude_docs: |
   DM/
   Templates/
   Data/
+  discussion/
   README.md
   *.sql
   *.json

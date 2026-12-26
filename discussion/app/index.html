@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>FiFh</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- Token Gate Screen -->
+  <section id="gate-screen" class="gate-screen">
+    <div class="gate-card">
+      <h1>FiFh</h1>
+      <p>This discussion board is invite-only. Open the link you were sent, or paste your access token below.</p>
+      <div id="gate-error" class="error-banner hidden"></div>
+      <form id="gate-form" class="gate-form">
+        <div>
+          <label for="token-input">Access Token</label>
+          <input id="token-input" type="password" placeholder="Paste your invite token" autocomplete="off" required />
+        </div>
+        <button type="submit" class="btn btn-primary">Enter Discussion</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Main App -->
+  <div id="app-root" class="hidden">
+    <header class="topbar">
+      <div class="brand">
+        <h1 class="brand-title">FiFh</h1>
+        <span id="role-badge" class="badge hidden">Host</span>
+      </div>
+      <div class="topbar-actions">
+        <span id="session-pill" class="session-pill"></span>
+        <button id="btn-new-post" class="btn btn-primary btn-sm hidden">+ New Thread</button>
+        <button id="btn-manage-tokens" class="btn btn-sm hidden">Invite Links</button>
+        <button id="btn-theme" class="btn btn-sm" title="Toggle theme">Theme</button>
+        <button id="btn-logout" class="btn btn-sm">Sign Out</button>
+      </div>
+    </header>
+
+    <main class="shell">
+      <aside class="thread-list">
+        <div class="thread-list-header">
+          <h2>Threads</h2>
+          <span id="thread-count" class="hint"></span>
+        </div>
+        <div id="threads-container"></div>
+      </aside>
+
+      <section id="main-content">
+        <article id="post-view" class="post-card hidden">
+          <div class="post-header">
+            <div class="post-title-row">
+              <h1 id="post-title"></h1>
+              <div id="post-admin-actions" class="hidden" style="display:flex;gap:0.4rem;flex-shrink:0;">
+                <button id="btn-edit-post" class="btn btn-sm">Edit</button>
+                <button id="btn-delete-post" class="btn btn-sm btn-danger">Delete</button>
+              </div>
+            </div>
+            <div id="post-meta" class="post-meta"></div>
+          </div>
+          <div id="post-body" class="md-body"></div>
+        </article>
+
+        <section id="comments-section" class="comments-card hidden">
+          <h2 id="comments-heading">Discussion</h2>
+          <div id="comments-list"></div>
+
+          <form id="comment-form" class="composer">
+            <div class="form-row">
+              <label for="comment-author">Your Name</label>
+              <input id="comment-author" type="text" maxlength="60" placeholder="Display name" required />
+            </div>
+            <div class="form-row">
+              <label for="comment-body">Add to the thread (Markdown &amp; images supported)</label>
+              <textarea id="comment-body" rows="4" placeholder="Share your thoughts, counterexamples, or paste an image..." required></textarea>
+            </div>
+            <div class="composer-toolbar">
+              <div style="display:flex;align-items:center;gap:0.5rem;">
+                <input id="comment-image-input" type="file" accept="image/png,image/jpeg,image/webp,image/gif" class="hidden" />
+                <button type="button" id="btn-comment-upload" class="btn btn-sm">Attach Image</button>
+                <span class="hint">Tip: You can also paste an image directly.</span>
+              </div>
+              <button type="submit" class="btn btn-primary">Post Comment</button>
+            </div>
+          </form>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <!-- Admin: Post Editor Modal -->
+  <div id="post-modal" class="modal-backdrop hidden">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="post-modal-title">New Discussion Thread</h2>
+        <button type="button" class="btn btn-sm" data-close-modal="post-modal">Close</button>
+      </div>
+      <div id="post-modal-error" class="error-banner hidden"></div>
+      <form id="post-form">
+        <input type="hidden" id="edit-post-id" />
+        <div class="form-row">
+          <label for="edit-post-title">Title</label>
+          <input id="edit-post-title" type="text" required />
+        </div>
+        <div class="grid-2">
+          <div class="form-row">
+            <label for="edit-post-tags">Tags (comma-separated)</label>
+            <input id="edit-post-tags" type="text" placeholder="combat, magic, balance" />
+          </div>
+          <div class="form-row" style="display:flex;align-items:center;gap:0.5rem;padding-top:1.5rem;">
+            <input id="edit-post-pinned" type="checkbox" style="width:auto;" />
+            <label for="edit-post-pinned" style="margin:0;">Pin thread to top</label>
+          </div>
+        </div>
+        <div class="form-row">
+          <label for="edit-post-summary">Short Summary (optional)</label>
+          <input id="edit-post-summary" type="text" placeholder="One-line overview" />
+        </div>
+        <div class="form-row">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.35rem;">
+            <label for="edit-post-body" style="margin:0;">Body (Markdown)</label>
+            <div style="display:flex;gap:0.4rem;">
+              <input id="post-image-input" type="file" accept="image/png,image/jpeg,image/webp,image/gif" class="hidden" />
+              <button type="button" id="btn-post-upload" class="btn btn-sm">Upload Image</button>
+              <button type="button" id="btn-post-preview" class="btn btn-sm">Preview</button>
+            </div>
+          </div>
+          <textarea id="edit-post-body" rows="12" required placeholder="Write your discussion post in Markdown..."></textarea>
+          <div id="post-preview" class="preview-box md-body hidden"></div>
+        </div>
+        <div style="display:flex;justify-content:flex-end;gap:0.5rem;">
+          <button type="button" class="btn" data-close-modal="post-modal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Thread</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Admin: Invite Links Modal -->
+  <div id="tokens-modal" class="modal-backdrop hidden">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>Manage Invite Links</h2>
+        <button type="button" class="btn btn-sm" data-close-modal="tokens-modal">Close</button>
+      </div>
+      <div id="tokens-modal-error" class="error-banner hidden"></div>
+      <form id="token-create-form" style="margin-bottom:1.5rem;padding-bottom:1.25rem;border-bottom:1px solid var(--border);">
+        <div class="grid-2">
+          <div class="form-row">
+            <label for="new-token-label">Who is this link for?</label>
+            <input id="new-token-label" type="text" placeholder="e.g., Alex or Friday Playtest Group" required />
+          </div>
+          <div class="form-row">
+            <label for="new-token-name">Default Comment Name (optional)</label>
+            <input id="new-token-name" type="text" placeholder="Defaults to label" />
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-row">
+            <label for="new-token-scope">Thread Access</label>
+            <select id="new-token-scope">
+              <option value="all">All threads (current &amp; future)</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="new-token-days">Expires after (days, blank = never)</label>
+            <input id="new-token-days" type="number" min="1" max="365" placeholder="Never" />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary">Generate Invite Link</button>
+      </form>
+
+      <div id="tokens-list"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

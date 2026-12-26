@@ -1,0 +1,15 @@
+{
+  "name": "fifh-discussion-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Azure Static Web Apps Managed Functions API for token-gated RPG design discussions",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@azure/data-tables": "^13.3.1",
+    "@azure/functions": "^4.7.2",
+    "@azure/storage-blob": "^12.27.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "fifh-discussion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Token-gated RPG design discussion board for Azure Static Web Apps",
+  "scripts": {
+    "start": "node dev-server.js"
+  }
+}
