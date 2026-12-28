@@ -17,11 +17,10 @@
 
     <main class="content">
       <header class="page-header">
-        <div class="chapter-label">Working Draft 0.5 &mdash; Player's Rulebook</div>
+        <div class="chapter-label">Player's Handbook</div>
         <h1>FifEd Fantasy RPG Ruleset</h1>
         <p class="lead">
-          An old-school fantasy ruleset calibrated to Shadowdark and AD&amp;D 1st/2nd Edition power and mortality,
-          organized into six modular HTML chapters.
+          Core resolution rules, character creation, equipment, magic, exploration, combat, and advancement.
         </p>
       </header>
 
@@ -66,30 +65,30 @@
 
         <ul>
           <li>
-            <strong>Shadowdark / AD&amp;D 1e&ndash;2e Power Calibration:</strong> Active class abilities
-            (<em>Kiai, Ki Frenzy, Battle Fury, Lay on Hands, Battle Chant</em>) use strict <strong>daily limits</strong>
-            (typically <strong>1/day</strong> at 1st level, +1/day every 4&ndash;5 levels) or <strong>Shadowdark roll-to-use</strong>
-            (works until a failed check locks it until a full night's rest), never Short-Rest loops. Specialized traditions
-            carry binding <strong>Codes, Honor, or Taboos</strong> whose violation revokes supernatural powers until atonement.
+            <strong>Daily Limits &amp; Class Codes:</strong> Active class abilities
+            (<em>Kiai, Ki Frenzy, Battle Fury, Lay on Hands, Battle Chant</em>) use <strong>daily limits</strong>
+            (typically <strong>1/day</strong> at 1st level, +1/day every 4&ndash;5 levels) or <strong>roll-to-use</strong>
+            checks (usable until a failed check locks the ability until a Long Rest). Specialized traditions carry
+            binding <strong>Codes, Honor, or Taboos</strong>; violating them revokes supernatural powers until atonement.
           </li>
           <li>
             <strong>Standard Resolution:</strong> All attacks, ability checks, skill rolls, roll-to-cast checks, and saving
             throws roll <code>1d20 + modifiers</code> against a target Armor Class (AC) or Difficulty Class (DC).
           </li>
           <li>
-            <strong>Stat to Hit Only (No Stat-to-Damage):</strong> Ability modifiers (STR/DEX) apply to attack rolls only,
-            never to damage rolls. Damage is rolled as the straight weapon or unarmed die; extra damage comes strictly from
+            <strong>Stat to Hit Only:</strong> Ability modifiers (STR/DEX) apply to attack rolls only,
+            never to damage rolls. Damage is rolled as the straight weapon or unarmed die; extra damage comes from
             class features (such as Fighter <em>Weapon Mastery</em>, Monk <em>+1/2 level</em> weapon damage, and Thief
             <em>Backstab</em> multipliers) and magic items.
           </li>
           <li>
-            <strong>No Bonus Actions:</strong> The Bonus Action mechanic does not exist. Abilities, off-hand attacks, class
-            features, and spells that traditionally use a Bonus Action are folded into Movement, integrated into your standard
-            Action, triggered on a hit, or handled as a Reaction.
+            <strong>Turn Economy:</strong> On your turn you receive Movement, one standard Action, and applicable
+            Reactions. Off-hand attacks, class features, and swift effects are folded into Movement, integrated into your
+            Action, triggered on a hit, or resolved as a Reaction.
           </li>
           <li>
             <strong>Difficulty Benchmarks:</strong> Easy <strong>DC 9</strong>, Normal <strong>DC 12</strong>,
-            Hard <strong>DC 15</strong>, Extreme <strong>DC 18</strong>. Prolonged arcane research uses
+            Hard <strong>DC 15</strong>, Extreme <strong>DC 18</strong>. Arcane spell research uses
             <code>DC = 5 &times; spell level</code>.
           </li>
         </ul>
@@ -101,9 +100,62 @@
           <span class="badge badge-draft">Confirmed Draft</span>
         </div>
 
+        <h3>Combat &amp; Spellcasting Advancement</h3>
         <p>
-          Class combat accuracy, roll-to-cast bonuses, and trained skills share four diminishing-bracket progression tracks
-          with hard caps:
+          Class combat accuracy (to-hit) and roll-to-cast spellcasting bonuses use <strong>linear progression with no
+          diminishing returns</strong>, topping out at <strong>20th level</strong> (fractions round down; only integer
+          bonuses are added to rolls):
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Track</th>
+                <th>Rate</th>
+                <th>Max (Lv 20)</th>
+                <th>Combat Applications</th>
+                <th>Spellcasting Applications</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Specialised</strong></td>
+                <td>+1 / lv</td>
+                <td><strong>+20</strong></td>
+                <td>Fighter, Barbarian, Duelist (blades), Samurai, Bushi, Kensai (chosen weapon), Mamluk, Corsair, Desert Rider; Cavalier &amp; Paladin (Weapons of Choice)</td>
+                <td>Magic-User, Specialist Wizards, Sorcerer, Warlock, Evoker, Maleficant, Wu Jen, Sha'ir, Ghul Lord, Zakharan Elemental Mage</td>
+              </tr>
+              <tr>
+                <td><strong>Expert</strong></td>
+                <td>+2/3 / lv</td>
+                <td><strong>+13</strong></td>
+                <td>Cleric, Druid, Ranger, Monk, Bandit, Sohei, Faris; Cavalier &amp; Paladin (other melee)</td>
+                <td>Cleric &amp; Druid</td>
+              </tr>
+              <tr>
+                <td><strong>Skilled</strong></td>
+                <td>+1/2 / lv</td>
+                <td><strong>+10</strong></td>
+                <td>Thief, Assassin, Bard, Yakuza, Ninja, Barber; Duelist (other weapons)</td>
+                <td>&mdash;</td>
+              </tr>
+              <tr>
+                <td><strong>Basic</strong></td>
+                <td>+1/3 / lv</td>
+                <td><strong>+6</strong></td>
+                <td>Magic-User, Specialist Wizards, Sorcerer, Warlock, Evoker, Maleficant, Wu Jen, Sha'ir, Sage, Ghul Lord, Zakharan Elemental Mage; Cavalier &amp; Paladin (ranged &amp; peasant polearms); Kensai (other weapons)</td>
+                <td>&mdash;</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Trained Skill Proficiency Tracks</h3>
+        <p>
+          Trained skills (other than Combat and Spellcasting) use four linear progression tracks with <strong>no
+          diminishing returns</strong>, topping out at <strong>20th level</strong> (fractions round down;
+          <strong>Thieves</strong> may continue advancing their core thief <strong>Specialised</strong> skills beyond 20th level):
         </p>
 
         <div class="table-wrap">
@@ -111,10 +163,8 @@
             <thead>
               <tr>
                 <th>Tier</th>
-                <th>Bracket 1 (Lv 1&ndash;10)</th>
-                <th>Bracket 2 (Lv 11&ndash;20)</th>
-                <th>Bracket 3 (Lv 21+)</th>
-                <th>Hard Cap</th>
+                <th>Rate</th>
+                <th>Max (Lv 20)</th>
                 <th>Primary Applications</th>
               </tr>
             </thead>
@@ -122,34 +172,26 @@
               <tr>
                 <td><strong>Specialised</strong></td>
                 <td>+1 / lv</td>
-                <td>+2/3 / lv</td>
-                <td>+1/2 / lv</td>
-                <td><strong>+20</strong> (Lv 26)</td>
-                <td>Fighter, Barbarian &amp; Duelist Combat; Cavalier &amp; Paladin (Weapons of Choice); Magic-User &amp; Specialist Wizard Spellcasting</td>
+                <td><strong>+20</strong></td>
+                <td>Thief core skills (<em>Pick Pockets, Open Locks, Find/Remove/Set Traps, Move Silently, Hide in Shadows, Climb Walls</em> &mdash; may advance beyond Lv 20)</td>
               </tr>
               <tr>
                 <td><strong>Expert</strong></td>
                 <td>+2/3 / lv</td>
-                <td>+1/2 / lv</td>
-                <td>+1/3 / lv</td>
-                <td><strong>+15</strong> (Lv 29)</td>
-                <td>Cleric &amp; Druid Combat &amp; Spellcasting; Ranger, Monk, Bandit &amp; Cavalier/Paladin (other melee) Combat; Thief/Assassin core skills; Sage focal specialties</td>
+                <td><strong>+13</strong></td>
+                <td>Assassin core skills; Monk <em>Acrobatics</em> &amp; <em>Athletics</em>; Sage focal specialties; class-specific specialist skills</td>
               </tr>
               <tr>
                 <td><strong>Skilled</strong></td>
                 <td>+1/2 / lv</td>
-                <td>+1/3 / lv</td>
-                <td>+1/3 / lv</td>
-                <td><strong>+10</strong> (Lv 26)</td>
-                <td>Thief, Assassin &amp; Bard Combat; general trained class skills; Sage secondary-domain specialty</td>
+                <td><strong>+10</strong></td>
+                <td>General trained class skills; Sage secondary-domain specialty</td>
               </tr>
               <tr>
                 <td><strong>Basic</strong></td>
                 <td>+1/3 / lv</td>
-                <td>+1/3 / lv</td>
-                <td>&mdash;</td>
-                <td><strong>+6</strong> (Lv 19)</td>
-                <td>Sage, Magic-User &amp; Specialist Wizard Combat; Cavalier &amp; Paladin (ranged &amp; peasant polearms); background &amp; aging skills; class lore baselines</td>
+                <td><strong>+6</strong></td>
+                <td>Background &amp; aging skills; class lore baselines</td>
               </tr>
             </tbody>
           </table>
@@ -157,7 +199,7 @@
 
         <h3>Skill Stacking Rules</h3>
         <ul>
-          <li><strong>Background + Class Stacking:</strong> Class skill proficiencies stack with background and aging <strong>Basic</strong> skills (stepping Basic up to Skilled, or Skilled up to Expert where permitted by class ceiling).</li>
+          <li><strong>Background + Class Stacking:</strong> Class skill proficiencies stack with background and aging <strong>Basic</strong> skills (stepping <strong>Basic</strong> up to <strong>Skilled</strong>, <strong>Skilled</strong> up to <strong>Expert</strong>, or <strong>Expert</strong> up to <strong>Specialised</strong> where permitted by class ceiling).</li>
           <li><strong>Class-Locked Tracks:</strong> <strong>Combat</strong> and <strong>Spellcasting</strong> progressions are determined strictly by class features and cannot be acquired or upgraded via background or aging skill picks.</li>
         </ul>
 
@@ -218,7 +260,7 @@
                 <tr><td rowspan="4"><strong>2. The Natural World</strong></td><td><strong>Bestiaries &amp; Husbandry</strong></td><td>Wild, monstrous, and domestic fauna, hunting lore, falconry, creature habits</td></tr>
                 <tr><td><strong>Herbalism &amp; Apothecary</strong></td><td>Herbs, fungi, flowers, poisons, antidotes, simples, brewing</td></tr>
                 <tr><td><strong>Agronomy &amp; Forestry</strong></td><td>Grasses, grains, trees, soils, meteorology (weather/seasons)</td></tr>
-                <tr><td><strong>Physick &amp; Anatomy</strong></td><td>Medicine, humoral theory, surgery, plagues, battlefield trauma <em>(replaces Medicine)</em></td></tr>
+                <tr><td><strong>Physick &amp; Anatomy</strong></td><td>Medicine, humoral theory, surgery, plagues, battlefield trauma</td></tr>
                 <tr><td rowspan="4"><strong>3. Applied Arts &amp; Earth</strong></td><td><strong>Geography &amp; Navigation</strong></td><td>Cartography, topography, trade routes, sea currents, tides</td></tr>
                 <tr><td><strong>Architecture &amp; Engineering</strong></td><td>Fortifications, masonry, siegecraft, hydraulics, traps, mechanics</td></tr>
                 <tr><td><strong>Geology &amp; Metallurgy</strong></td><td>Mineralogy, mining, gems, ores, smelting, subterranean strata</td></tr>

@@ -56,19 +56,73 @@
 
         <h3>Saving Throws by Class</h3>
         <p>
-          Saving throws are rolled by ability score using three class-assigned progression tracks:
-          <strong>+2</strong> Strong (Primary), <strong>+1</strong> Medium, and <strong>+0</strong> Weak.
-          All three tracks improve by <strong>+1 every five levels</strong> (levels 5, 10, 15, 20, 25, etc.).
+          Saving throws are rolled by ability score using three class-assigned progression tracks
+          (<strong>Strong</strong>, <strong>Medium</strong>, and <strong>Weak</strong>), with two abilities assigned to each track.
+          Your saving throw bonus equals <strong>Proficiency Contribution + Level Bonus + Ability Modifier</strong>:
         </p>
+        <ul>
+          <li>
+            <strong>Proficiency Contribution</strong> (using standard proficiency: +2 at Lv 1–4, +3 at Lv 5–8, +4 at Lv 9–12, +5 at Lv 13–16, +6 at Lv 17–20):
+            <strong>Strong</strong> adds full proficiency (+2 → +6), <strong>Medium</strong> adds half proficiency rounded down (+1 → +3), and <strong>Weak</strong> adds none (+0).
+          </li>
+          <li>
+            <strong>Level Bonus:</strong> All characters add <strong>+1 every 5 levels</strong> to all saves (+0 at Lv 1–4, +1 at Lv 5–9, +2 at Lv 10–14, +3 at Lv 15–19, +4 at Lv 20+).
+          </li>
+          <li>
+            <strong>Ability Modifier:</strong> Add the relevant ability score modifier to the total.
+          </li>
+        </ul>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Save Group</th>
+                <th>Proficiency Contribution</th>
+                <th>Level Bonus (Lv 1→20)</th>
+                <th>Total Class Bonus (Lv 1→20)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Strong (2 stats)</strong></td><td>Full proficiency (+2 → +6)</td><td>+0 → +4</td><td><strong>+2 → +10</strong> (+ stat mod)</td></tr>
+              <tr><td><strong>Medium (2 stats)</strong></td><td>Half proficiency, rounded down (+1 → +3)</td><td>+0 → +4</td><td><strong>+1 → +7</strong> (+ stat mod)</td></tr>
+              <tr><td><strong>Weak (2 stats)</strong></td><td>None (+0)</td><td>+0 → +4</td><td><strong>+0 → +4</strong> (+ stat mod)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p><em>Progression chart (only levels where a bonus changes are shown; add the relevant ability modifier):</em></p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Level</th>
+                <th>Strong</th>
+                <th>Medium</th>
+                <th>Weak</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>1–4</strong></td><td>+2</td><td>+1</td><td>+0</td></tr>
+              <tr><td><strong>5–8</strong></td><td>+4</td><td>+2</td><td>+1</td></tr>
+              <tr><td><strong>9</strong></td><td>+5</td><td>+3</td><td>+1</td></tr>
+              <tr><td><strong>10–12</strong></td><td>+6</td><td>+4</td><td>+2</td></tr>
+              <tr><td><strong>13–14</strong></td><td>+7</td><td>+4</td><td>+2</td></tr>
+              <tr><td><strong>15–16</strong></td><td>+8</td><td>+5</td><td>+3</td></tr>
+              <tr><td><strong>17–19</strong></td><td>+9</td><td>+6</td><td>+3</td></tr>
+              <tr><td><strong>20</strong></td><td>+10</td><td>+7</td><td>+4</td></tr>
+            </tbody>
+          </table>
+        </div>
 
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
                 <th>Class</th>
-                <th>Strong (+2 Base)</th>
-                <th>Medium (+1 Base)</th>
-                <th>Weak (+0 Base)</th>
+                <th>Strong (Full Prof)</th>
+                <th>Medium (Half Prof)</th>
+                <th>Weak (No Prof)</th>
               </tr>
             </thead>
             <tbody>
@@ -85,7 +139,7 @@
               <tr><td><strong>Bard / Rawun</strong></td><td>Charisma, Dexterity</td><td>Intelligence, Wisdom</td><td>Strength, Constitution</td></tr>
               <tr><td><strong>Rogue (Thief) / Assassin / Ninja / Holy Slayer</strong></td><td>Dexterity, Intelligence</td><td>Strength, Constitution</td><td>Wisdom, Charisma</td></tr>
               <tr><td><strong>Yakuza / Barber</strong></td><td>Dexterity, Charisma</td><td>Intelligence, Constitution</td><td>Strength, Wisdom</td></tr>
-              <tr><td><strong>Sage / Magic-User / Wu Jen / Evoker / Dark Magist / Defiler / Necromancer / Alchemist / Ghul Lord</strong></td><td>Intelligence, Wisdom</td><td>Constitution, Charisma</td><td>Strength, Dexterity</td></tr>
+              <tr><td><strong>Sage / Magic-User / Wu Jen / Evoker / Maleficant / Defiler / Necromancer / Alchemist / Ghul Lord</strong></td><td>Intelligence, Wisdom</td><td>Constitution, Charisma</td><td>Strength, Dexterity</td></tr>
               <tr><td><strong>Illusionist / Zakharan Elemental Mage</strong></td><td>Intelligence, Dexterity</td><td>Wisdom, Charisma</td><td>Strength, Constitution</td></tr>
               <tr><td><strong>Mentalist</strong></td><td>Intelligence, Charisma</td><td>Wisdom, Constitution</td><td>Strength, Dexterity</td></tr>
               <tr><td><strong>Sha'ir / Sorcerer / Warlock / Spellfire Caster</strong></td><td>Charisma, Constitution</td><td>Dexterity, Wisdom</td><td>Strength, Intelligence</td></tr>
@@ -107,7 +161,7 @@
           are still being finalized.
         </p>
 
-        <h3>Featured Homebrew Peoples</h3>
+        <h3>Featured Peoples</h3>
         <ul>
           <li><strong>Shroomfolk:</strong> Collective fungal beings existing as a unified colony ("they/them"). Instead of eating or drinking normally, they "imbide" by standing in a bucket of slurry or alcohol to absorb it through their feet. Hardy, poison-resistant bruisers or druidic types.</li>
           <li><strong>Aviar:</strong> Flightless speaking bird-folk encompassing corvid-types and hunched shadow/alchemy outcasts with distinct social standings and rivalries. Agile scouts, rogues, messengers, or charismatic urbanites.</li>
@@ -145,7 +199,7 @@
 
         <h3>The Iscin Races (Uplifted Earth Animals)</h3>
         <p>
-          <em>Origin recipe: cast "Awaken" on an animal, let it earn a living, gain a class and levels&mdash;and owe someone 1,000 gp.</em>
+          Uplifted animals awakened to sentience; each begins play owing a <strong>1,000 gp</strong> awakening debt.
         </p>
         <ul>
           <li><strong>Bronth:</strong> Uplifted bears&mdash;massive, stoic warriors, guards, and frontier laborers.</li>
@@ -160,127 +214,1083 @@
       <section class="rule-section" id="character-classes">
         <div class="section-head">
           <h2>Character Classes</h2>
-          <span class="badge badge-draft">Working Draft 0.5</span>
+          <span class="badge badge-draft">Confirmed Draft</span>
         </div>
+
+        <p>
+          Choose one character class at 1st level. Your class determines your Vitality dice, Saving Throw tracks,
+          Combat and Spellcasting proficiencies, starting skills, equipment restrictions, and special abilities.
+        </p>
 
         <div class="callout">
           <strong>Signature Stat Advantage (Level 1 &mdash; Core Quartet Only):</strong>
-          Only four baseline classes gain permanent <strong>Advantage on all d20 rolls</strong> with their signature stat
-          from Level 1: <strong>Fighter (Strength)</strong>, <strong>Rogue/Thief (Dexterity)</strong>,
-          <strong>Bard (Charisma)</strong>, and <strong>Sage (Intelligence)</strong>.
+          Four baseline classes gain permanent <strong>Advantage on all d20 rolls</strong> made with their signature
+          ability score from 1st level onward: <strong>Fighter</strong> (Strength), <strong>Rogue / Thief</strong>
+          (Dexterity), <strong>Bard</strong> (Charisma), and <strong>Sage</strong> (Intelligence).
         </div>
 
-        <h3>Part I: Core Western / OSR Classes</h3>
+        <h3>Part I: Western Classes</h3>
 
-        <details open>
-          <summary>Fighter &mdash; 1d8 Concussion | Specialised Combat | Strong: STR, CON</summary>
+        <article class="class-entry" id="class-fighter">
+          <div class="class-entry-head">
+            <h4>Fighter</h4>
+            <span class="class-subclass">Major Class &middot; Signature Stat: Strength</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d8 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Specialised Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) STR, CON; Medium (+1) DEX, CHA; Weak (+0) INT, WIS
+          </div>
+          <p>
+            Fighters include soldiers, guardsmen, mercenaries, men-at-arms, and any other sort of foot or mounted
+            champion for whom armed combat is a way of life. The prime requisites of the fighter are Strength and
+            Constitution, and only fighters (and fighter sub-classes or variants) are eligible to select feats that
+            increase those two physical abilities. As a member of the core quartet, the fighter enjoys permanent
+            <strong>Advantage on all Strength d20 rolls</strong> from 1st level, and adds any positive Constitution
+            modifier directly to available gear slots (<em>Hauler</em>).
+          </p>
+          <p>
+            No armor, shield, or weapon is barred to the fighter, and all fighters begin <strong>Specialised</strong>
+            in Combat and <strong>Skilled</strong> in one practical martial pursuit chosen from <em>Athletics</em>,
+            <em>Riding</em>, <em>Climb</em>, or <em>Architecture &amp; Engineering</em>. At 1st level, the fighter
+            selects one weapon for <strong>Weapon Mastery</strong>, gaining +1 to damage with that arm; this bonus
+            rises by +1 every five levels (+2 at 5th, +3 at 10th, +4 at 15th, and +5 at 20th), and an additional
+            weapon is mastered at 5th, 9th, 13th, and 17th level. Against lesser foes of 1 Hit Die or fewer, the
+            fighter may execute a <strong>Sweep</strong>, delivering up to one melee attack per fighter level each
+            round. Upon reaching 5th level the fighter delivers <strong>2 attacks per
+            round</strong>, increasing to <strong>3 attacks per round</strong> at 13th level; at Name Level (9th),
+            a fighter may clear land, erect a stronghold, and attract a sworn body of men-at-arms.
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-barbarian">
+          <div class="class-entry-head">
+            <h4>Barbarian</h4>
+            <span class="class-subclass">Fighter Sub-Class &middot; Outland / Steppe Berserker</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d10 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Specialised Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) STR, CON; Medium (+1) DEX, WIS; Weak (+0) INT, CHA
+          </div>
+          <p>
+            The barbarian is a fierce warrior of the untamed marches, steppes, or frozen wastes&mdash;a proud
+            outlander hardened by privation and bred to disdain the soft luxuries and sinister sorceries of settled
+            folk. Barbarians possess the highest raw physical resilience of the martial classes (1d10 Concussion
+            Hits) and count Strength and Constitution as their prime requisites. Because their upbringing instills
+            a visceral suspicion of arcane artifice, barbarians refuse to employ arcane scrolls or wands prior to
+            9th level, gaining in return a <strong>+1 bonus to saving throws against arcane magic</strong> (which
+            increases by +1 every five levels).
+          </p>
+          <p>
+            A barbarian may wield any weapon and carry a shield, yet eschews plate as cumbersome, wearing only
+            leather, hide, chain, or scale armor. All barbarians begin <strong>Specialised</strong> in Combat,
+            <strong>Expert</strong> in <em>Survival</em> within their native terrain, and <strong>Skilled</strong>
+            in <em>Climb</em> and <em>Swimming</em>. When unarmored or clad in Light armor, the barbarian adds +10
+            feet to Speed, computes Unarmored AC as <code>10 + DEX + CON</code> (with a shield permitted), is
+            surprised only on a 1 in 6, and is immune to flanking or Backstab bonuses from behind. Once per day at
+            1st level (and an additional time per day at 6th and 12th level), the barbarian may enter a
+            <strong>Battle Fury</strong> for 5 rounds, gaining +2 to melee damage, +2 to saves against Fear and
+            Charm, and 1d6 temporary Concussion Hits at the cost of &minus;2 AC, followed by &minus;1 fatigue for
+            one turn thereafter. Barbarians double their standing jump distance at 3rd level and attain <strong>2
+            attacks per round</strong> at 5th level.
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-duelist">
+          <div class="class-entry-head">
+            <h4>Duelist</h4>
+            <span class="class-subclass">Fighter Sub-Class</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d10 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Specialised Combat (Duelist Blades) &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) DEX, CHA; Medium (+1) STR, INT; Weak (+0) CON, WIS
+          </div>
+          <p>
+            The duelist is a master of single combat, bravado, and precise steel&mdash;resembling the Renaissance
+            fencing masters, courtly bravoes, and sworn champions of honor who trust swift footwork and a keen eye
+            above heavy plate. Dexterity and Charisma serve as the duelist's prime requisites. Duelists may wear
+            Light or no armor and never employ shields; their art is restricted to the fine blades of the
+            dueling ground: the <em>longsword, shortsword, scimitar, rapier,</em> and <em>dagger</em>, with which
+            they are <strong>Specialised</strong> in Combat (remaining <strong>Skilled</strong> with other arms).
+            All duelists begin <strong>Skilled</strong> in <em>Acrobatics</em> and <em>Insight</em>.
+          </p>
+          <p>
+            So long as the duelist fights with the off-hand empty (<strong>Unencumbered Guard</strong>), balance
+            and poise confer +1 AC (+2 at 6th level, +3 at 12th) and +1 damage (+1 every five levels). At 3rd
+            level, <strong>Blade Bind</strong> grants +1 to hit against any opponent wielding a bladed weapon. The
+            duelist attains <strong>2 attacks per round</strong> at 5th level, and at 7th level masters the
+            <strong>Parry</strong>: once per round as a Reaction, the duelist may make a contested attack roll to
+            deflect an incoming melee strike (gaining a 1/day riposte upon a successful parry at 13th level).
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-ranger">
+          <div class="class-entry-head">
+            <h4>Ranger</h4>
+            <span class="class-subclass">Fighter Sub-Class</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d8 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Expert Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) DEX, WIS; Medium (+1) STR, CON; Weak (+0) INT, CHA
+          </div>
+          <p>
+            Rangers are a specialized sub-class of fighters resembling the frontier wardens, border scouts, and
+            wilderness trackers of legend&mdash;hardy woodsmen who patrol the marches against monstrous incursion.
+            Dexterity and Wisdom are their prime requisites. Bound to a spare, itinerant life, a ranger may own
+            only such goods and treasure as can be carried upon person or mount, donating or discarding any
+            excess. Rangers may employ any weapon, shields, and Light or Medium armor; they begin
+            <strong>Expert</strong> in Combat, <strong>Basic</strong> in <em>The Natural World</em>,
+            <strong>Expert</strong> in one <em>Survival</em> terrain and <em>Bestiaries (Tracking)</em>, and
+            <strong>Skilled</strong> in <em>Move Silently</em> and <em>Hide in Shadows</em>.
+          </p>
+          <p>
+            Because of their woodcraft, rangers surprise opponents on a roll of 1&ndash;3 on 1d6 in wilderness
+            terrain and are themselves surprised only on a 1 in 6. Trained from youth to hunt the scourges of the
+            borderlands, rangers gain <strong>+1 damage per three levels</strong> against giant-class and raider
+            foes (<em>goblins, orcs, gnolls, ogres, trolls,</em> and <em>giants</em>). At 5th level, the ranger
+            gains <strong>2 attacks per round</strong> and begins to master delayed 1st- through 3rd-level
+            druidic magic (1st-level at 5th, 2nd-level at 9th, and 3rd-level at 13th) as a lower-speed user of
+            <strong>Unearthed Arcana (Book of Secrets)</strong>.
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-cavalier">
+          <div class="class-entry-head">
+            <h4>Cavalier</h4>
+            <span class="class-subclass">Fighter Sub-Class</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d8 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Specialised (Weapons of Choice) &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) STR, CON; Medium (+1) DEX, CHA; Weak (+0) INT, WIS
+          </div>
+          <p>
+            The cavalier represents the quintessential mounted knight of feudal aristocracy&mdash;noble-born,
+            steeped in heraldry, and sworn to the <strong>Code of Chivalry</strong>. Strength and Constitution are
+            the prime requisites of the class. A cavalier must wear the heaviest armor available in battle, engage
+            worthy foes honorably from the front, and eschew cowardly ambush or ranged tactics. Cavaliers begin
+            <strong>Basic</strong> in <em>Law &amp; Heraldry</em> and <strong>Skilled</strong> in <em>Animal
+            Handling (Riding)</em>. Their martial training follows strict aristocratic tiers: they are
+            <strong>Specialised</strong> in their <em>Weapons of Choice</em>&mdash;the <strong>Lance</strong> at
+            1st level, one chosen sword (<em>longsword, broadsword,</em> or <em>scimitar</em>) at 3rd level, and
+            one chosen horseman's arm (<em>horseman's mace, flail,</em> or <em>military pick</em>) at 5th
+            level&mdash;<strong>Expert</strong> with all other cavalier-proficient melee weapons, and only
+            <strong>Basic</strong> with ranged weapons and peasant polearms.
+          </p>
+          <p>
+            In the saddle, the cavalier is without peer: from 1st level, <strong>Horsemanship &amp; Mounted
+            Charge</strong> confers double damage on a mounted lance charge, allows control of a warhorse in melee
+            without hands, and grants +2 to resist being unhorsed. By dint of <strong>Fearless Heart</strong>, the
+            cavalier is completely immune to mundane and magical Fear and gains +2 to saving throws against Charm
+            and Illusion, while allies within 10 feet gain +1 against Fear. Cavaliers deliver <strong>2 attacks
+            per round</strong> at 5th level with Weapons of Choice (7th level with other melee arms), rising to
+            <strong>3 attacks per round</strong> at 13th level with Weapons of Choice.
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-paladin">
+          <div class="class-entry-head">
+            <h4>Paladin</h4>
+            <span class="class-subclass">Cavalier / Fighter Sub-Class</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d8 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Specialised (Weapons of Choice) &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) STR, WIS (Faith); Medium (+1) CON, CHA; Weak (+0) DEX, INT
+          </div>
+          <p>
+            A paladin is a paragon of chivalry and sacred duty&mdash;a knightly champion sworn to Lawful Good and
+            bound to uphold the six <strong>Virtues</strong> (<em>Honor, Truth, Mercy, Valor, Humility,</em> and
+            <em>Charity</em>). Strength and Wisdom (Faith) serve as prime requisites. The strictures upon a
+            paladin are exacting: the character must immediately tithe at least 10% of all treasure to a worthy
+            cause, retain no more than ten magic items (at most 1 suit of armor, 1 shield, 4 weapons, and 4
+            miscellaneous items), and refuse association with evil persons. Any willing chaotic act or breach of
+            virtue revokes all paladin powers until formal <strong>Atonement</strong> is rendered through a
+            high-level Lawful Good cleric; a deliberate evil act permanently strips the calling, reducing the
+            character to a standard fighter.
+          </p>
+          <p>
+            Paladins wear all armor and shields, begin <strong>Basic</strong> in <em>Law &amp; Heraldry</em> and
+            <em>Theology &amp; Philosophy</em>, and follow the exact Weapon Mastery tiers of the Cavalier
+            (Specialised in Lance at 1st, chosen sword at 3rd, horseman's weapon at 5th; Expert in other melee
+            weapons; Basic in ranged arms and peasant polearms). At 1st level, a paladin may concentrate to
+            <em>Detect Evil</em> up to 60 feet, is immune to all
+            disease, and radiates permanent <em>Protection from Evil</em> (&minus;1 to evil or summoned attack
+            rolls, +1 to all saves; expanding to a 10-foot aura at 7th level). Once per day the paladin may
+            <strong>Lay on Hands</strong> to restore 2 Concussion Hits per level (or 1 Wound from 5th level
+            onward), and may <em>Cure Disease</em> once per week per five levels (1/wk Lv 1&ndash;5, 2/wk Lv
+            6&ndash;10, 3/wk Lv 11+).
+          </p>
+          <p>
+            At 3rd level, the paladin gains the power to <strong>Turn Undead</strong> as a cleric two levels lower
+            (roll-to-turn); at 4th level, the paladin may summon a bonded <strong>Warhorse</strong> (once every
+            ten years). Extra attacks accrue at 5th level (2/round with Weapons of Choice; 7th with other melee
+            arms) and 13th level (3/round with Weapons of Choice). Upon attaining 9th level, the paladin gains
+            access to 1st- through 4th-level non-reversed Cleric prayers (1st at 9th, 2nd at 11th, 3rd at 13th,
+            4th at 15th; clerical scrolls remain barred), cast via the <strong>Book of Prayers</strong>
+            (1d20 + Faith modifier; failure locks the prayer until a Long Rest, and a natural 1 displeases the
+            deity, locking the prayer until Atonement/Penance is performed).
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-cleric">
+          <div class="class-entry-head">
+            <h4>Cleric</h4>
+            <span class="class-subclass">Major Class</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d6 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Expert Combat &amp; Spellcasting &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) WIS (Faith), CHA; Medium (+1) STR, CON; Weak (+0) DEX, INT
+          </div>
+          <p>
+            The cleric resembles the military-religious orders of the Middle Ages&mdash;such as the Knights
+            Templar, the Hospitallers, and the Teutonic Knights&mdash;uniting martial training with miraculous
+            prayers granted by a patron deity. Wisdom (specifically the <strong>Faith</strong> stat) and Charisma
+            are the cleric's prime requisites. Clerics may wear Light or Medium armor and carry shields (with
+            Heavy armor permitted to militant orders) and begin <strong>Expert</strong> in both Combat and
+            Spellcasting.
+          </p>
+          <p>
+            Clerical magic is governed by the <strong>Book of Prayers</strong>, permitting reversible prayers up
+            to 5th level by default, expanding to 6th-level prayers at Faith/WIS 17 and 7th-level prayers at
+            Faith/WIS 18+. Because divine favor demands devotion, a natural 1 on a prayer check incurs divine
+            displeasure requiring Penance or Atonement. All clerics command the sacred power to <strong>Turn
+            Undead</strong> (roll-to-turn, locking on failure for the remainder of the encounter). Upon attaining
+            15th level, a high cleric may invoke <strong>Greater Divine Intervention</strong>, granting a single
+            8th-level prayer cast.
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-druid">
+          <div class="class-entry-head">
+            <h4>Druid</h4>
+            <span class="class-subclass">Cleric Sub-Class</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d6 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Expert Combat &amp; Spellcasting &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) WIS, CON; Medium (+1) DEX, INT; Weak (+0) STR, CHA
+          </div>
+          <p>
+            Druids are a specialized sub-class of clerics devoted to the balance of the natural world rather than
+            templed gods&mdash;hierophants of sacred groves, ancient stones, and the wild cycle of seasons. Wisdom
+            and Constitution are their prime requisites. Bound by ancestral taboo, druids eschew metal armor,
+            wearing only leather and wooden shields, and restrict their arms to the <em>sickle, staff, spear,</em>
+            and <em>sling</em>. All druids speak the secret tongue of <em>Druidic</em>, and begin
+            <strong>Expert</strong> in Combat and Spellcasting, <strong>Basic</strong> in <em>The Natural
+            World</em>, and <strong>Expert</strong> in <em>Herbalism</em>.
+          </p>
+          <p>
+            Rather than clerical prayers, druids channel primal magic (capped at 7th-level potency) through
+            <strong>Major and Minor Arcana (Book of Secrets)</strong>&mdash;Wisdom-governed unearthed rites
+            and relics carrying distinct prerequisites and risks. At 3rd level, a druid can unerringly
+            identify plants, animals, and pure water, and pass through overgrown thicket without leaving trail or
+            suffering impediment. At 5th level, druids gain +2 to saving throws against fire, lightning, and fey
+            enchantments. Upon reaching 7th level, the druid masters <strong>Wild Shape</strong>,
+            assuming the shape of a normal bird, reptile, or mammal once per day each, healing 1d6
+            Concussion Hits upon shifting while retaining existing Wounds.
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-monk">
+          <div class="class-entry-head">
+            <h4>Warrior Monk (The Open Hand)</h4>
+            <span class="class-subclass">Unarmed Fighter Specialist &middot; Pure Martial (No Ki)</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d8 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Specialised Unarmed &amp; Monk Weapons &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) DEX, CON; Medium (+1) STR, WIS; Weak (+0) INT, CHA
+          </div>
+          <p>
+            The warrior monk is an unarmed fighter who specializes entirely in physical martial arts and
+            conditioning&mdash;relying on muscle, speed, leverage, and bone-hardened strikes with <strong>no Ki
+            pool</strong> and no Power Exhaustion. Dexterity, Strength, and Constitution are their key attributes.
+            Warrior monks wear neither armor nor shields, relying upon <strong>Unarmored Defense</strong>
+            (<code>AC = 10 + DEX + WIS</code>). They are <strong>Specialised</strong> in Unarmed Combat and
+            traditional <strong>Monk Weapons</strong> (<em>bo/staff, club, dagger, hand axe, javelin, spear,
+            shortsword, crossbow,</em> and <em>polearms</em>), gaining Fighter-style <strong>Unarmed Weapon
+            Mastery</strong> (+1 damage at Lv 1, rising by +1 every five levels to +5 at Lv 20), and begin
+            <strong>Expert</strong> in <em>Athletics</em> and <em>Acrobatics</em> and <strong>Skilled</strong> in
+            <em>Perception</em>.
+          </p>
+          <p>
+            In <strong>Open-Hand Combat</strong>, unarmed strikes (fists, kicks, knees, or elbows&mdash;no free
+            hand required) employ Dexterity or Strength to hit and inflict the warrior monk's scaling unarmed die:
+            <strong>1d4</strong> (Lv 1), <strong>1d6</strong> (Lv 3), <strong>1d8</strong> (Lv 5),
+            <strong>1d10</strong> (Lv 9), <strong>1d12</strong> (Lv 13), and <strong>2d6</strong> (Lv 17).
+            Open-hand attacks rise from 1 (Lv 1&ndash;4) to 2 (Lv 5), 3 (Lv 11), and 4 (Lv 15), and warrior monks
+            may execute a Fighter's <strong>Sweep</strong> against foes of 1 HD or fewer. Whenever an unarmed blow
+            exceeds the target's AC by 5 or more, the foe is <strong>Stunned</strong> (1 round with no save, or a
+            CON save against 1d4 rounds). Unarmored speed rises by +5 ft at Lv 3, +10 ft at Lv 7, +15 ft at Lv 11,
+            and +20 ft at Lv 15. At 1st level, the warrior monk starts with one signature <strong>Martial Fighting
+            Style</strong> (purely physical, no Ki required); additional styles are unlocked through the 2d6 Martial
+            Talent Table below:
+          </p>
           <ul>
-            <li><strong>Gear &amp; Skills:</strong> All armor, shields, and weapons. Skilled in 1 choice (<em>Athletics, Riding, Climb,</em> or <em>Architecture &amp; Engineering</em>).</li>
-            <li><strong>Strength Advantage &amp; Hauler (Lv 1):</strong> Permanent Advantage on all STR d20 rolls; add positive CON modifier to gear slots.</li>
-            <li><strong>Weapon Mastery (Lv 1):</strong> Master 1 weapon (+1 at Lv 5, 9, 13, 17) for +1 damage, increasing by +1 per 5 levels (+2 Lv 5, +3 Lv 10, +4 Lv 15, +5 Lv 20).</li>
-            <li><strong>Sweep vs. Rabble (Lv 1):</strong> Against foes of 1 HD or less, make up to 1 melee attack per Fighter level per round.</li>
-            <li><strong>Extra Attacks &amp; Stronghold:</strong> 2 attacks/round at Lv 5, 3 at Lv 13. Stronghold and men-at-arms at Name Level (Lv 9). Exclusive eligibility for STR/CON-boosting feats.</li>
+            <li><strong>Nerve Strikes (<em>Kyūsho-jutsu</em>):</strong> Precision strikes targeting pressure points
+              and nerve clusters. Lowers your <strong>Stunning Blow</strong> threshold to exceeding AC by
+              <strong>4+</strong> (instead of 5+); on any unarmed hit against a living foe, you may forgo Weapon
+              Mastery bonus damage to force a CON save or numb a limb for 1 round (imposing <strong>Disadvantage</strong>
+              on the target's next attack, halving its speed, or forcing it to drop a held item).</li>
+            <li><strong>Iron Hand (<em>Tetsu-shō</em>):</strong> Years of impact conditioning harden fists, palms,
+              and shins into living iron. Add your <strong>STR or DEX modifier</strong> to unarmed strike damage,
+              ignore non-magical bludgeoning resistance, and deal full damage when shattering shields, doors, or
+              mundane objects with bare hands.</li>
+            <li><strong>Koppōjutsu (Bone-Breaking Way):</strong> Direct, structural strikes designed to fracture
+              bones and shatter joints. On a critical hit or an unarmed blow beating AC by <strong>8+</strong>,
+              inflict <strong>+1 direct Wound</strong> bypassing Concussion Hits and cripple a joint (halving the
+              target's speed or imposing &minus;2 to its melee attacks until healed); gain <strong>Advantage</strong>
+              on checks to break grapples or locks.</li>
+            <li><strong>Drunken Monkey (<em>Zui Hou</em>):</strong> Unpredictable swaying, tumbling, and feigned
+              staggering that bait foes into overextending. Standing from Prone costs only <strong>5 ft</strong> of
+              movement, and you suffer no melee Disadvantage while Prone. Once per round when a melee attack misses
+              you, you may immediately shift <strong>5 ft</strong> without provoking opportunity attacks and either
+              gain <strong>Advantage</strong> on your next unarmed strike against that attacker or redirect the blow
+              into another foe adjacent to both of you.</li>
+            <li><strong>Praying Mantis (<em>Tánglángquán</em>):</strong> Lightning-fast hooking, trapping, and
+              relentless close-in flurries. Each consecutive unarmed strike against the same target in a round gains a
+              cumulative <strong>+1 to hit</strong> (max +3); once per round on an unarmed hit, you may hook and snare
+              the target's weapon arm, imposing <strong>&minus;2</strong> on its next melee attack and preventing it
+              from Disengaging until your next turn.</li>
           </ul>
-        </details>
+          <p>
+            At every even level, the warrior monk rolls on the physical <strong>2d6 Martial Talent Table</strong>
+            below, gaining the next unowned step in that track:
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>2d6</th>
+                  <th>Martial Discipline</th>
+                  <th>Progression Steps &amp; Effect</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>2</strong></td><td>Iron Strike <em>(Limit 2)</em></td><td>(1) Unarmed strikes count as magical against monster immunity; (2) unarmed criticals occur on 19&ndash;20.</td></tr>
+                <tr><td><strong>3</strong></td><td>Death Blow <em>(Limit 1)</em></td><td>Against a Stunned or grappled foe (or on a hit beating AC by 10+), unarmed strikes deal 1 direct Wound bypassing Concussion Hits.</td></tr>
+                <tr><td><strong>4</strong></td><td>Evasion <em>(Limit 2)</em></td><td>(1) 0 damage on a successful save vs. area effects; (2) half damage even on a failed save.</td></tr>
+                <tr><td><strong>5</strong></td><td>Grappling &amp; Throws <em>(Limit 2)</em></td><td>(1) Advantage on grapple/shove/trip checks; (2) throwing a grappled foe deals unarmed die damage and knocks them prone.</td></tr>
+                <tr><td><strong>6</strong></td><td>Agile Defense <em>(Limit 3)</em></td><td>(1) <em>Deflect Missiles</em> (Reaction DEX save vs. 1 non-magical missile/round); (2) <em>Slow Fall</em> (0 fall damage up to 30 ft near a wall); (3) <em>Feather Descent</em> (0 fall damage from any height within 8 ft of a wall).</td></tr>
+                <tr><td><strong>7</strong></td><td>Attribute / Feat <em>(Limit 4)</em></td><td>+2 to STR, DEX, or CON (or +1 to two), up to 20, or select a Feat.</td></tr>
+                <tr><td><strong>8</strong></td><td>Martial Fighting Style <em>(Limit 4)</em></td><td>Learn 1 additional <strong>Martial Fighting Style</strong> (<em>Nerve Strikes, Iron Hand, Koppōjutsu, Drunken Monkey,</em> or <em>Praying Mantis</em>) that you do not already know.</td></tr>
+                <tr><td><strong>9</strong></td><td>Hardened Body <em>(Limit 2)</em></td><td>(1) Advantage on CON saves vs. disease and fatigue; (2) Advantage on saves vs. poison and +1 base AC while unarmored.</td></tr>
+                <tr><td><strong>10</strong></td><td>Weapon Mastery <em>(Limit 3)</em></td><td>Unlock the Weapon Mastery property for 1 proficient Monk weapon per roll.</td></tr>
+                <tr><td><strong>11</strong></td><td>Battle Stamina <em>(Limit 2)</em></td><td>(1) Second Wind 1/Short Rest (recover <code>1d6 + level</code> Concussion Hits); (2) +1 Wound capacity.</td></tr>
+                <tr><td><strong>12</strong></td><td>Grandmaster's Choice</td><td>Select any result on this table.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
 
-        <details>
-          <summary>Barbarian &mdash; 1d10 Concussion | Specialised Combat | Strong: STR, CON</summary>
-          <ul>
-            <li><strong>Gear &amp; Skills:</strong> Leather, hide, or chain/scale (no plate) and shields; all weapons. Expert in native Survival terrain; Skilled in Climb and Swimming.</li>
-            <li><strong>Fleet &amp; Sixth Sense (Lv 1):</strong> +10 ft Speed in Light/no armor (Unarmored AC = <code>10 + DEX + CON</code>, shield allowed). Surprised only on 1-in-6; immune to flanking/Backstab from behind.</li>
-            <li><strong>Arcane Distrust (Lv 1):</strong> Refuse arcane scrolls/wands below Lv 9, gaining +1 to saves vs. arcane magic (+1 per 5 levels).</li>
-            <li><strong>Battle Fury (Lv 1 &mdash; 1/day, +1 at Lv 6 &amp; 12):</strong> For 5 rounds gain +2 melee damage, +2 vs. Fear/Charm, and 1d6 temp Concussion Hits, at &minus;2 AC (followed by &minus;1 fatigue for 1 turn).</li>
-            <li><strong>Springing &amp; Extra Attack:</strong> Double standing jump (Lv 3); 2 attacks/round at Lv 5.</li>
-          </ul>
-        </details>
+        <article class="class-entry" id="class-zen-monk">
+          <div class="class-entry-head">
+            <h4>Zen Monk</h4>
+            <span class="class-subclass">Monastic Ki Ascetic &middot; Book of Disciplines</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d6 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Expert Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) DEX, WIS; Medium (+1) STR, CON; Weak (+0) INT, CHA
+          </div>
+          <p>
+            The zen monk channels inner spirit through the <strong>Book of Disciplines</strong> using a
+            <strong>Ki</strong> pool (<code>WIS bonus &times; &frac12; class level</code>, refreshed on a Long Rest).
+            Dexterity and Wisdom are prime requisites. Wearing neither armor nor shields, zen monks begin
+            <strong>Expert</strong> in Combat, <em>Acrobatics</em>, and <em>Athletics</em>, and
+            <strong>Skilled</strong> in <em>Insight</em> and <em>Perception</em>.
+          </p>
+          <p>
+            Only four core baselines operate without Ki: <strong>Base AC</strong> (<code>10 + DEX + WIS</code>),
+            <strong>Open-Hand Damage</strong> (scaling unarmed die: 1d4 at Lv 1, 1d6 at Lv 3, 1d8 at Lv 5, 1d10 at
+            Lv 9, 1d12 at Lv 13, 2d6 at Lv 17), <strong>Movement Rate</strong> (+5 ft at Lv 3, +10 ft at Lv 7, +15 ft
+            at Lv 11, +20 ft at Lv 15), and <strong>Skills</strong>. <strong>Every other monastic ability</strong>
+            (<em>Flurry of Blows, Patient Defense, Step of the Wind, Deflect Attacks, Slow Fall, Stunning Strike,
+            Acrobatic Movement, Self-Restoration, Deflect Energy, Disciplined Survivor, Superior Defense, Quivering
+            Palm, Empty Body</em>) requires spending Ki, rolling an activation check (<code>DC 10 + Ki cost</code>),
+            and suffers <strong>Power Exhaustion</strong> penalties as the pool drains. See
+            <a href="magic.html#book-of-disciplines">Book of Disciplines</a> for full Ki and exhaustion rules.
+          </p>
+        </article>
 
-        <details>
-          <summary>Duelist &mdash; 1d10 Concussion | Specialised Combat (Duelist Blades) | Strong: DEX, CHA</summary>
-          <ul>
-            <li><strong>Gear &amp; Skills:</strong> Light/no armor (no shields); Longsword, Shortsword, Scimitar, Rapier, Dagger. Skilled in Acrobatics and Insight.</li>
-            <li><strong>Unencumbered Guard (Lv 1):</strong> Off-hand empty grants +1 AC (+2 Lv 6, +3 Lv 12) and +1 damage (+1/5 levels).</li>
-            <li><strong>Blade Bind (Lv 3) &amp; Parry (Lv 7):</strong> +1 to hit foes wielding blades; 2 attacks/round at Lv 5; 1/round Reaction contested attack roll to deflect one melee hit (1/day riposte at Lv 13).</li>
-          </ul>
-        </details>
+        <article class="class-entry" id="class-rogue">
+          <div class="class-entry-head">
+            <h4>Rogue (Thief)</h4>
+            <span class="class-subclass">Major Class &middot; Signature Stat: Dexterity</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d4 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Skilled Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) DEX, INT; Medium (+1) STR, CON; Weak (+0) WIS, CHA
+          </div>
+          <p>
+            Thieves include rogues, cutpurses, footpads, burglars, second-story men, and all others who make
+            their livelihood by stealth, nimbleness, and larceny. Dexterity and Intelligence are their prime
+            requisites. As one of the core quartet, the thief enjoys permanent <strong>Advantage on all Dexterity
+            d20 rolls</strong> from 1st level onward. Because heavy gear spoils quiet movement and fine
+            legerdemain, thieves are limited to Light armor and may not carry shields. They begin
+            <strong>Skilled</strong> in Combat, <strong>Specialised</strong> in the eight core thief skills
+            (<em>Pick Pockets, Open Locks, Find Traps, Remove Traps, Set Traps, Move Silently, Hide in Shadows,</em> and
+            <em>Climb Walls</em>&mdash;which may continue advancing beyond 20th level),
+            <strong>Basic</strong> in <em>Runes &amp; Ciphers</em>, and fluent in the secret underworld argot of
+            <em>Thieves' Cant</em>.
+          </p>
+          <p>
+            A thief's deadliest martial resort is the <strong>Backstab</strong>: striking an unaware opponent from
+            behind in melee (or from concealment within 30 feet) confers +4 to hit and multiplies weapon damage
+            dice by &times;2 at 1st level, &times;3 at 5th, &times;4 at 9th, and &times;5 at 13th. At 4th level, the
+            thief gains the knack to <em>Decipher Script</em>, and at 10th level may attempt to <em>Read
+            Scrolls</em> (though failure risks arcane backfire).
+          </p>
+        </article>
 
-        <details>
-          <summary>Ranger &mdash; 1d8 Concussion | Expert Combat | Cap 3rd-Lv Druid Spells | Strong: DEX, WIS</summary>
-          <ul>
-            <li><strong>Gear &amp; Skills:</strong> Light/Medium armor, shields, all weapons. Basic Natural World; Expert 1 Survival terrain &amp; Bestiaries (Tracking); Skilled Move Silently &amp; Hide in Shadows. Must own only what mount/pack can carry.</li>
-            <li><strong>Features:</strong> Surprise foes 1&ndash;3 on d6 in wilds (surprised only on 1 on d6). Giant &amp; Raider Enemy (+1 damage per 3 levels vs. goblinoids/giant-kin). 2 attacks/round at Lv 5. Delayed 1st&ndash;3rd-level Druid magic starting at Lv 5 (1st Lv 5, 2nd Lv 9, 3rd Lv 13) as a <strong>lower-speed Stonetop Arcana</strong> user.</li>
-          </ul>
-        </details>
+        <article class="class-entry" id="class-assassin">
+          <div class="class-entry-head">
+            <h4>Assassin</h4>
+            <span class="class-subclass">Thief Sub-Class</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d4 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Skilled Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) DEX, INT; Medium (+1) STR, CON; Weak (+0) WIS, CHA
+          </div>
+          <p>
+            Assassins are a specialized, grim sub-class of thieves&mdash;hired killers, guild executioners,
+            spies, and masters of disguise and venom for whom murder is a cold profession. Dexterity and
+            Intelligence serve as their prime requisites. Restricted to Light armor and no shield, assassins begin
+            <strong>Skilled</strong> in Combat and <strong>Expert</strong> in core thief skills together with
+            <em>Disguise</em> and <em>Poisons</em>. In place of the thief's blanket Dexterity Advantage, the
+            assassin gains permanent Advantage specifically on <em>Disguise, Hide,</em> and <em>Move Silently</em>,
+            plus one <strong>Weapon Mastery</strong>.
+          </p>
+          <p>
+            Assassins possess the full <strong>Backstab</strong> progression (&times;2 at 1st level through
+            &times;5 at 13th). Upon attaining 3rd level, they master <strong>Death Study</strong>: after observing
+            an unsuspecting target unseen for three full rounds, a successful melee Backstab forces a Constitution
+            saving throw or inflicts <strong>1d4 direct Wounds</strong>.
+          </p>
+        </article>
 
-        <details>
-          <summary>Cavalier &mdash; 1d8 Concussion | Specialised (Weapons of Choice) | Strong: STR, CON</summary>
-          <ul>
-            <li><strong>Weapon Tiers:</strong> Specialised with Lance (Lv 1), 1 chosen sword (Lv 3), 1 chosen horseman's weapon (Lv 5); Expert with other melee weapons; Basic with ranged/peasant polearms.</li>
-            <li><strong>Code of Chivalry:</strong> Must engage worthy foes honorably and eschew cowardly ranged or ambush tactics.</li>
-            <li><strong>Features:</strong> &times;2 mounted lance charge damage; +2 vs. unhorsing; Immune to Fear and +2 vs. Charm/Illusion (allies within 10 ft gain +1 vs. Fear); 2 attacks/round at Lv 5 (Lv 7 other melee), 3 at Lv 13 with Weapons of Choice.</li>
-          </ul>
-        </details>
+        <article class="class-entry" id="class-bandit">
+          <div class="class-entry-head">
+            <h4>Bandit</h4>
+            <span class="class-subclass">Thief / Fighter Hybrid Sub-Class</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d6 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Expert Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) DEX, CON; Medium (+1) STR, CHA; Weak (+0) INT, WIS
+          </div>
+          <p>
+            Bandits encompass highwaymen, brigands, river-raiders, and rough-handed outlaws who prefer ambush and
+            numerical superiority over either the knight's honor or the burglar's finesse. Dexterity and
+            Constitution are their prime requisites. Bandits may wear Light or Medium armor and carry shields, and
+            begin <strong>Expert</strong> in Combat.
+          </p>
+          <p>
+            Accustomed to jumping travelers from the hedgerow, a bandit gains +1 to hit and +1d4 damage whenever
+            outnumbering a foe at least 2-to-1 or striking during a Round 1 ambush (and may freely elect to deal
+            nonlethal knockout damage). Once per encounter, the bandit may execute a <strong>Dirty Trick</strong>
+            (flinging grit, tripping, or blinding; DEX save negates). Bandits attain <strong>2 attacks per
+            round</strong> at 7th level.
+          </p>
+        </article>
 
-        <details>
-          <summary>Paladin &mdash; 1d8 Concussion | Specialised (Weapons of Choice) | Cap 4th-Lv Prayers | Strong: STR, WIS (Faith)</summary>
-          <ul>
-            <li><strong>Vow &amp; Virtues:</strong> Strictly Lawful Good (Honor, Truth, Mercy, Valor, Humility, Charity). Must tithe 10%+ of treasure, retain &le;10 magic items, and refuse evil associates. Breach revokes powers until Atonement; deliberate evil permanently reduces to Fighter.</li>
-            <li><strong>Features:</strong> Detect Evil 60 ft; Disease Immunity; permanent Protection from Evil (&minus;1 to evil attacks, +1 all saves; 10-ft aura at Lv 7). Lay on Hands (1/day, 2 Concussion Hits/lv or 1 Wound at Lv 5+); Cure Disease (1/week per 5 levels). Turn Undead at Lv 3 (as Cleric &minus;2); Warhorse at Lv 4; 2 attacks/round at Lv 5 (3 at Lv 13 with Weapons of Choice).</li>
-            <li><strong>1e Cleric Prayers (Lv 9):</strong> 1st&ndash;4th-level non-reversed prayers via Shadowdark roll-to-cast (1d20 + Faith mod; natural 1 requires Atonement).</li>
-          </ul>
-        </details>
+        <article class="class-entry" id="class-bard">
+          <div class="class-entry-head">
+            <h4>Bard</h4>
+            <span class="class-subclass">Major Class &middot; Signature Stat: Charisma</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d6 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Skilled Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) CHA, DEX; Medium (+1) INT, WIS; Weak (+0) STR, CON
+          </div>
+          <p>
+            Bards are skalds, minstrels, chroniclers, and wandering lore-masters whose voices stir courage in
+            the shield-wall and unlock secrets in noble halls. Charisma and Dexterity are their prime requisites.
+            As one of the core quartet, the bard gains permanent <strong>Advantage on all Charisma d20
+            rolls</strong> from 1st level. Bards wear Light armor without shields, and begin
+            <strong>Skilled</strong> in Combat and <strong>Expert</strong> in <em>Performance</em> and
+            <em>Persuasion</em>.
+          </p>
+          <p>
+            Once per day (plus one additional time per four levels), the bard may raise a <strong>Battle Chant or
+            Fascinate</strong>: while chanting, allies within 30 feet gain +1 to attack rolls and saving throws
+            against Fear. From 2nd level onward, bards weave 1st- through 3rd-level spells using a slow-progression
+            <strong>Power Point</strong> reserve. Players desiring a wholly mundane chronicler and spy may instead
+            elect the spell-less <strong>Warden</strong> variant, gaining Medium armor, shields, Expert Combat,
+            and an urban rumor network in exchange for spellcraft.
+          </p>
+        </article>
 
-        <details>
-          <summary>Cleric &amp; Druid &mdash; 1d6 Concussion | Expert Combat &amp; Spellcasting | Cap 7th</summary>
-          <ul>
-            <li><strong>Cleric:</strong> Light/Medium armor &amp; shields (Heavy for militant orders); <strong>Faith</strong> stat governs reversible prayers via <strong>Book of Prayers</strong> (max 5th-level prayers by default, 6th at Faith/WIS 17, 7th at Faith/WIS 18+; nat 1 requires Penance/Atonement) and Turn Undead (roll-to-turn, locks on failure per encounter); Greater Divine Intervention (Lv 15, single 8th-level cast).</li>
-            <li><strong>Druid:</strong> Non-metal leather/wooden shields; sickle, staff, spear, sling; Druidic; Basic Natural World (Expert Herbalism). Uses <strong>Stonetop Major &amp; Minor Arcana</strong> (Wisdom-governed primal rite/relic cards). Lv 3: identify flora/fauna/pure water &amp; pass overgrowth. Lv 5: +2 saves vs. fire/lightning/fey. Lv 7 Wild Shape (bird, reptile, mammal 1/day each, healing 1d6 Concussion Hits).</li>
-          </ul>
-        </details>
+        <article class="class-entry" id="class-sage">
+          <div class="class-entry-head">
+            <h4>Sage</h4>
+            <span class="class-subclass">Major Class &middot; Signature Stat: Intelligence</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d4 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Basic Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) INT, WIS; Medium (+1) CON, CHA; Weak (+0) STR, DEX
+          </div>
+          <p>
+            The sage is a dedicated scholar, antiquarian, and savant&mdash;an authority consulted by kings and
+            adventurers alike when ancient ruins, forgotten tongues, or unnatural phenomena defy common knowledge.
+            Intelligence and Wisdom are the prime requisites of the class. As one of the core quartet, the sage
+            commands permanent <strong>Advantage on all Intelligence d20 rolls</strong> from 1st level. Unsuited
+            to the front rank, sages wear no armor and hold only <strong>Basic</strong> Combat proficiency, yet
+            begin <strong>Basic</strong> in one Knowledge Domain, <strong>Expert</strong> in one to two
+            specialties, and <strong>Skilled</strong> in one cross-domain specialty.
+          </p>
+          <p>
+            When permitted at least ten minutes of library or notebook consultation, the sage gains +2 on
+            scholarly inquiries. At 3rd level the sage may keep one <strong>Held Spell</strong> ready once per
+            day, and at 5th level may author a reference <em>Monograph</em> conferring a +2 bonus on its chosen
+            subject. Sages practice deliberate, scholarly <strong>Vancian</strong> magic (capped at 6th level),
+            unlocking one spell tier through research at 1st, 3rd, 7th, 11th, 15th, and 19th level&mdash;holding
+            up to their Intelligence modifier in researched spells per tier, memorizing at most one spell per
+            tier, bound by a maximum spell level of <code>INT &minus; 12</code> and a research difficulty of
+            <code>DC = 5 &times; spell level</code>.
+          </p>
+        </article>
 
-        <details>
-          <summary>Monk (The Open Hand) &mdash; 1d6 Concussion | Expert Combat | Strong: DEX, WIS</summary>
-          <ul>
-            <li><strong>Baseline (Lv 1):</strong> No armor/shields. Unarmored AC = <code>10 + DEX + WIS</code>. Open-Hand strikes (DEX or STR to hit; no stat mod to damage); beating AC by 5+ Stuns target (1 round no save, or CON save vs. 1d4 rounds). Monk Weapon damage bonus: +1 per 2 Monk levels.</li>
-            <li><strong>Odd-Level Progression:</strong> Unarmed die 1d4 (Lv 1), 1d6 (Lv 3), 1d8 (Lv 5), 1d10 (Lv 9), 1d12 (Lv 13), 2d6 (Lv 17). Open-Hand attacks: 1 (Lv 1), 2 (Lv 7), 3 (Lv 11), 4 (Lv 15). Weapon attacks: 1 (Lv 1), 2 (Lv 9), 3 (Lv 17). Movement: +5 ft (Lv 3) up to +20 ft (Lv 15).</li>
-            <li><strong>Even-Level 2d6 Talent Table:</strong> 2 Quivering Palm; 3 Death Blow; 4 Evasion; 5 Iron Mind; 6 Agile Defense (Deflect Missiles / Slow Fall); 7 Attribute/Feat (DEX/WIS); 8 Weapon Mastery; 9 Body Purity (Disease/Venom Immunity); 10 Ascetic Trance (Feign Death / Self-Healing); 11 Voice of Nature; 12 Grandmaster's Choice.</li>
-          </ul>
-        </details>
+        <article class="class-entry" id="class-arcane">
+          <div class="class-entry-head">
+            <h4>Primary Arcane Casters</h4>
+            <span class="class-subclass">Magic-User, Specialist Wizards, Sorcerer, Warlock &amp; Maleficants</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d4 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Specialised Spellcasting, Basic Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Varies by Tradition (see Saving Throws Table)
+          </div>
+          <p>
+            Magic-users are precisely that&mdash;individuals who master arcane formulas, somatic gestures, and
+            material components to command forces beyond mortal comprehension. Frail in body and barred from
+            armor lest metal and bulk disrupt delicate spellcraft, all primary arcane casters begin
+            <strong>Specialised</strong> in Spellcasting and <strong>Basic</strong> in Combat, governed by the
+            distinct engines detailed in <a href="magic.html#character-spells">Chapter 3: Magic &amp;
+            Spellcasting</a>.
+          </p>
+          <p>
+            The <strong>Magic-User</strong> ascends to 9th-level prepared spellcraft
+            (<em>Book of Memory</em>). Focused <strong>Specialist Wizards</strong>&mdash;the <em>Illusionist,
+            Necromancer, Alchemist, Diviner, Mentalist,</em> and <em>Spellfire Caster</em>&mdash;trade breadth for
+            school mastery and are capped at 7th-level spells. The bloodline-driven <strong>Sorcerer</strong>
+            (capped at 7th level, using Spell Slots; see <a href="magic.html#book-of-sorcery">Book of Sorcery</a>)
+            draws upon innate origins. The pact-bound <strong>Warlock</strong> (<em>Book of Pacts</em>&mdash;covering
+            <em>Noble Genie / Sha'ir, Sorcerer-King / Templar, Fiend, Archfey, Great Old One, Celestial, Hexblade,
+            Fathomless, Undead,</em> and <em>Vestige</em> patrons) and the volatile <strong>Evoker, Maleficant,
+            Defiler &amp; Ghul Lord</strong> (<a href="magic.html#book-of-ruin">Book of Ruin</a>) are likewise capped
+            at 7th-level spells.
+          </p>
+        </article>
 
-        <details>
-          <summary>Bandit, Bard, Rogue (Thief), Assassin, Sage &amp; Primary Wizards</summary>
-          <ul>
-            <li><strong>Bandit (1d6 | Expert Combat):</strong> Light/Medium armor &amp; shields. +1 to hit and +1d4 damage when outnumbering 2-to-1 or in Round 1 ambush; 1/encounter Dirty Trick; 2 attacks at Lv 7.</li>
-            <li><strong>Bard (1d6 | Skilled Combat | Cap 3rd):</strong> Light armor (no shield); Charisma Advantage; Expert Performance &amp; Persuasion; Battle Chant/Fascinate (1/day + 1/4 lv); slow-progression Power Point spells from Lv 2 (or spell-less <em>Warden</em>).</li>
-            <li><strong>Rogue / Thief (1d4 | Skilled Combat):</strong> Light armor (no shield); Dexterity Advantage; Expert in 8 core thief skills; Backstab (+4 to hit; &times;2 Lv 1, &times;3 Lv 5, &times;4 Lv 9, &times;5 Lv 13); Decipher Script (Lv 4); Read Scrolls (Lv 10).</li>
-            <li><strong>Assassin (1d4 | Skilled Combat):</strong> Expert thief skills + Disguise &amp; Poisons; Advantage on Disguise, Hide, Move Silently; 1 Weapon Mastery; Backstab (&times;2&rarr;&times;5); Lv 3 Death Study (3-round study + Backstab forces CON save or 1d4 direct Wounds).</li>
-            <li><strong>Sage (1d4 | Basic Combat | Cap 6th):</strong> No armor; Intelligence Advantage; Basic 1 Knowledge Domain, Expert 1&ndash;2 specialties, Skilled 1 cross-domain specialty; scholarly Vancian magic unlocking 1 spell level via research at Lv 1, 3, 7, 11, 15, 19 (up to INT mod spells known/researched per level; max 1 memorized spell per spell level; max spell level <code>INT &minus; 12</code>).</li>
-            <li><strong>Primary Arcane Casters (1d4 | Specialised Spellcasting, Basic Combat):</strong> Magic-User (Cap 9th Vancian), Specialist Wizards (Illusionist, Necromancer, Alchemist, Diviner, Mentalist, Spellfire Caster &mdash; Cap 7th), and <strong>Sorcerer</strong> (Cap 7th, 5e spell slots; Origins: Draconic, Wild Magic, Storm, Shadow, Divine Soul, Aberrant Mind, Lunar Sorcery). <strong>Warlock</strong> (<code>Classes/Warlock.md</code> &mdash; Patrons: Noble Genie/Sha'ir, Dark Sun Templar, Fiend, Archfey, Great Old One, Celestial, Hexblade, Fathomless, Undead, Vestige) and <strong>Evoker, Dark Magist, Defiler &amp; Ghul Lord</strong> (<code>Classes/Evoker-and-Dark-Magist.md</code>) each have standalone class books. See <a href="magic.html#character-spells">Chapter 3: Magic &amp; Spellcasting</a>.</li>
-          </ul>
-        </details>
+        <h3>Part II: Eastern Classes</h3>
+        <p>
+          The warriors, priests, and shadow-agents of the Eastern lands (Kara-Tur) follow ancient codes of fealty
+          and spiritual discipline unknown in Western kingdoms. All classes in this part observe
+          <strong>Honor</strong>: grave or dishonorable acts immediately impose a &minus;4 penalty on clan and
+          caste reaction rolls and strip noble patronage until formal restitution is achieved.
+        </p>
 
-        <h3>Part II: 1st Edition <em>Oriental Adventures</em> Classes</h3>
-        <p>Eastern / Kara-Tur classes observe <strong>Honor</strong> (dishonorable acts impose &minus;4 on clan/caste reaction rolls and strip noble patronage).</p>
-        <ul>
-          <li><strong>Samurai (1d8 | Specialised | Strong STR, WIS):</strong> Sworn under <em>Bushido</em>; Ancestral Daisho mastery (Katana Lv 1, Daikyu Lv 4); Kiai Shout (1/day + 1/4 lv: effective STR 18 or +2/+2 for 1 round); Wary Spirit (Lv 3); 2 attacks &amp; Fear Immunity (Lv 5; 3 attacks Lv 13).</li>
-          <li><strong>Bushi (1d8 | Specialised | Strong STR, CON):</strong> Common-born soldier; Battlefield Scavenger (+1 AC in piecemeal Light/Medium armor); Desperate Lunge (+2 to hit &amp; damage, 1/day + Lv 5/9); Fighter Sweep; 2 attacks Lv 5, 3 Lv 13.</li>
-          <li><strong>Kensai (1d8 | Specialised chosen weapon | Strong DEX, WIS):</strong> No armor, shields, or magic weapons; Unarmored AC <code>10 + DEX + 1</code> (+1 every 4 lv); +1 Initiative &amp; +1 damage (+1/4 lv, magical at Lv 5); Ki Maximization (max weapon die, 1/day + 1/4 lv); 2 attacks &amp; Fear Immunity Lv 5 (3 Lv 13).</li>
-          <li><strong>Sohei (1d8 | Expert | Cap 3rd Prayers | Strong WIS, CHA):</strong> Temple warrior-monk; Temple Weapon Focus (+1/+1); Ki Frenzy (Lv 3, 1 turn); fight on Wounds at 0 Concussion Hits (Lv 5); delayed Shukenja prayers (Lv 5, Book of Prayers); 2 attacks Lv 7.</li>
-          <li><strong>Shukenja (1d6 | Expert Spellcasting, Skilled Combat | Cap 7th | Strong WIS, CHA):</strong> Wandering mountain priest bound by Poverty, Non-Violence &amp; Vegetarianism; Book of Prayers (Faith); 4-hr meditation; Ki Saving Grace (+3 to a save, 1/day + 1/4 lv).</li>
-          <li><strong>Wu Jen (1d4 | Specialised Spellcasting | Cap 7th | Strong INT, WIS):</strong> Vancian Five Elements sorcerer bound by eccentric Personal Taboos (+1 Taboo at Lv 1, 4, 8, 12); Elemental Ki Surge (+3 Initiative or maximize 1st&ndash;3rd-level spell).</li>
-          <li><strong>Yakuza (1d6 | Skilled Combat | Strong DEX, CHA):</strong> Tattooed <em>kumi</em> fixer; Underworld Contacts (1 per 2 lv); Ki Grit (Reaction halve incoming Concussion Hit damage, 1/day + 1/4 lv).</li>
-          <li><strong>Ninja (1d4 | Skilled Combat | Strong DEX, INT):</strong> Mandatory mundane cover identity; Backstab (&times;2&rarr;&times;5) + poisons; Shinobi Ki Arts (hold breath, wall-fall, water-walk, shadow-meld).</li>
-        </ul>
+        <article class="class-entry" id="class-samurai">
+          <div class="class-entry-head">
+            <h4>Samurai</h4>
+            <span class="class-subclass">Eastern Warrior Class</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d8 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Specialised Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) STR, WIS; Medium (+1) CON, CHA; Weak (+0) DEX, INT
+          </div>
+          <p>
+            The samurai is a noble warrior sworn in fealty to a <em>daimyo</em> under the strict code of
+            <em>Bushido</em>&mdash;combining battlefield mastery with courtly refinement (should a samurai fall
+            into dishonor or lose a lord, the character becomes a masterless <em>ronin</em>). Strength and Wisdom
+            are the prime requisites. Samurai wear lamellar or splint armor (<em>o-yoroi</em>), employ shields and
+            all weapons, and carry the ancestral <em>daisho</em> (katana and wakizashi) alongside the
+            <em>daikyu</em> great bow. They begin <strong>Specialised</strong> in Combat and
+            <strong>Skilled</strong> in <em>Riding</em>, <em>Law &amp; Heraldry</em>, and one courtly art
+            (<em>Languages &amp; Letters</em> calligraphy/poetry or <em>Performance</em>).
+          </p>
+          <p>
+            From 1st level, the samurai possesses <strong>Ancestral Daisho</strong> Weapon Mastery (+1 damage,
+            +1 per five levels) with the family katana, extending this mastery to the <em>daikyu</em> bow at 4th
+            level. Once per day (plus one use every four levels), the samurai may unleash a <strong>Kiai
+            Shout</strong>, raising effective Strength to 18 (+4 to hit and damage; or +2/+2 if Strength is
+            already 18 or higher) for one round. At 3rd level, <strong>Wary Spirit</strong> reduces the chance of
+            being surprised to 1 in 6; at 5th level, the samurai gains <strong>2 attacks per round</strong> (3 at
+            13th) and complete <strong>Immunity to Fear</strong> (both mundane and magical).
+          </p>
+        </article>
 
-        <h3>Part III: 2nd Edition <em>Al-Qadim</em> Classes</h3>
-        <ul>
-          <li><strong>Sha'ir (1d4 | Specialised Spellcasting | Cap 7th | Strong CHA, CON):</strong> Genie-Pact Warlock Patron (<code>Classes/Warlock.md</code>) or standalone summoner; bonded Elemental Gen familiar fetches spells across the planes on demand; Genie Parley (Lv 3/5); Petition Noble Genie (Lv 9) with Debt/hospitality costs.</li>
-          <li><strong>Barber (1d4 | Skilled Combat | Strong DEX, CHA):</strong> Urban chirurgeon &amp; gossip-broker; Chirurgeon's Chair (1d4 + INT mod Concussion Hits 1/day/patient; restore 1 Wound at Lv 7); Ear of the Souk; Arterial Cut (&times;2 die + bleed at Lv 3).</li>
-          <li><strong>Holy Slayer (1d4 | Skilled Combat | Strong DEX, INT):</strong> Sectarian vow-assassin (no private coin); Marked by Fate (+2 to hit &amp; Backstab vs. contract/studied foe); Zealot's Silence (+3 vs. ESP/charm + blade-venom).</li>
-          <li><strong>Mamluk (1d8 | Specialised | Strong STR, CON):</strong> Tattooed regiment soldier; Shield-Brother Wall (+1 AC &amp; anti-flanking beside ally); Weapon Mastery; +2 vs. Fear under banner; 2 attacks Lv 5, 3 Lv 13.</li>
-          <li><strong>Corsair (1d8 | Specialised | Strong DEX, CHA):</strong> Light/no armor swashbuckler; Sea-Legs (+1 AC, +2 Lv 8) &amp; Paired Steel (+1 to hit with scimitar + jambiya, off-hand 1d4 on natural 16+); 2 attacks Lv 5.</li>
-          <li><strong>Desert Rider (1d8 | Specialised | Strong STR, CON) &amp; Faris (1d8 | Expert | Cap 3rd Prayers):</strong> Horse/camel mounted archers &amp; lancers; Faris bound by the Law of Salt &amp; Hospitality with Lay on Hands and delayed prayers (Book of Prayers).</li>
-          <li><strong>Hakima, Kahin, Rawun, Zakharan Elemental Mage &amp; Ghul Lord:</strong> Tribal seeress (passive save vs. illusions/lies; Book of Prayers), desert idol-priest (lower-speed Stonetop Arcana; Beast Form Lv 7), poet of fate (Verse of Fate), four-element roll-to-cast mage, and taboo desert necromancer (Critical &amp; Backlash caster).</li>
-        </ul>
+        <article class="class-entry" id="class-bushi">
+          <div class="class-entry-head">
+            <h4>Bushi</h4>
+            <span class="class-subclass">Eastern Warrior Class &middot; Ashigaru / Mercenary Foot-Soldier</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d8 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Specialised Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) STR, CON; Medium (+1) DEX, CHA; Weak (+0) INT, WIS
+          </div>
+          <p>
+            Bushi are common-born foot-soldiers, <em>ashigaru</em> spearmen, and hardened mercenaries unbound by
+            noble tithes or aristocratic lineages, surviving by grit and battlefield resourcefulness. Strength and
+            Constitution are their prime requisites. Bushi may wield all weapons, carry shields, and wear Light or
+            Medium munition armor; they begin <strong>Specialised</strong> in Combat and <strong>Skilled</strong>
+            in <em>Survival</em>, <em>Athletics</em>, and <em>Craft (Weaponsmith/Armorer)</em>.
+          </p>
+          <p>
+            As a <strong>Battlefield Scavenger</strong>, the bushi can repair dented gear overnight without a
+            forge and gains +1 AC when clad in nonmagical Light or Medium piecemeal armor. Once per day at 1st
+            level (and an extra time at 5th and 9th level), the bushi may execute a <strong>Desperate
+            Lunge</strong> for +2 to hit and damage on a single strike, and shares the Fighter's <strong>Sweep</strong>
+            against foes of 1 HD or fewer. Bushi gain <strong>2 attacks per round</strong> at 5th level and
+            <strong>3 attacks per round</strong> at 13th level.
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-kensai">
+          <div class="class-entry-head">
+            <h4>Kensai ("Sword Saint")</h4>
+            <span class="class-subclass">Eastern Warrior Sub-Class</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d8 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Specialised (Chosen Weapon) &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) DEX, WIS; Medium (+1) STR, CON; Weak (+0) INT, CHA
+          </div>
+          <p>
+            The kensai is an ascetic devotee of pure martial perfection who forsakes worldly protection to become
+            one with a single mundane weapon type. Dexterity and Wisdom serve as prime requisites. Bound by an
+            unyielding <strong>Ascetic Code</strong>, a kensai may never wear armor, carry a shield, or wield
+            magical weapons; taking up an enchanted blade immediately forfeits all kensai features and Honor.
+            Kensai begin <strong>Specialised</strong> in Combat with their chosen arm (<strong>Basic</strong> with
+            all others) and <strong>Skilled</strong> in <em>Insight</em>.
+          </p>
+          <p>
+            Through <strong>Single-Weapon Perfection</strong>, the kensai's unarmored AC equals
+            <code>10 + DEX + 1</code> (improving by +1 at 4th, 8th, 12th, and 16th level), accompanied by +1 to
+            Initiative and +1 damage (+1 per four levels, counting as magical against monster immunity from 5th
+            level onward). At 3rd level, <strong>Ki Maximization</strong> (1/day, +1 every four levels) allows the
+            kensai to declare before rolling damage on a hit that the weapon deals maximum die damage. At 5th
+            level, the kensai gains <strong>2 attacks per round</strong> (3 at 13th) and <strong>Immunity to
+            Fear</strong>.
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-sohei">
+          <div class="class-entry-head">
+            <h4>Sohei</h4>
+            <span class="class-subclass">Eastern Warrior-Cleric &middot; Temple Warrior-Monk</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d8 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Expert Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) WIS (Faith), CHA; Medium (+1) STR, CON; Weak (+0) DEX, INT
+          </div>
+          <p>
+            Sohei are the militant defenders of great Eastern monasteries&mdash;zealous temple soldiers who guard
+            sacred precincts and march to war when their abbey is threatened. Wisdom (Faith) and Charisma are
+            their prime requisites. Bound by <strong>Monastery Rule</strong>, a sohei abstains from meat (fish is
+            permitted) and must answer the monastery's call to arms. Sohei wear Light or Medium lamellar armor,
+            wield simple arms and temple polearms (<em>naginata, spear, halberd, staff</em>), and begin
+            <strong>Expert</strong> in Combat and <strong>Basic</strong> in <em>Theology &amp; Philosophy</em>.
+          </p>
+          <p>
+            At 1st level, <strong>Temple Weapon Focus</strong> grants +1 to hit and +1 damage with one chosen
+            monastery arm. At 3rd level, the sohei may enter a <strong>Ki Frenzy</strong> (1/day, +1 at 8th and
+            13th level) lasting one turn (10 rounds), conferring +1 AC, +10 feet Speed, +1 to hit and damage, +1
+            to all saves, and the ability to deflect one missile per round on a DC 15 DEX save. From 5th level
+            onward, <strong>Final Word</strong> permits the sohei to remain conscious at 0 Concussion Hits and
+            keep fighting on Wounds (+1 to hit and damage) until combat ends or Wounds reach 0; at the same level,
+            the sohei begins channeling delayed 1st- through 3rd-level Shukenja warding and healing prayers via
+            the <strong>Book of Prayers</strong> (1st at 5th, 2nd at 9th, 3rd at 13th), and attains <strong>2
+            attacks per round</strong> at 7th level.
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-shukenja">
+          <div class="class-entry-head">
+            <h4>Shukenja</h4>
+            <span class="class-subclass">Eastern Priest Class &middot; Wandering Mountain Priest</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d6 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Expert Spellcasting, Skilled Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) WIS (Faith), CHA; Medium (+1) STR, CON; Weak (+0) DEX, INT
+          </div>
+          <p>
+            The shukenja is an itinerant mountain priest and exorcist who walks the roads healing the afflicted,
+            appeasing restless spirits, and banishing malevolent demons. Wisdom (Faith) and Charisma are the prime
+            requisites. Bound by strict <strong>Ascetic Vows</strong> of Poverty, Non-Violence, and Vegetarianism,
+            a shukenja must donate excess wealth to shrines or the poor and avoid the needless slaying of living
+            mortals&mdash;though full zeal is unleashed against evil spirits and the undead. Shukenja wear only
+            padded or leather robes (never metal armor or shields), carry at most two weapons chosen from
+            <em>staff, spear,</em> or <em>sling</em>, and begin <strong>Expert</strong> in Spellcasting and
+            <strong>Skilled</strong> in Combat (including 1d4 basic unarmed defense).
+          </p>
+          <p>
+            Shukenja channel 1st- through 7th-level spirit, divination, purification, weather, and healing prayers
+            (such as <em>Augury, Advice, Commune with Spirit, Cure, Calm,</em> and <em>Abjure</em>) through the
+            <strong>Book of Prayers</strong> (Faith). Four hours of quiet meditation suffice for a full night's
+            rest. Once per day (plus one additional use every four levels), the shukenja may invoke <strong>Ki
+            Saving Grace</strong> before rolling to add +3 to any saving throw.
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-wu-jen">
+          <div class="class-entry-head">
+            <h4>Wu Jen</h4>
+            <span class="class-subclass">Eastern Arcane Class &middot; Sorcerer of the Five Elements</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d4 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Specialised Spellcasting, Basic Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) INT, WIS; Medium (+1) CON, CHA; Weak (+0) STR, DEX
+          </div>
+          <p>
+            Wu jen are solitary Eastern sorcerers who command the spirits and the Five Elements (<em>Earth, Fire,
+            Metal, Water,</em> and <em>Wood</em>)&mdash;figures both feared and shunned by common folk for their
+            uncanny habits. Intelligence and Wisdom are their prime requisites. Barred from armor, wu jen wield
+            only the <em>staff, dagger,</em> or <em>dart</em> (+1 to hit with one chosen arm), speak the tongues
+            of <em>Tengu</em> and <em>Oni</em> (+2 on parley with spirit-folk and oni), and begin
+            <strong>Specialised</strong> in Spellcasting and <strong>Basic</strong> in Combat.
+          </p>
+          <p>
+            Wu jen prepare Vancian elemental and spirit magic up to 7th level, yet their power is bought at the
+            price of eccentric <strong>Personal Taboos</strong>: each wu jen begins with one inviolable Taboo at
+            1st level (such as <em>never bathe, never wear red, never eat meat,</em> or <em>never sit facing
+            north</em>) and assumes an additional Taboo at 4th, 8th, and 12th level; violating any Taboo strips
+            all spellcasting until formal atonement is completed. Once per day (plus additional uses at 6th and
+            12th level), <strong>Elemental Ki Surge</strong> grants either +3 to Initiative for one round or
+            maximum numerical damage/effect on a single 1st- through 3rd-level elemental spell.
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-yakuza">
+          <div class="class-entry-head">
+            <h4>Yakuza</h4>
+            <span class="class-subclass">Eastern Rogue Class &middot; Syndicate Fixer &amp; Street Enforcer</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d6 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Skilled Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) DEX, CHA; Medium (+1) INT, CON; Weak (+0) STR, WIS
+          </div>
+          <p>
+            Yakuza are tattooed members of an Eastern <em>kumi</em> crime family&mdash;street enforcers, gambling
+            bosses, and neighborhood fixers bound to an <em>oyabun</em> (patriarch) by ritual oath. Dexterity and
+            Charisma are their prime requisites. In exchange for a modest monthly stipend and syndicate backing,
+            the yakuza owes tribute and unquestioning obedience to the family. Permitted Light armor (no shield)
+            and the <em>wakizashi/shortsword, dagger, club,</em> and <em>bow</em>, yakuza begin
+            <strong>Skilled</strong> in Combat, <strong>Expert</strong> in <em>Intimidation, Deception, Pick
+            Pockets,</em> and <em>Craft (Gaming)</em>, and <strong>Skilled</strong> in <em>Hide in Shadows, Move
+            Silently,</em> and <em>Pick Locks</em>.
+          </p>
+          <p>
+            Through <strong>Underworld Contacts</strong>, the yakuza maintains one reliable city contact per two
+            levels and enjoys a +2 reaction bonus among commoners and underworld folk. Once per day (plus one use
+            every four levels), <strong>Ki Grit</strong> allows the yakuza to use a Reaction when struck to halve
+            incoming Concussion Hit damage (rounded up).
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-ninja">
+          <div class="class-entry-head">
+            <h4>Ninja / Shinobi</h4>
+            <span class="class-subclass">Monk&ndash;Assassin Hybrid &middot; Ki, Poison &amp; Unusual Weapons</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d4 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Skilled Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) DEX, INT; Medium (+1) STR, CON; Weak (+0) WIS, CHA
+          </div>
+          <p>
+            Ninja (<em>shinobi</em>) are monastic shadow-assassins&mdash;a lethal hybrid of monk and assassin who
+            fuse shadow-themed <strong>Ki</strong> arts (modeled on the <em>Warrior of Shadow</em>) with
+            <strong>poisons</strong>, <strong>unusual clan weapons</strong>, and specialized stealth gear behind a
+            mandatory mundane cover identity (merchant, laborer, or minor retainer). Dexterity, Intelligence, and
+            Wisdom are their key attributes. Clad in light <em>shinobi</em> garb and silent <em>tabi</em> footwear
+            without shields, shinobi wield specialized and exotic arms&mdash;the <em>ninjato</em>, <em>shuko</em>
+            climbing claws, <em>shuriken</em>, blowgun, <em>kusarigama</em> (chain-sickle), <em>garrote</em>,
+            <em>metsubushi</em> blinding powder, and smoke bombs&mdash;and begin <strong>Skilled</strong> in Combat
+            (including unarmed strikes) and <strong>Expert</strong> in <em>Hide in Shadows, Move Silently, Climb,
+            Disguise, Poisons, Pick Locks, Find/Remove Traps,</em> and <em>Acrobatics</em>.
+          </p>
+          <p>
+            Ninja possess the full <strong>Backstab</strong> progression (+4 to hit; &times;2 at 1st level through
+            &times;5 at 13th) alongside mastery of contact, blade, ingested, and sleep poisons. Their supernatural
+            <strong>Shinobi Ki Arts</strong> draw from a shared <strong>Book of Disciplines Ki pool</strong>
+            (<code>WIS or INT bonus &times; &frac12; class level</code>), requiring an activation check and suffering
+            <strong>Power Exhaustion</strong> penalties as the pool drains (while base AC, unarmed strikes, movement,
+            skills, Backstab, poisons, and unusual weapons remain available without Ki). Core Ki arts progress from
+            <em>Shadow Arts</em> (movable <em>Darkness</em> you can see through, <em>Shadowy Figments</em>, <em>Shadow
+            Sight</em>, <em>Breath Control</em>, and <em>Wall-Cling &amp; Slow Fall</em>) through <em>Shadow Step</em>
+            and <em>Improved Shadow Step</em> (shadow-to-shadow teleportation with Advantage and follow-up strikes) to
+            <em>Cloak of Shadows</em> (Invisibility, partially incorporeal movement, and Shadow Flurry in dim light or
+            darkness). See <a href="magic.html#book-of-disciplines">Book of Disciplines</a>.
+          </p>
+        </article>
+
+        <h3>Part III: Desert &amp; Maritime Classes</h3>
+        <p>
+          The following classes reflect the desert tribes, bustling souks, genie-binders, and sacred brotherhoods of
+          Zakhara and the warm southern seas.
+        </p>
+
+        <article class="class-entry" id="class-shair">
+          <div class="class-entry-head">
+            <h4>Sha'ir</h4>
+            <span class="class-subclass">Genie-Pact Summoner &amp; Warlock Patron</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d4 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Specialised Spellcasting, Basic Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) CHA, CON; Medium (+1) DEX, WIS; Weak (+0) STR, INT
+          </div>
+          <p>
+            The sha'ir is a desert mage who eschews dusty spellbooks in favor of perilous diplomacy with the
+            elemental genies of the outer planes. Charisma and Constitution are the prime requisites. The sha'ir
+            may be played either as the <strong>Noble Genie Patron</strong> of the Warlock class
+            (combining Gen spell-fetching with Invocations and Debt) or as the
+            standalone summoner detailed here. Barred from armor and unable to craft permanent magic items, a
+            sha'ir carries a mandatory quarterstaff alongside the <em>jambiya</em>/dagger, dart, or sling, and
+            begins <strong>Specialised</strong> in Spellcasting, <strong>Basic</strong> in Combat,
+            <strong>Expert</strong> in <em>Cosmology &amp; Planar Lore (Genies)</em>, and <strong>Skilled</strong>
+            in <em>Persuasion</em>.
+          </p>
+          <p>
+            At 1st level, the sha'ir bonds with a tiny <strong>Elemental Gen Familiar</strong> (<em>djinnling,
+            efreetkin, daolan,</em> or <em>maridan</em>) that is dispatched across the planes to fetch any named
+            spell up to the sha'ir's maximum tier (capped at 7th level). Recognized arcane spells return in
+            <code>1d4 + spell level</code> rounds (<code>DC = 10 + spell level</code>), whereas unfamiliar arcane
+            or priest spells require <code>1d6 &times; spell level</code> turns (<code>DC = 13 + 2 &times; spell
+            level</code>). Upon the Gen's return, the sha'ir rolls <code>1d20 + Spellcasting + CHA mod</code>;
+            success permits one casting within 3 turns (30 minutes) before the magic fades, while a natural 1
+            draws genie displeasure (a slain Gen cannot fetch spells until dawn). Sha'irs gain +2 on parley with
+            janni and genies at 3rd level, +2 to saves against their Gen's element at 5th, and at 9th level may
+            <strong>Petition a Noble Genie</strong> (1/week) to bargain for service under Patron Debt and hospitality
+            costs.
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-barber">
+          <div class="class-entry-head">
+            <h4>Barber</h4>
+            <span class="class-subclass">Urban Chirurgeon, Gossip-Broker &amp; Razor-Rogue</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d4 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Skilled Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) DEX, CHA; Medium (+1) INT, CON; Weak (+0) STR, WIS
+          </div>
+          <p>
+            The barber is the quintessential urban jack-of-all-trades of the bazaar&mdash;part physician, part
+            confidant, part spy, and wholly dangerous with a keen blade. Dexterity and Charisma are the prime
+            requisites. Clad in cloth or leather without a shield, the barber wields the razor/dagger,
+            <em>jambiya</em>, sling, and surgical tools, beginning <strong>Skilled</strong> in Combat,
+            <strong>Expert</strong> in <em>Physick &amp; Anatomy, Insight,</em> and <em>Persuasion</em>, and
+            <strong>Skilled</strong> in <em>Pick Pockets, Deception,</em> and <em>Herbalism</em>.
+          </p>
+          <p>
+            Through <strong>Chirurgeon's Chair</strong>, ten minutes of steady work binds injuries to restore
+            <code>1d4 + INT mod</code> Concussion Hits (1/day per patient) or confers +2 to saves against poison
+            or disease; from 7th level, a 1/day hour-long surgery restores 1 lost Wound (DC 15 Physick). One hour
+            spent shaving clients or sharing tea invokes <strong>Ear of the Souk</strong> (DC 12) to glean bazaar
+            rumors and prices. At 3rd level, <strong>Arterial Cut</strong> allows a razor strike against a
+            surprised, flanked, or restrained living foe to deal &times;2 weapon die (&times;3 at 9th) plus 1
+            bleed damage per round until bound.
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-holy-slayer">
+          <div class="class-entry-head">
+            <h4>Holy Slayer</h4>
+            <span class="class-subclass">Sectarian Vow-Assassin</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d4 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Skilled Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) DEX, INT; Medium (+1) STR, CON; Weak (+0) WIS, CHA
+          </div>
+          <p>
+            Holy slayers are fanatical operatives sworn to hidden sectarian brotherhoods (such as the <em>Soft
+            Whisper, Wrathful,</em> or <em>Everlasting</em>)&mdash;assassins of conviction rather than common
+            cutthroats. Dexterity and Intelligence are their prime requisites. Under their <strong>Sect Vow</strong>,
+            holy slayers are strictly forbidden to kill for private coin, acting solely upon the Grandmaster's
+            contract or in self-defense. Permitted Light armor (no shield) and the <em>jambiya</em>, scimitar,
+            blowgun, and garrote, they begin <strong>Skilled</strong> in Combat, <strong>Expert</strong> in
+            <em>Disguise, Hide in Shadows, Move Silently,</em> and <em>Climb</em>, and <strong>Basic</strong> in
+            <em>Theology</em>.
+          </p>
+          <p>
+            Against a contracted target&mdash;or any foe studied unseen for three rounds&mdash;<strong>Marked by
+            Fate</strong> grants +2 to hit, +2 against Fear and Charm, and full Backstab (&times;2 at 1st level
+            through &times;5 at 13th). At 3rd level, <strong>Zealot's Silence</strong> confers +3 to saves against
+            <em>ESP</em> or charm interrogation alongside blade-venom crafting.
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-mamluk">
+          <div class="class-entry-head">
+            <h4>Mamluk</h4>
+            <span class="class-subclass">Tattooed Brotherhood Soldier</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d8 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Specialised Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) STR, CON; Medium (+1) DEX, CHA; Weak (+0) INT, WIS
+          </div>
+          <p>
+            Mamluks are elite professional soldiers bound into lifelong military brotherhoods (such as <em>The
+            Steadfast</em> or <em>The Dutiful</em>) and marked by distinctive facial or arm tattoos. Strength and
+            Constitution serve as prime requisites. In return for mandatory muster when their regiment is called,
+            mamluks receive free munition arms and barracks lodging. Permitted all armor, shields, scimitars,
+            lances, and bows, they begin <strong>Specialised</strong> in Combat and <strong>Skilled</strong> in
+            <em>Riding</em> and <em>Law &amp; Heraldry</em>.
+          </p>
+          <p>
+            Trained to fight shoulder-to-shoulder, <strong>Shield-Brother Wall</strong> grants +1 AC to both the
+            mamluk and one adjacent armed ally within 5 feet while preventing flanking; mamluks also gain Weapon
+            Mastery (+1 damage, +1 per five levels) in one regiment arm (two at 6th level, three at 12th). Under
+            their regiment banner, mamluks gain +2 against Fear and rout at 3rd level, and attain <strong>2
+            attacks per round</strong> at 5th level (<strong>3 at 13th</strong>).
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-corsair">
+          <div class="class-entry-head">
+            <h4>Corsair</h4>
+            <span class="class-subclass">Warm-Sea Swashbuckler</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d8 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Specialised Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) DEX, CHA; Medium (+1) STR, INT; Weak (+0) CON, WIS
+          </div>
+          <p>
+            Corsairs are daring mariners, privateers, and deck-fighters of the warm southern seas who prize agility
+            and panache over heavy steel. Dexterity and Charisma are their prime requisites. A corsair must fight
+            in Light or no armor&mdash;donning Medium or Heavy armor immediately suspends all corsair features.
+            Proficient in the cutlass/scimitar, <em>jambiya</em>, and shortbow, corsairs begin
+            <strong>Specialised</strong> in Combat, <strong>Expert</strong> in <em>Craft (Sailor/Seamanship)</em>
+            and <em>Climb</em>, and <strong>Skilled</strong> in <em>Swimming</em> and <em>Geography &amp;
+            Navigation</em>.
+          </p>
+          <p>
+            Through <strong>Sea-Legs &amp; Paired Steel</strong>, the corsair gains +1 AC in Light or no armor
+            (+2 at 8th level), ignores pitching-deck and rigging penalties, and gains +1 to hit when pairing
+            scimitar and <em>jambiya</em> (scoring an automatic 1d4 off-hand dagger strike whenever the main
+            attack rolls a natural 16 or higher). At 3rd level, corsairs swing through rigging without provoking
+            Opportunity Attacks, and attain <strong>2 attacks per round</strong> at 5th level.
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-desert-rider">
+          <div class="class-entry-head">
+            <h4>Desert Rider</h4>
+            <span class="class-subclass">Nomadic Mounted Warrior</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d8 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Specialised Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) STR, CON; Medium (+1) DEX, WIS; Weak (+0) INT, CHA
+          </div>
+          <p>
+            Desert riders are nomadic raiders, caravan escorts, and tribesmen born to the saddle across trackless
+            dunes. Strength and Constitution are their prime requisites. Wearing Light armor and hide shields and
+            wielding the lance, scimitar, and composite bow, desert riders begin <strong>Specialised</strong> in
+            Combat and <strong>Expert</strong> in <em>Riding (Horse/Camel)</em> and <em>Survival (Desert)</em>.
+          </p>
+          <p>
+            From 1st level, a desert rider fires bows at full gallop without penalty and inflicts double damage on
+            a mounted lance charge. At 3rd level, bonded desert steeds achieve 1.5&times; overland travel speed,
+            and at 5th level the rider attains <strong>2 attacks per round</strong>.
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-faris">
+          <div class="class-entry-head">
+            <h4>Faris</h4>
+            <span class="class-subclass">Holy Cavalier of Fate</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d8 Concussion Hits (Lv 1&ndash;10) + Wounds &nbsp;|&nbsp;
+            <strong>Proficiency:</strong> Expert Combat &nbsp;|&nbsp;
+            <strong>Saves:</strong> Strong (+2) WIS (Faith), CHA; Medium (+1) STR, CON; Weak (+0) DEX, INT
+          </div>
+          <p>
+            The faris is a devout desert champion bound by the sacred <strong>Law of Salt &amp; Hospitality</strong>,
+            which mandates three full days of sanctuary even to sworn blood-enemies once bread and salt have been
+            shared. Wisdom (Faith) and Charisma are the prime requisites. Beginning <strong>Expert</strong> in
+            Combat, the faris gains +2 to <em>Insight</em> against deceit and may <strong>Lay on Hands</strong>
+            once per day (restoring 2 Concussion Hits per level). At 5th level, the faris acquires a bonded desert
+            war-mount, gains <strong>2 attacks per round</strong>, and begins channeling delayed 1st- through
+            3rd-level faith prayers through the <strong>Book of Prayers</strong>.
+          </p>
+        </article>
+
+        <article class="class-entry" id="class-zakharan-mystics">
+          <div class="class-entry-head">
+            <h4>Hakima, Kahin, Rawun, Elemental Mage &amp; Ghul Lord</h4>
+            <span class="class-subclass">Specialized Zakharan Mystical &amp; Lore Callings</span>
+          </div>
+          <div class="class-meta">
+            <strong>Vitality:</strong> 1d6 (Hakima, Kahin, Rawun) or 1d4 (Elemental Mage, Ghul Lord) &nbsp;|&nbsp;
+            <strong>Saves:</strong> See Saving Throws Table
+          </div>
+          <p>
+            <strong>Hakima (Wise Woman):</strong> An unarmored tribal seeress (1d6 Concussion; Expert
+            Spellcasting, Basic Combat; cap 7th) who begins <strong>Expert</strong> in <em>Insight</em> and
+            <em>Astrology/Divination</em>. She receives an immediate passive Wisdom save against any illusion,
+            magical disguise, or lie, may brew <em>Evil Eye Ward Tea</em> once per day (+2 vs. curses and charms),
+            and channels divination, water, protection, and healing prayers via the <strong>Book of Prayers</strong>.
+          </p>
+          <p>
+            <strong>Kahin (Idol-Priest):</strong> A cloth- or leather-clad desert nature-priest (1d6 Concussion;
+            Expert Spellcasting, Skilled Combat; cap 7th) beginning <strong>Expert</strong> in <em>Survival
+            (Desert)</em> and <em>Geology</em>. Once per day the kahin senses water, oases, and sandstorms within
+            five miles; channels sun, sand, stone, and beast magic via ancient idols as a lower-speed user of
+            <strong>Unearthed Arcana (Book of Secrets)</strong>; and at 7th level assumes <em>Desert Beast Form</em> (hawk, jackal,
+            or serpent, 2/day).
+          </p>
+          <p>
+            <strong>Rawun (Poet of Fate):</strong> A desert skald and genealogist (1d6 Concussion; Skilled Combat;
+            cap 3rd-level spells from Lv 2) beginning <strong>Expert</strong> in <em>Performance (Poetry), History,</em>
+            and <em>Law &amp; Heraldry</em>, trading blanket Charisma Advantage for command of the <em>Evil Eye</em>.
+            Once per day (+1 every four levels), <strong>Verse of Fate</strong> grants allies within 30 feet +1 to
+            hit and saves for one turn, or curses a foe with &minus;2 to attacks and checks for one turn (CHA save
+            negates).
+          </p>
+          <p>
+            <strong>Zakharan Elemental Mage:</strong> An arcane specialist (1d4 Concussion; Specialised
+            Spellcasting; cap 7th) devoted to <em>Flame, Sand, Sea,</em> or <em>Wind</em> (barred from the
+            opposing element), casting via the <strong>Book of Fickle Arts</strong> (+1 to the chosen element,
+            gaining immunity to mundane hazards of that element at 5th level).
+          </p>
+          <p>
+            <strong>Ghul Lord:</strong> A taboo desert necromancer (1d4 Concussion; Specialised Spellcasting; cap
+            7th) governed by the <strong>Charge &amp; Backlash</strong> engine
+            (<a href="magic.html#book-of-ruin">Book of Ruin</a>). Ghul lords command 1 HD per level of desert undead
+            or ghuls and possess darkvision, yet pay progressive physical corruption: cadaverous pallor, &minus;2
+            to reactions with living folk and beasts, and &minus;1 in direct midday sun from 5th level onward.
+          </p>
+          <p>
+            <em>Regional Kit Variants:</em> Players may further tailor baseline callings as <strong>Askar</strong>
+            (city-watch Fighter), <strong>Sa'luk</strong> (freebooter Bandit), <strong>Matrud</strong> (outcast
+            Ranger/Bandit), <strong>Beggar-Thief</strong> or <strong>Merchant-Rogue</strong> (urban Thieves), and
+            <strong>Pragmatist, Ethoist,</strong> or <strong>Moralist</strong> (Cleric orders).
+          </p>
+        </article>
       </section>
 
       <!-- 1.4 Alignment -->
@@ -292,7 +1302,7 @@
 
         <div class="placeholder-box">
           <strong>To Be Written:</strong> Define the alignment axis (Lawful / Neutral / Chaotic and Good / Evil, or
-          three-point OSR alignment), how alignment interacts with Detect Evil and Protection from Evil,
+          three-point alignment), how alignment interacts with Detect Evil and Protection from Evil,
           and how Codes of Chivalry, Paladin Virtues, Eastern Honor, and Personal Taboos supersede or refine alignment.
         </div>
       </section>
@@ -312,9 +1322,9 @@
             (no fixed averages) and add your Constitution modifier <strong>once</strong> to the total pool:
             <ul>
               <li><strong>1d10:</strong> Barbarian, Duelist</li>
-              <li><strong>1d8:</strong> Fighter, Cavalier, Samurai, Bushi, Kensai, Sohei, Mamluk, Corsair, Desert Rider, Faris, Ranger, Paladin</li>
-              <li><strong>1d6:</strong> Cleric, Druid, Shukenja, Hakima, Kahin, The Open Hand (Monk), Bandit, Yakuza, Bard, Rawun</li>
-              <li><strong>1d4:</strong> Rogue (Thief), Assassin, Ninja, Holy Slayer, Barber, Sage, Magic-User, Wu Jen, Sha'ir, Zakharan Elemental Mage, Ghul Lord, Specialist Wizards</li>
+              <li><strong>1d8:</strong> Fighter, Warrior Monk, Cavalier, Samurai, Bushi, Kensai, Sohei, Mamluk, Corsair, Desert Rider, Faris, Ranger, Paladin</li>
+              <li><strong>1d6:</strong> Cleric, Druid, Shukenja, Hakima, Kahin, Zen Monk, Bandit, Yakuza, Bard, Rawun</li>
+              <li><strong>1d4:</strong> Rogue (Thief), Assassin, Ninja / Shinobi, Holy Slayer, Barber, Sage, Magic-User, Wu Jen, Sha'ir, Zakharan Elemental Mage, Ghul Lord, Specialist Wizards</li>
             </ul>
           </li>
           <li>

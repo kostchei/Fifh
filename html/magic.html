@@ -42,124 +42,99 @@
             <thead>
               <tr>
                 <th>Book</th>
-                <th>Engine</th>
+                <th>Casting Method</th>
                 <th>Classes</th>
-                <th>What the Title Tells the Player</th>
+                <th>Summary</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td><strong>Book of Memory</strong></td>
-                <td>Vancian</td>
+                <td>Prepared &amp; Memorized</td>
                 <td>Magic-User, Wu Jen, Sage</td>
-                <td><em>You memorise spells in advance, and casting one wipes it from your mind.</em></td>
+                <td>Memorize spells in advance; casting a spell wipes it from your mind until re-prepared.</td>
               </tr>
               <tr>
                 <td><strong>Book of Prayers</strong></td>
-                <td>Faith roll-to-cast</td>
+                <td>Faith Roll-to-Cast</td>
                 <td>Cleric, Paladin, Shukenja, Hakima, Sohei, Faris</td>
-                <td><em>You ask, and your god may refuse.</em></td>
+                <td>Petition your deity with a Faith check; failure locks the prayer, and a natural 1 incurs Divine Displeasure.</td>
               </tr>
               <tr>
                 <td><strong>Book of Secrets</strong></td>
-                <td>Stonetop Arcana</td>
+                <td>Unearthed Arcana</td>
                 <td>Druid, Kahin, Ranger, Necromancer</td>
-                <td><em>You find magic, then pay to unlock it.</em></td>
+                <td>Discover Major and Minor Arcana in play and fulfill their prerequisites to unlock their powers.</td>
               </tr>
               <tr>
                 <td><strong>Book of Disciplines</strong></td>
-                <td>Rolemaster Power Points</td>
-                <td>Mentalist, Divine Channeler, Spellfire Caster, Bard</td>
-                <td><em>You train in set paths and tire as you draw on them.</em></td>
+                <td>Power Points / Ki</td>
+                <td>Psion / Mentalist, Zen Monk, Ninja / Shinobi, Divine Channeler, Spellfire Caster, Bard</td>
+                <td>Spend Power Points or Ki on activation checks; draining your pool imposes percentage-based exhaustion penalties.</td>
               </tr>
               <tr>
-                <td><strong>Book of Birthrights</strong></td>
-                <td>5e spell slots</td>
+                <td><strong>Book of Sorcery</strong></td>
+                <td>Spell Slots</td>
                 <td>Sorcerer</td>
-                <td><em>You were born with it.</em></td>
+                <td>Cast spontaneously from a fixed list of Known Spells using daily Spell Slots and Sorcery Points.</td>
               </tr>
               <tr>
                 <td><strong>Book of Fickle Arts</strong></td>
-                <td>Shadowdark roll-to-cast</td>
+                <td>Roll-to-Cast</td>
                 <td>Illusionist, Alchemist, Diviner, Zakharan Elemental Mage</td>
-                <td><em>It works until it doesn't.</em></td>
+                <td>Cast spells freely with a Spellcasting check; success keeps the spell, failure locks it until a Long Rest.</td>
               </tr>
               <tr>
                 <td><strong>Book of Ruin</strong></td>
                 <td>Charge &amp; Backlash</td>
-                <td>Evoker, Dark Magist, Defiler, Ghul Lord</td>
-                <td><em>Power builds until it ruins your enemy or you.</em></td>
+                <td>Evoker, Maleficant, Defiler, Ghul Lord</td>
+                <td>Roll-to-cast with a 0&ndash;5 Charge meter that widens both your Critical Cast range and Backlash range.</td>
               </tr>
               <tr>
                 <td><strong>Book of Pacts</strong></td>
                 <td>Patron Debt</td>
-                <td>Warlock (including Sha'ir &amp; Dark Sun Templar)</td>
-                <td><em>You borrowed it, and the debt will be called in.</em></td>
+                <td>Warlock (including Sha'ir &amp; Templar)</td>
+                <td>Roll-to-cast backed by Eldritch Invocations and Patron Debt you can accrue for Pact Leverage.</td>
               </tr>
             </tbody>
           </table>
         </div>
 
+        <h3>Spell Level Ceilings by Tradition</h3>
         <ul>
-          <li><strong>1. Book of Memory (Vancian &mdash; Magic-User, Wu Jen, Sage):</strong> AD&amp;D known and prepared
-            Vancian spellcasting. <strong>Magic-User</strong> (Cap 9th, max spell level <code>floor(INT / 2)</code>;
-            only class with 8th&ndash;9th arcane spells), <strong>Wu Jen</strong> (Cap 7th, Five Elements &amp; Taboos),
-            and <strong>Sage</strong> (Cap 6th, unlocks 1 spell level via research at Lv 1, 3, 7, 11, 15, 19; up to INT
-            mod spells known/researched per level; max <strong>1 memorized spell per spell level</strong>; max spell
-            level <code>INT &minus; 12</code>).</li>
-          <li><strong>2. Book of Prayers (Faith Roll-to-Cast &mdash; Cleric, Paladin, Shukenja, Hakima, Sohei,
-              Faris):</strong> Governed by <strong>Faith</strong> (starts equal to WIS, can diverge in play).
-            <strong>Stat-Gated Ceiling:</strong> capped at <strong>5th-level</strong> prayers by default, rising to
-            <strong>6th</strong> at Faith/WIS 17 and <strong>7th</strong> at Faith/WIS 18+ (within class tier caps).
-            Roll <code>1d20 + Spellcasting + Faith mod</code>; works until failure (locks until Long Rest), nat 20
-            doubles a numerical effect, and nat 1 triggers <strong>Divine Displeasure</strong> (prayer locks until
-            <strong>Penance / Atonement</strong>). Covers <strong>Cleric</strong> (Cap 7th + 1&times; 8th Intervention),
-            <strong>Shukenja</strong> &amp; <strong>Hakima</strong> (Cap 7th), <strong>Paladin</strong> (Cap 4th, Lv 9),
-            and <strong>Sohei</strong> &amp; <strong>Faris</strong> (Cap 3rd, Lv 5).</li>
-          <li><strong>3. Book of Secrets (Stonetop Arcana &mdash; Druid, Kahin, Ranger, Necromancer):</strong> Major and
-            Minor Arcana unearthed from sacred groves, ancient idols, ruins, or dark tomes as player-facing double-sided
-            cards with 1&ndash;5 concrete unlock prerequisites/sacrifices and baked-in risks. <strong>Druid</strong>
-            (Cap 7th) and <strong>Necromancer</strong> (Cap 7th) are primary Arcana users; <strong>Kahin</strong> (Cap
-            7th) and <strong>Ranger</strong> (Cap 3rd, Lv 5) are <strong>lower-speed Arcana users</strong>.</li>
-          <li><strong>4. Book of Disciplines (Rolemaster Power Points &mdash; Mentalist, Divine Channeler, Spellfire
-              Caster, Bard):</strong> Learned spell lists cast via skill roll from a Power Point pool (pool depletion
-            imposes &minus;2 / &minus;4 / &minus;6). Full progression for <strong>Mentalist</strong>, <strong>Divine
-              Channeler</strong>, and <strong>Spellfire Caster</strong> (Cap 7th); <strong>slow-progression</strong> for
-            <strong>Bard</strong> (Cap 3rd, starts Lv 2).</li>
-          <li><strong>5. Book of Birthrights (5e Spell Slots &mdash; Sorcerer):</strong> Abjuration &amp; Air specialist
-            using <strong>5e spell slots</strong> (Cap 7th) with a <strong>Sorcerous Origin (Subclass)</strong>:
-            <ul>
-              <li><strong>Draconic Bloodline (Draconic Sorcery):</strong> Dragon-blooded scales, extra vitality, and
-                elemental affinity.</li>
-              <li><strong>Wild Magic:</strong> Chaotic surges, Tides of Chaos, and reality-warping fortune.</li>
-              <li><strong>Storm Sorcery:</strong> Air, wind, and lightning mastery with tempestuous mobility.</li>
-              <li><strong>Shadow Magic:</strong> Shadowfell lineage with darkvision, death-warding, and Hound of Ill
-                Omen.</li>
-              <li><strong>Divine Soul:</strong> Celestial or planar bloodline granting access to Cleric prayers
-                alongside Sorcerer spells.</li>
-              <li><strong>Aberrant Mind (Aberrant Sorcery):</strong> Far-Realm psionic telepathy and psychic spells.</li>
-              <li><strong>Lunar Sorcery:</strong> Shifting Full, New, and Crescent moon phases with phase-bound spells.</li>
-            </ul>
-          </li>
-          <li><strong>6. Book of Fickle Arts (Shadowdark Roll-to-Cast &mdash; Illusionist, Alchemist, Diviner, Zakharan
-              Elemental Mage):</strong> Pure Shadowdark roll-to-cast ("it works until it doesn't", Cap 7th).
-            <strong>Illusionist</strong> (ongoing illusions require Focus checks), <strong>Alchemist</strong>
-            (Transmutation + object Divination with crafter rules), <strong>Diviner</strong> (Mythic Theros Oracle on
-            Cleric chassis), and <strong>Zakharan Elemental Mage</strong> (Flame, Sand, Sea, or Wind; barred from
-            opposing element).</li>
-          <li><strong>7. Book of Ruin (Charge &amp; Backlash &mdash; Evoker, Dark Magist, Defiler, Ghul Lord):</strong>
-            Standalone book (<code>Classes/Evoker-and-Dark-Magist.md</code>, Cap 7th). Shadowdark roll-to-cast paired
-            with a 0&ndash;5 <strong>Charge &amp; Backlash</strong> meter (<strong>Combustion</strong> for Evokers,
-            <strong>Dark Magic / Dhar</strong> for Dark Magists, self-inclusive necrotic/CHA-save defiling +
-            <em>Ash-Mantle</em> ritual for <em>Dark Sun</em> <strong>Defilers</strong>, and grave-corruption for
-            <strong>Ghul Lords</strong>) widening both critical cast range (up to 15&ndash;20) and backlash range (up to
-            1&ndash;6).</li>
-          <li><strong>8. Book of Pacts (Patron Debt &mdash; Warlock):</strong> Standalone book
-            (<code>Classes/Warlock.md</code>, Cap 7th). Fewer known spells (Shadowdark roll-to-cast with Charisma),
-            <strong>Eldritch Invocations</strong>, <strong>Otherworldly Patrons</strong> (<em>Noble Genie / Sha'ir</em>,
-            <em>Dark Sun Templar / Sorcerer-King</em>, <em>Fiend</em>, <em>Archfey</em>, <em>Great Old One</em>,
-            <em>Celestial</em>, <em>Hexblade</em>, <em>Fathomless</em>, <em>Undead</em>, and <em>The Vestige</em>),
-            and the <em>Edge of the Empire</em> <strong>Patron Debt (Obligation)</strong> system.</li>
+          <li><strong>Book of Memory:</strong> <strong>Magic-User</strong> (Cap 9th, max spell level
+            <code>floor(INT / 2)</code>), <strong>Wu Jen</strong> (Cap 7th, Five Elements &amp; Taboos), and
+            <strong>Sage</strong> (Cap 6th; unlocks 1 spell level via research at Lv 1, 3, 7, 11, 15, 19; up to INT mod
+            spells known per level; max <strong>1 memorized spell per spell level</strong>; max spell level
+            <code>INT &minus; 12</code>).</li>
+          <li><strong>Book of Prayers:</strong> Governed by <strong>Faith</strong> (starts equal to WIS). Capped at
+            <strong>5th-level</strong> prayers by default, rising to <strong>6th</strong> at Faith/WIS 17 and
+            <strong>7th</strong> at Faith/WIS 18+ (within class caps): <strong>Cleric</strong> (Cap 7th + 1&times; 8th
+            Intervention), <strong>Shukenja</strong> &amp; <strong>Hakima</strong> (Cap 7th), <strong>Paladin</strong>
+            (Cap 4th, starts Lv 9), and <strong>Sohei</strong> &amp; <strong>Faris</strong> (Cap 3rd, starts Lv 5).</li>
+          <li><strong>Book of Secrets:</strong> <strong>Druid</strong> (Cap 7th) and <strong>Necromancer</strong>
+            (Cap 7th) are primary Arcana users; <strong>Kahin</strong> (Cap 7th) and <strong>Ranger</strong> (Cap 3rd,
+            starts Lv 5) progress at a slower rate.</li>
+          <li><strong>Book of Disciplines:</strong> Full progression for <strong>Psion / Mentalist</strong>,
+            <strong>Divine Channeler</strong>, and <strong>Spellfire Caster</strong> (Cap 7th, levels 1&ndash;13);
+            half-caster progression for <strong>Bard</strong> (Cap 5th at Lv 17, starts Lv 2); and <strong>Ki Point
+            progression</strong> (<code>stat bonus &times; &frac12; level</code>) for <strong>Zen Monk</strong> and
+            <strong>Ninja / Shinobi</strong> <em>(Warrior Monks do not use Ki)</em>. See
+            <a href="#book-of-disciplines">Book of Disciplines &mdash; Power Points &amp; Psionic Traditions</a>.</li>
+          <li><strong>Book of Sorcery:</strong> <strong>Sorcerer</strong> (Cap 7th; Illusion, Abjuration, and
+            Conjuration [Air &amp; Space]). See <a href="#book-of-sorcery">Book of Sorcery &mdash; Sorcerer</a> for full
+            rules, Origins, and spell lists.</li>
+          <li><strong>Book of Fickle Arts:</strong> <strong>Illusionist</strong> (ongoing illusions require Focus
+            checks), <strong>Alchemist</strong> (Transmutation &amp; object Divination), <strong>Diviner</strong>
+            (Oracle divination), and <strong>Zakharan Elemental Mage</strong> (Flame, Sand, Sea, or Wind; barred from
+            the opposing element). All Cap 7th.</li>
+          <li><strong>Book of Ruin:</strong> <strong>Evoker</strong>, <strong>Maleficant</strong>,
+            <strong>Defiler</strong>, and <strong>Ghul Lord</strong> (all Cap 7th). See
+            <a href="#book-of-ruin">Book of Ruin</a> for full Charge &amp; Backlash rules and spell lists.</li>
+          <li><strong>Book of Pacts:</strong> <strong>Warlock</strong> (Cap 7th) with Otherworldly Patrons
+            (<em>Noble Genie / Sha'ir</em>, <em>Sorcerer-King / Templar</em>, <em>Fiend</em>, <em>Archfey</em>,
+            <em>Great Old One</em>, <em>Celestial</em>, <em>Hexblade</em>, <em>Fathomless</em>, <em>Undead</em>, or
+            <em>The Vestige</em>) and Eldritch Invocations.</li>
         </ul>
       </section>
 
@@ -172,8 +147,9 @@
 
         <div class="placeholder-box">
           <strong>To Be Written:</strong> Class spell slot / spells known progression tables by level for
-          Magic-Users, Clerics, Druids, Specialist Wizards, Sages, Bards, Rangers, Paladins, Shukenja, Wu Jen,
-          and Power Point progression tables for Mentalists / Divine Channelers / Spellfire Casters.
+          Magic-Users, Clerics, Druids, Specialist Wizards, Sages, Rangers, Paladins, Shukenja, and Wu Jen.
+          <em>(Working Power Point progression tables for Book of Disciplines traditions are drafted under
+          <a href="#book-of-disciplines">Book of Disciplines</a>.)</em>
         </div>
       </section>
 
@@ -201,41 +177,39 @@
         </div>
 
         <ul>
-          <li><strong>Armor Prohibition:</strong> You cannot cast Wizard/arcane spells while wearing armor. Acquiring
-            armor training via feats does not bypass this restriction. Divine casters and Bards in light armor follow
-            their class rules.</li>
-          <li><strong>Book of Memory (Magic-User, Wu Jen, Sage):</strong> Prepare spells in advance; casting wipes the
-            spell from memory until re-prepared. Prolonged arcane research uses <code>DC = 5 &times; spell level</code>.</li>
-          <li><strong>Book of Prayers (Cleric, Paladin, Shukenja, Hakima, Sohei, Faris):</strong> Roll
-            <code>1d20 + Spellcasting bonus + Faith modifier</code>, capped at <strong>5th-level</strong> prayers by
-            default (<strong>6th</strong> at Faith/WIS 17; <strong>7th</strong> at Faith/WIS 18+). Success keeps the
-            prayer; failure locks it until Long Rest; a natural 1 incurs <strong>Divine Displeasure</strong>, locking
-            the prayer until <strong>Penance / Atonement</strong>.</li>
-          <li><strong>Book of Secrets (Druid, Kahin, Ranger, Necromancer):</strong> Stonetop Major and Minor Arcana
-            unearthed from sacred groves, ancient idols, ruins, or dark tomes as double-sided cards with 1&ndash;5
-            unlock prerequisites/sacrifices and baked-in risks.</li>
-          <li><strong>Book of Disciplines (Mentalist, Divine Channeler, Spellfire Caster; slow-progression:
-              Bard):</strong> Rolemaster Power Points &amp; skill roll. Depleting your pool degrades rolls by
-            <strong>&minus;2</strong> at 3/4 or less, <strong>&minus;4</strong> at 1/2 or less, and
-            <strong>&minus;6</strong> at 1/4 or less. A failed roll does not expend the spell unless you roll a natural
-            1 or miss by 20+, triggering a mishap.</li>
-          <li><strong>Book of Birthrights (Sorcerer):</strong> 5e spell slot progression capped at 7th-level spells,
-            paired with a chosen Sorcerous Origin (Draconic, Wild Magic, Storm, Shadow, Divine Soul, Aberrant Mind, or
-            Lunar Sorcery).</li>
-          <li><strong>Book of Fickle Arts (Illusionist, Alchemist, Diviner, Zakharan Elemental Mage):</strong>
-            Shadowdark roll-to-cast (<code>1d20 + Spellcasting bonus + casting stat modifier</code> vs. spell DC).
-            Success keeps the spell (ongoing illusions require round-by-round Focus checks); failure locks it until Long
-            Rest; nat 20 doubles a numerical effect; nat 1 triggers an arcane mishap.</li>
-          <li><strong>Book of Ruin (Evoker, Dark Magist, Defiler, Ghul Lord):</strong> Shadowdark roll-to-cast with a
-            0&ndash;5 Charge meter. Each volatile cast adds +1 Charge, widening both Critical Cast range (20 &rarr;
-            15&ndash;20) and Backlash range (1 &rarr; 1&ndash;6); Backlash deals <code>1d4</code> Concussion Hits per
-            Charge tier, locks the spell, and resets Charge to 0.</li>
-          <li><strong>Book of Pacts (Warlock &amp; Sha'ir):</strong> Track a 0&ndash;100 <strong>Debt</strong> score
-            (starting at 10) and accrue +5 or +10 Debt for Pact Leverage (rerolling a failed cast, deflecting a mishap,
-            unlocking a locked spell, or petitioning your Patron); at session start, the GM rolls <code>d100</code>
-            against Debt. For the <em>Noble Genie (Sha'ir)</em> patron, dispatch your Gen to fetch Recognized Arcane
-            (1d4 + spell level rounds, DC <code>10 + spell level</code>) or Unfamiliar Arcane/Priest (1d6 &times; spell
-            level turns, DC <code>13 + 2 &times; spell level</code>) spells, roll
+          <li><strong>Armor Prohibition:</strong> You cannot cast arcane spells while wearing armor or using a shield.
+            Armor training feats do not bypass this restriction. Divine casters and Bards in light armor follow their
+            class rules.</li>
+          <li><strong>Book of Memory:</strong> Prepare spells in advance; casting wipes the spell from memory until
+            re-prepared. Arcane spell research uses <code>DC = 5 &times; spell level</code>.</li>
+          <li><strong>Book of Prayers:</strong> Roll <code>1d20 + Spellcasting bonus + Faith modifier</code> vs.
+            <code>DC 10 + spell level</code>. On a success, the prayer takes effect and remains available; on a failure,
+            it locks until a Long Rest. A natural 20 doubles one numerical effect; a natural 1 incurs <strong>Divine
+            Displeasure</strong>, locking the prayer until <strong>Penance / Atonement</strong>.</li>
+          <li><strong>Book of Secrets:</strong> Unearth Major and Minor Arcana in play and complete their 1&ndash;5
+            prerequisites or sacrifices to unlock and invoke their powers.</li>
+          <li><strong>Book of Disciplines:</strong> Spend Power Points equal to the power's level (plus optional
+            augmentation) and roll <code>1d20 + governing ability bonus + proficiency bonus + exhaustion modifier</code>
+            vs. <code>DC 10 + power level</code>. Pool depletion imposes <strong>&minus;2</strong> below 75%,
+            <strong>&minus;4</strong> below 50%, <strong>&minus;6</strong> below 25%, and blocks activation at 0 PP.
+            See <a href="#book-of-disciplines">Book of Disciplines</a>.</li>
+          <li><strong>Book of Sorcery:</strong> Expend an available Spell Slot of the spell's level or higher to cast a
+            known spell immediately&mdash;no roll-to-cast check, no spell locking, and no Arcane Mishap. See
+            <a href="#book-of-sorcery">Book of Sorcery &mdash; Sorcerer</a>.</li>
+          <li><strong>Book of Fickle Arts:</strong> Roll <code>1d20 + Spellcasting bonus + casting stat modifier</code>
+            vs. <code>DC 10 + spell level</code>. Success keeps the spell (ongoing illusions require round-by-round Focus
+            checks); failure locks it until a Long Rest; natural 20 doubles one numerical effect; natural 1 triggers an
+            Arcane Mishap.</li>
+          <li><strong>Book of Ruin:</strong> Roll-to-cast with a 0&ndash;5 Charge meter. Each cast (other than a
+            <code>[Dump]</code> spell) adds +1 Charge, widening both Critical Cast range (20 &rarr; 15&ndash;20) and
+            Backlash range (1 &rarr; 1&ndash;6). See <a href="#book-of-ruin">Book of Ruin</a>.</li>
+          <li><strong>Book of Pacts:</strong> Roll <code>1d20 + Spellcasting bonus + CHA modifier</code> vs.
+            <code>DC 10 + spell level</code>. Track a 0&ndash;100 <strong>Debt</strong> score (starting at 10) and
+            accrue +5 or +10 Debt for Pact Leverage (rerolling a failed cast, deflecting a mishap, unlocking a locked
+            spell, or petitioning your Patron); at session start, the GM rolls <code>d100</code> against Debt.
+            <em>Noble Genie (Sha'ir)</em> Warlocks dispatch their Gen to fetch Recognized Arcane (<code>1d4 + spell
+            level</code> rounds, DC <code>10 + spell level</code>) or Unfamiliar Arcane/Priest (<code>1d6 &times; spell
+            level</code> turns, DC <code>13 + 2 &times; spell level</code>) spells, roll
             <code>1d20 + Spellcasting + CHA mod</code> on return, and cast within 3 turns (30 min).</li>
         </ul>
 
@@ -244,6 +218,1237 @@
           costs,
           scroll creation, and full Arcane Mishap tables.
         </div>
+      </section>
+
+      <!-- 3.5 Book of Ruin: Charge & Backlash Engine & Evoker Spellbook -->
+      <section class="rule-section" id="book-of-ruin">
+        <div class="section-head">
+          <h2>Book of Ruin &mdash; Charge &amp; Backlash Engine</h2>
+          <span class="badge badge-draft">Confirmed Draft</span>
+        </div>
+
+        <p>
+          <strong>Evokers</strong>, <strong>Maleficants</strong>, <strong>Defilers</strong>, and <strong>Ghul
+          Lords</strong> cast by rolling <code>1d20 + Spellcasting bonus + INT modifier</code> vs.
+          <code>DC 10 + spell level</code>, tracked with a <strong>0&ndash;5 Charge Meter</strong>.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Charge Tier</th>
+                <th>Critical Cast Range</th>
+                <th>Backlash Range</th>
+                <th>Backlash Self-Damage</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>0</strong> (Cold)</td>
+                <td>20</td>
+                <td>1</td>
+                <td>Standard Arcane Mishap (no explosion)</td>
+              </tr>
+              <tr>
+                <td><strong>1</strong> (Cold)</td>
+                <td>19&ndash;20</td>
+                <td>1&ndash;2</td>
+                <td><code>1d4</code> Concussion Hits</td>
+              </tr>
+              <tr>
+                <td><strong>2</strong> (Volatile)</td>
+                <td>18&ndash;20</td>
+                <td>1&ndash;3</td>
+                <td><code>2d4</code> Concussion Hits</td>
+              </tr>
+              <tr>
+                <td><strong>3</strong> (Volatile)</td>
+                <td>17&ndash;20</td>
+                <td>1&ndash;4</td>
+                <td><code>3d4</code> Concussion Hits</td>
+              </tr>
+              <tr>
+                <td><strong>4</strong> (Redline)</td>
+                <td>16&ndash;20</td>
+                <td>1&ndash;5</td>
+                <td><code>4d4</code> Concussion Hits</td>
+              </tr>
+              <tr>
+                <td><strong>5</strong> (Peak)</td>
+                <td>15&ndash;20</td>
+                <td>1&ndash;6</td>
+                <td><code>5d4</code> Concussion Hits (+1 direct Wound on a natural 1)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <ul>
+          <li><strong>Building Charge:</strong> Casting any Book of Ruin spell (other than a <code>[Dump]</code> spell),
+            hit or miss, adds <strong>+1 Charge</strong> (max 5) <em>after</em> the roll resolves.</li>
+          <li><strong>Elemental Damage Type of Backlash &amp; Venting:</strong> Backlash self-damage and Manual
+            Venting self-damage deal the <strong>damage type of the spell that triggered it</strong> (defaulting to your
+            tradition's primary element if the spell deals no elemental damage). Elemental resistance halves Backlash
+            and Manual Venting Concussion Hit damage normally. <em>(The +1 direct Wound on a natural 1 at Charge 5 is
+            raw Aethyric shock and bypasses elemental resistance.)</em></li>
+          <li><strong>Passive Cooling:</strong> Charge drops by <strong>1</strong> at the end of any round you do not
+            cast a Book of Ruin spell, and resets to <strong>0</strong> after 1 turn (10 minutes) out of combat.</li>
+          <li><strong>Manual Venting (Active Cooling):</strong> As your Action, bleed off Charge immediately: at
+            <strong>Charge 1</strong>, reset to 0 for free; at <strong>Charge 2&ndash;5</strong>, drop 2 Charge (or all
+            remaining Charge) by taking <code>1d4</code> Concussion Hits per Charge tier dropped (matching the damage
+            type of your last elemental spell; halved by resistance).</li>
+          <li><strong>Dump Spells (<code>[Dump]</code>):</strong> Expend <strong>all current Charge</strong> (resetting
+            to 0) to scale the spell's effect instead of adding Charge. Unless noted otherwise, <code>[Dump]</code>
+            spells deal the <strong>damage type of the last elemental spell cast</strong> (defaulting to fire for
+            <em>Aqshy</em> specialists).</li>
+        </ul>
+
+        <h3 id="evoker-lore-of-fire">Evoker &mdash; General Evocation &amp; Lore of Fire (<em>Aqshy</em>)</h3>
+        <p>
+          Evokers cast fire, lightning, cold, acid, thunder, radiant, and force evocations, including the <strong>Lore
+          of Fire (<em>Aqshy</em>)</strong>. All Evocation spells require <strong>1 Action</strong> unless noted
+          otherwise (such as 1 Reaction).
+        </p>
+        <ul>
+          <li><strong>Combustion Surge (Lv 1):</strong> On a Critical Cast, double one numerical effect and set the
+            target <strong>Burning (Ablaze)</strong> (<code>1d4</code> fire/elemental damage at the start of each turn;
+            extinguished as an Action by dropping <strong>Prone</strong> and rolling on the ground, or automatically if
+            doused, submerged, or suffocated; non-stacking by default &mdash; see
+            <a href="combat.html#burning-hazard">Burning Hazard</a>).</li>
+          <li><strong>Kindleflame &mdash; <em>Fire Feeds Fire</em> (Lv 1):</strong> Casting a Book of Ruin spell at a
+            creature already <strong>Burning (Ablaze)</strong> (or suffering one of your ongoing elemental effects)
+            grants <strong>+1 to your Spellcasting check</strong> (+1 per additional Burning creature within 30 ft, max
+            +3) and imposes <strong>&minus;1</strong> on the target's save against that element until the end of your
+            next turn.</li>
+          <li><strong>Controlled Burn (Lv 5):</strong> 1/day (+1/day at Lv 11) declare before rolling to halve Backlash
+            self-damage on that cast (stacks with elemental resistance for quarter damage, min 1).</li>
+          <li><strong>Meltdown Vent (Lv 9):</strong> 1/encounter as an Action at Charge 3+, vent all Charge in a 15-ft
+            blast around yourself (<code>1d6</code> damage per Charge spent of your last elemental spell's damage type,
+            DEX save half) and reset Charge to 0.</li>
+        </ul>
+
+        <h4>1st-Level Spells (DC 11)</h4>
+        <ul>
+          <li><strong>Spark of Aqshy</strong> &mdash; <em>30 ft | Instant.</em> Ignite unattended
+            flammables, light torches/braziers, or conjure a hand flame (30 ft bright light, 1 turn).</li>
+          <li><strong>Comfort of the Hearth</strong> &mdash; <em>Touch | 1 hour.</em> Target
+            ignores mundane freezing cold and wet chill, gains Advantage on saves vs. non-magical cold exposure, and
+            calms minor panic.</li>
+          <li><strong>Heat Haze</strong> &mdash; <em>30 ft (10-ft radius) | Conc., 3 rounds.</em>
+            Ranged attacks passing through/out suffer <strong>&minus;2</strong> to hit; creatures inside suffer
+            <strong>&minus;1</strong> to melee attacks.</li>
+          <li><strong>Ignite</strong> &mdash; <em>60 ft | Instant.</em> Deal
+            <code>1d6</code> fire damage to one creature (DEX save half); failed save sets the target
+            <strong>Burning</strong>.</li>
+          <li><strong>Bolt of Aqshy</strong> &mdash; <em>90 ft | Instant.</em>
+            Spell attack for <code>1d8</code> fire damage; ignores non-magical shields and cover penalties.</li>
+          <li><strong>Burning Hands</strong> &mdash; <em>Self (15-ft cone) |
+            Instant.</em> Deals <code>3d6</code> fire damage (DEX save half) and ignites flammables.</li>
+          <li><strong>Chromatic Orb</strong> &mdash; <em>90 ft | Instant.</em> Choose Acid, Cold, Fire, Lightning,
+            Poison, or Thunder; ranged spell attack for <code>3d8</code> damage (may leap on matching dice).</li>
+          <li><strong>Hellish Rebuke</strong> &mdash; <em>1 Reaction | 60 ft |
+            Instant.</em> Wreathe an attacker that damaged you in flames for <code>2d10</code> fire damage (DEX save
+            half).</li>
+          <li><strong>Magic Missile</strong> &mdash; <em>120 ft | Instant.</em>
+            Three glowing darts auto-hit chosen targets for <code>1d4 + 1</code> force damage each.</li>
+          <li><strong>Spellfire Flare</strong> &mdash; <em>60 ft |
+            Instant.</em> Ranged spell attack with silvery-blue spellfire for <code>2d10</code> radiant damage.</li>
+          <li><strong>Thunderwave</strong> &mdash; <em>Self (15-ft cube) |
+            Instant.</em> Deals <code>2d8</code> thunder damage and pushes creatures 10 ft away (CON save half, no
+            push).</li>
+          <li><strong>Witch Bolt</strong> &mdash; <em>60 ft | Conc., 1
+            min.</em> Ranged spell attack for <code>2d12</code> lightning damage; repeat <code>1d12</code> lightning
+            automatically as an Action on subsequent turns.</li>
+        </ul>
+
+        <h4>2nd-Level Spells (DC 12)</h4>
+        <ul>
+          <li><strong>Aqshy's Aegis</strong> &mdash; <em>Self | 1 turn (10 min).</em> Immune to
+            non-magical fire and <strong>Burning</strong>; take <strong>half damage</strong> (and Advantage on saves)
+            against magical fire, dragon breath, warpfire, and fiery Backlash.</li>
+          <li><strong>Continual Flame</strong> &mdash; <em>Touch | Until Dispelled.</em> Create a
+            permanent, heatless torch-bright flame on an object.</li>
+          <li><strong>Darkness</strong> &mdash; <em>60 ft (15-ft radius) | Conc., 10 min.</em>
+            Magical darkness fills the sphere, blocking darkvision and non-magical light.</li>
+          <li><strong>Gust of Wind</strong> &mdash; <em>Self (60-ft line) | Conc., 1 min.</em>
+            Blasting wind pushes creatures 15 ft (STR save negates), disperses gas, and snuffs flames.</li>
+          <li><strong>Flaming Sword of Rhuin</strong> &mdash; <em>30 ft (up to 3
+            allies) | 5 rounds.</em> Allies' weapons count as Magical &amp; Flaming, gain <strong>+1 to hit</strong>,
+            and deal <strong>+1d4 fire damage</strong>.</li>
+          <li><strong>Cascading Fire-Cloak</strong> &mdash; <em>Self or Touch | 5
+            rounds.</em> Creatures starting their turn adjacent or hitting the target in melee take <code>1d6</code>
+            fire damage (DEX save half).</li>
+          <li><strong>Boiling Blood</strong> &mdash; <em>60 ft | 3 rounds.</em>
+            Living target makes a CON save or takes <code>1d6</code> fire damage now and at the start of its next 2
+            turns; magical healing it receives is <strong>halved</strong>.</li>
+          <li><strong>Playing with Fire</strong> &mdash; <em>60 ft | 3 rounds.</em>
+            Brand a foe (WIS save). On a failure, whenever it attacks, casts a spell, or heals, it takes
+            <code>1d6</code> fire damage.</li>
+          <li><strong>Searing Beam</strong> &mdash; <em>60 ft | Conc., up to 3
+            rounds.</em> Deal <code>1d6</code> fire damage/round (DEX save half). Ending the beam early as your Action
+            detonates the focal point for <strong><code>1d6</code> bonus fire damage per round held</strong> (max
+            <code>3d6</code>).</li>
+          <li><strong>Flame Blade</strong> &mdash; <em>1 Action | Self | Conc., 10
+            min.</em> Conjure a fiery scimitar (10 ft bright / +10 ft dim light); melee spell attack deals
+            <code>3d6</code> fire damage.</li>
+          <li><strong>Flaming Sphere</strong> &mdash; <em>60 ft (5-ft sphere) |
+            Conc., 1 min.</em> Roll a blazing orb up to 30 ft; creatures ending their turn within 5 ft (or rammed) take
+            <code>2d6</code> fire damage (DEX save half).</li>
+          <li><strong>Melf's Acid Arrow</strong> &mdash; <em>90 ft | Instant.</em>
+            Ranged spell attack deals <code>4d4</code> acid immediately + <code>2d4</code> acid at end of target's next
+            turn (half initial on miss).</li>
+          <li><strong>Scorching Ray</strong> &mdash; <em>120 ft | Instant.</em>
+            Hurl 3 fire rays (ranged spell attacks) for <code>2d6</code> fire damage each.</li>
+          <li><strong>Shatter</strong> &mdash; <em>60 ft (10-ft radius) |
+            Instant.</em> Deals <code>3d8</code> thunder damage (CON save half; inorganic/crystalline foes have
+            Disadvantage).</li>
+        </ul>
+
+        <h4>3rd-Level Spells (DC 13)</h4>
+        <ul>
+          <li><strong>Crown of Flame</strong> &mdash; <em>Self | 1 turn (10 min).</em> Sheds 40 ft
+            bright light; gain <strong>+3</strong> to Intimidation, immunity to Frightened, and melee attackers must pass
+            a <strong>WIS save</strong> or suffer <strong>&minus;2</strong> to hit.</li>
+          <li><strong>Daylight</strong> &mdash; <em>60 ft (60-ft radius) | 1 hour.</em> Brilliant
+            bright light (+60 ft dim light) that dispels magical darkness of 3rd level or lower.</li>
+          <li><strong>Leomund's Tiny Hut</strong> <code>[Ritual]</code> &mdash; <em>1 min | Self (10-ft
+            dome) | 8 hours.</em> Immobile protective force dome sheltering up to 9 allies.</li>
+          <li><strong>Fireball</strong> &mdash; <em>150 ft (20-ft radius) |
+            Instant.</em> Deals <code>4d6</code> fire damage to <strong>all creatures inside&mdash;allies and enemies
+            alike</strong> (DEX save half) and ignites flammables.</li>
+          <li><strong>The Burning Head</strong> &mdash; <em>Self (60-ft line, 10 ft
+            wide) | Instant.</em> Shrieking flaming skull deals <code>3d6</code> fire damage (DEX save half); failed
+            targets must pass a <strong>WIS save (or Morale check)</strong> or be <strong>Frightened</strong> until the
+            end of their next turn.</li>
+          <li><strong>Piercing Bolts of Burning</strong> &mdash; <em>90 ft |
+            Instant.</em> Hurl <strong>3 fire lances</strong> (+1 bolt per 2 Charge held) for <code>1d8</code> fire
+            damage each (DEX save half; heavy metal armor suffers <strong>&minus;2</strong> to the save).</li>
+          <li><strong>Flamestorm Torrent</strong> &mdash; <em>Self (30-ft cone) |
+            Instant.</em> Deals <code>3d6</code> fire damage (DEX save half) and sets failed targets
+            <strong>Burning</strong>.</li>
+          <li><strong>Cacophonic Shield</strong> &mdash; <em>Self (10-ft
+            emanation) | Conc., 10 min.</em> Grants Thunder resistance; enemies entering or starting their turn inside
+            take <code>3d6</code> thunder damage (CON save half, Deafened on fail).</li>
+          <li><strong>Laeral's Silver Lance</strong> &mdash; <em>Self (120-ft
+            line) | Instant.</em> Deals <code>4d6</code> force damage and knocks creatures <strong>Prone</strong> (STR
+            save half, not Prone).</li>
+          <li><strong>Lightning Bolt</strong> &mdash; <em>Self (100-ft line,
+            5 ft wide) | Instant.</em> Deals <code>6d6</code> lightning damage (DEX save half) and ignites
+            flammables.</li>
+          <li><strong>Meltdown</strong> <code>[Dump]</code> &mdash; <em>100 ft | Instant.</em> Expend all Charge (min
+            1; resets to 0) in a ranged lance at one target for <strong><code>1d8</code> damage per Charge
+            spent</strong> (matching your last elemental spell's damage type; DEX save half). At Charge 4+, failed save
+            inflicts <strong>Burning</strong> and removes the target's Reaction.</li>
+        </ul>
+
+        <h4>4th-Level Spells (DC 14 &mdash; Battle Magic)</h4>
+        <ul>
+          <li><strong>Fire Shield</strong> &mdash; <em>Self | 10 min.</em> Choose Warm (Cold
+            resistance) or Chill (Fire resistance); melee attackers within 5 ft take <code>2d8</code> fire or cold
+            damage when they hit you.</li>
+          <li><strong>Fulminating Flame Cage</strong> &mdash; <em>90 ft (15-ft
+            radius) | Conc., 5 rounds.</em> Deals <code>2d6</code> fire damage immediately (DEX save half). Any trapped
+            creature that <strong>moves more than 5 ft, charges, or leaves the cage</strong> takes <code>4d6</code>
+            fire damage (no save) and is set <strong>Burning</strong>.</li>
+          <li><strong>Wall of Fire (Firewall of Aqshy)</strong> &mdash; <em>120 ft
+            (60 ft &times; 20 ft &times; 1 ft) | Conc., 1 min.</em> Opaque wall of flame; creatures within 10 ft of the
+            hot side or passing through take <code>5d8</code> fire damage (DEX save half) and are set
+            <strong>Burning</strong>.</li>
+          <li><strong>Scorched Earth</strong> &mdash; <em>90 ft (25-ft radius) | 4
+            rounds.</em> Difficult terrain; entering or ending a turn inside deals <code>2d6</code> fire damage (DEX
+            save half) and sets the target <strong>Burning</strong>.</li>
+          <li><strong>Spreading Flames (Detonate)</strong> &mdash; <em>90 ft |
+            Instant.</em> Detonate one <strong>Burning</strong> creature in a 20-ft radius for <code>4d6</code> fire
+            damage (DEX save half); failed targets are also set <strong>Burning</strong>.</li>
+          <li><strong>Ice Storm</strong> &mdash; <em>300 ft (20-ft
+            radius cylinder) | Instant.</em> Deals <code>2d8</code> bludgeoning + <code>4d6</code> cold damage (DEX save
+            half) and creates icy difficult terrain until your next turn.</li>
+          <li><strong>Spellfire Storm</strong> &mdash; <em>60 ft (20-ft radius)
+            | Conc., 1 min.</em> Deals <code>4d10</code> radiant damage (CON save half) to creatures entering or ending
+            their turn inside and disrupts enemy Concentration.</li>
+          <li><strong>Vitriolic Sphere</strong> &mdash; <em>150 ft (20-ft radius)
+            | Instant.</em> Deals <code>10d4</code> acid damage (DEX save half); failed targets take another
+            <code>5d4</code> acid at the end of their next turn.</li>
+          <li><strong>Living Bomb</strong> <code>[Dump]</code> &mdash; <em>Self (20-ft radius) | Instant.</em> Expend
+            all Charge (min 2; resets to 0) in a point-blank blast around yourself. All other creatures within 20 ft
+            take <strong><code>1d8</code> damage per Charge spent</strong> (matching your last elemental spell's damage
+            type; DEX save half), are pushed 10 ft, and fall <strong>Prone</strong> on a failed save. <em>(May also be
+            cast as a Reaction on a Backlash at Charge 4&ndash;5 to convert the Backlash into this blast; the original
+            spell still locks.)</em></li>
+        </ul>
+
+        <h4>5th-Level Spells (DC 15 &mdash; Grand Battle Magic)</h4>
+        <ul>
+          <li><strong>Wall of Force</strong> &mdash; <em>120 ft | Conc., 10 min.</em> Invisible,
+            indestructible force barrier (ten 10-ft panels or 10-ft hemisphere) blocking physical movement and
+            spells.</li>
+          <li><strong>Wall of Stone</strong> &mdash; <em>120 ft | Conc., 10 min.</em> Ten 10-ft
+            &times; 10-ft solid stone panels (permanent if Concentration holds for full duration).</li>
+          <li><strong>Flame Storm</strong> &mdash; <em>120 ft (30-ft radius vortex)
+            | Conc., 4 rounds.</em> Deals <code>5d6</code> fire damage (DEX save half) and <strong>Burning</strong>.
+            Each turn, roll <code>1d8</code> scatter direction and move 20 ft (or spend your Action to steer), scorching
+            everything crossed for <code>3d6</code> fire damage.</li>
+          <li><strong>Great Fires of U'Zhul</strong> &mdash; <em>150 ft (30-ft
+            radius) | Instant.</em> Deals <code>7d6</code> fire damage (DEX save half); creatures in the inner 10-ft
+            core take <strong>+1 direct Wound</strong> on a failed save. Shatters wooden structures and siege
+            engines.</li>
+          <li><strong>Pillar of Fire</strong> &mdash; <em>120 ft (10-ft radius,
+            60 ft tall) | Conc., 5 rounds.</em> Deals <code>4d6</code> fire damage (DEX save half). Each round as your
+            Action, sweep the pillar up to <strong>40 ft</strong> across the battlefield.</li>
+          <li><strong>Bigby's Hand</strong> &mdash; <em>120 ft | Conc., 1
+            min.</em> Large force hand that punches (<code>4d8</code> force), shoves, grapples (<code>2d6</code> crush),
+            or grants half cover.</li>
+          <li><strong>Cone of Cold</strong> &mdash; <em>Self (60-ft cone) |
+            Instant.</em> Deals <code>8d8</code> cold damage (CON save half); slain creatures freeze solid.</li>
+          <li><strong>Jallarzi's Storm of Radiance</strong> &mdash;
+            <em>120 ft (10-ft radius cylinder) | Conc., 1 min.</em> Blinding, deafening storm deals <code>2d10</code>
+            radiant + <code>2d10</code> thunder damage (CON save half) and suppresses verbal spellcasting inside.</li>
+          <li><strong>Fire Walk (Blazing Stride)</strong> <code>[Dump]</code> &mdash; <em>Self (60-ft teleport) | 3
+            rounds.</em> Expend all Charge (resets to 0) to streak up to 60 ft as living flame (no opportunity
+            attacks), leaving a 10-ft wide blazing trail for 3 rounds (<code>2d6</code> + <code>1d6</code> per 2 Charge
+            spent, matching your last elemental spell's damage type) and knocking adjacent foes back 5 ft on arrival.</li>
+        </ul>
+
+        <h4>6th-Level Spells (DC 16 &mdash; Master of the Bright College)</h4>
+        <ul>
+          <li><strong>Mantle of the Bright Lord</strong> &mdash; <em>Self | 1 turn.</em> Bright
+            light 80 ft (cannot hide); gain <strong>fire immunity</strong>, <strong>flight (40 ft)</strong>, allies
+            within 30 ft gain <strong>+1d4 fire damage</strong> on weapon attacks, and enemies within 30 ft suffer
+            <strong>&minus;2</strong> on saves against your Lore of Fire spells.</li>
+          <li><strong>Conflagration of Doom</strong> &mdash; <em>150 ft (20-ft
+            radius, expanding) | Up to 4 rounds.</em> Deals <code>6d6</code> fire damage (DEX save half) and
+            <strong>Burning</strong>. No Concentration: each subsequent round, roll <code>1d6</code>&mdash;on
+            <strong>3&ndash;6</strong>, the radius expands by <strong>+10 ft</strong> and erupts again for
+            <code>4d6</code> fire damage (on 1&ndash;2, it burns out).</li>
+          <li><strong>Magma Rupture</strong> &mdash; <em>120 ft (60-ft line, 15 ft
+            wide) | 1 turn.</em> Creatures on the line make a DEX save or take <code>6d6</code> fire damage and are
+            <strong>Restrained</strong> in cooling slag (STR save to break free, <code>2d6</code> fire/round until
+            free). Leaves an impassable molten trench for 1 turn.</li>
+          <li><strong>Chain Lightning</strong> &mdash; <em>150 ft |
+            Instant.</em> Strikes one target and arcs to up to 3 others within 30 ft for <code>10d8</code> lightning
+            damage each (DEX save half).</li>
+          <li><strong>Elminster's Effulgent Spheres</strong> &mdash; <em>Self | 1 hour.</em> Conjure 6 orbiting
+            elemental spheres (Acid, Cold, Fire, Lightning, or Thunder); expend as an Action for ranged blasts
+            (<code>3d6</code> each) or as a Reaction to absorb elemental damage.</li>
+          <li><strong>Otiluke's Freezing Sphere</strong> &mdash; <em>300 ft (60-ft
+            radius) | Instant.</em> Deals <code>10d6</code> cold damage (CON save half) and freezes water in a 30-ft
+            radius (may be held up to 1 min).</li>
+          <li><strong>Sunbeam</strong> &mdash; <em>Self (60-ft line) | Conc.,
+            1 min.</em> Deals <code>6d8</code> radiant damage and <strong>Blinds</strong> until your next turn (CON save
+            half, not Blinded); repeat as an Action each turn.</li>
+          <li><strong>Wall of Ice</strong> &mdash; <em>120 ft | Conc., 10
+            min.</em> Ten 10-ft icy panels (or 10-ft dome) dealing <code>10d6</code> cold damage on creation (DEX save
+            half); breaching a panel leaves a frigid cloud dealing <code>5d6</code> cold (CON save half).</li>
+        </ul>
+
+        <h4>7th-Level Spells (DC 17 &mdash; Cataclysm &amp; Storm of Magic)</h4>
+        <ul>
+          <li><strong>Forcecage</strong> &mdash; <em>100 ft | Conc., 1 hour.</em> Invisible prison
+            (20-ft barred cage or 10-ft solid box); trapped creatures must pass a <strong>CHA save</strong> to teleport
+            or planar-travel out.</li>
+          <li><strong>Rain of Burning Ash &amp; Cinders</strong> &mdash; <em>300 ft
+            (100-ft radius zone) | Conc., 5 rounds.</em> Each round, up to <strong>6 separate 15-ft impact zones</strong>
+            erupt for <code>5d6</code> fire damage (DEX save half) and set troops/structures <strong>Burning</strong>.
+            Visibility drops to 20 ft; non-magical blackpowder ignites or misfires.</li>
+          <li><strong>Incarnate of Aqshy</strong> &mdash; <em>60 ft | Conc., 1
+            turn.</em> Manifest a 20-ft tall avatar of living fire (Huge, AC 16, 60 Concussion Hits + 10 Wounds, immune
+            to fire &amp; non-magical weapons): 30-ft Flame Breath (<code>5d6</code> fire, DEX half) or two Blazing
+            Greatsword sweeps (<code>3d8</code> fire each), plus 15-ft heat aura (<code>2d6</code> fire). Losing
+            Concentration causes it to rampage for <code>1d4</code> rounds before detonating (<code>6d6</code> fire,
+            30-ft radius).</li>
+          <li><strong>Delayed Blast Fireball</strong> &mdash; <em>150 ft (20-ft
+            radius) | Conc., 1 min.</em> Glowing bead builds <code>+1d6</code> per round held (base <code>12d6</code>
+            fire, DEX save half) before detonating when Concentration ends.</li>
+          <li><strong>Fire Storm</strong> &mdash; <em>150 ft (up to ten 10-ft
+            cubes) | Instant.</em> Roaring sheets of flame deal <code>7d10</code> fire damage (DEX save half) and ignite
+            flammables.</li>
+          <li><strong>Mordenkainen's Sword</strong> &mdash; <em>90 ft | Conc., 1
+            min.</em> Floating spectral blade moves up to 30 ft and makes a melee spell attack each turn for
+            <code>4d12</code> force damage.</li>
+          <li><strong>Prismatic Spray</strong> &mdash;
+            <em>Self (60-ft cone) | Instant.</em> Eight multicolored rays strike targets randomly (<code>10d6</code>
+            Fire, Acid, Lightning, Poison, or Cold damage, Restraining/Petrifying, Blindness/Banishment; DEX save
+            half/negates).</li>
+          <li><strong>Sunburst of the Bright College</strong> <code>[Dump]</code> &mdash; <em>150 ft (40-ft radius) |
+            Instant.</em> Requires <strong>Charge 3+</strong> (expends all Charge, resetting to 0). Deals
+            <strong><code>8d6</code> + <code>1d6</code> per Charge spent</strong> damage (matching your last elemental
+            spell's damage type; CON save half), inflicts <strong>+1 direct Wound</strong> and <strong>Blindness (3
+            rounds)</strong> on a failed save, and forces a <strong>Morale / Rout check at &minus;4</strong> on
+            surviving enemy formations.</li>
+        </ul>
+
+        <h3 id="bright-order-set">Magic Item Set &mdash; Regalia of the Bright Order</h3>
+        <p>
+          Relics bearing the <code>[Set: Regalia of the Bright Order]</code> tag. At most <strong>1 item per equipment
+          slot</strong> counts toward Set Bonuses. The 4-piece bonus grants <strong>+1 Attunement slot</strong> usable
+          only for items in this set.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Slot</th>
+                <th>Item</th>
+                <th>Rarity</th>
+                <th>Attunement</th>
+                <th>Ability</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Weapon / Focus</strong></td>
+                <td><strong>Firebrand Staff</strong></td>
+                <td>Rare</td>
+                <td>No</td>
+                <td><code>+1</code> fireproof quarterstaff (cannot burn). When actively used as a spellcasting focus,
+                  adds <strong>+60 ft range</strong> to ranged Evocation fire spells.</td>
+              </tr>
+              <tr>
+                <td><strong>Weapon</strong></td>
+                <td><strong>The Bright Sword</strong></td>
+                <td>Rare</td>
+                <td>Yes</td>
+                <td><strong>Intelligent</strong> Flametongue longsword (<code>1d8</code> slashing + <code>2d6</code>
+                  fire, Magical &amp; Flaming). Does not grant longsword proficiency; instead, attacks made with it are
+                  resolved as a <strong>melee spell attack</strong> (<code>1d20 + Spellcasting bonus + casting stat
+                  modifier</code>). Sheds <strong>Bright Light (40 ft)</strong> and <strong>Dim Light (+40 ft)</strong>,
+                  and <strong>automatically reignites</strong> at the start of every round if quenched (does not stack
+                  with a manually cast <em>Flaming Sword of Rhuin</em>). <em>Sentience:</em> Proud, choleric spirit of
+                  <em>Aqshy</em> communicating telepathically&mdash;urges fearless aggression and scorns cowardice or
+                  stealth.</td>
+              </tr>
+              <tr>
+                <td><strong>Robe</strong></td>
+                <td><strong>Robes of Tranquility</strong></td>
+                <td>Uncommon</td>
+                <td>No</td>
+                <td>Mundane flames never scorch you or your gear. <strong>Tranquility:</strong> At the end of any round
+                  in which you do not cast a Book of Ruin spell and take no damage, <strong>Passive Cooling
+                  drops 2 Charge</strong> instead of 1.</td>
+              </tr>
+              <tr>
+                <td><strong>Ring</strong></td>
+                <td><strong>Doomfire Ring</strong></td>
+                <td>Rare</td>
+                <td>Yes</td>
+                <td><strong>2/day</strong> cast <em>Fireball</em> or <em>The Burning Head</em> as a bound spell (no
+                  Charge or Backlash). <strong>Flashfire:</strong> Immediately after rolling a
+                  <strong>Critical Cast</strong>, hurl a free <code>2d6</code> firebolt at a target within 60 ft.</td>
+              </tr>
+              <tr>
+                <td><strong>Neck</strong></td>
+                <td><strong>Talisman of the Unchained</strong></td>
+                <td>Rare</td>
+                <td>Yes</td>
+                <td><strong>Blood Magic (2/encounter, Reaction):</strong> When you take damage from an enemy,
+                  <strong>halve the damage</strong> and convert the shock into <strong>+2 Charge</strong> (if this
+                  pushes you past Charge 5, you immediately trigger a Charge-5 Backlash explosion).</td>
+              </tr>
+              <tr>
+                <td><strong>Head</strong></td>
+                <td><strong>Crown of Reckless Haste</strong></td>
+                <td>Rare</td>
+                <td>Yes</td>
+                <td><strong>Reckless Haste:</strong> At <strong>Charge 3+</strong>, gain <strong>+10 ft movement</strong>
+                  and <strong>Advantage on Initiative &amp; Concentration/Focus checks</strong>. <strong>Heat
+                  Sink:</strong> Whenever you roll a <strong>Critical Cast</strong>, you may immediately <strong>drop 2
+                  Charge</strong> (instead of gaining +1) with no self-damage.</td>
+              </tr>
+              <tr>
+                <td><strong>Body (Tattoos)</strong></td>
+                <td><strong>Writhing Runes of Aqshy</strong></td>
+                <td>Very Rare</td>
+                <td>Yes</td>
+                <td><strong>Lingering Flames:</strong> Your <strong>Burning</strong> fires cannot be put out merely by
+                  rolling Prone (requires water, dispelling, or a CON save at DC <code>12 + Charge</code> as an
+                  Action). <strong>Fuel to the Fire:</strong> When a <strong>Burning</strong> enemy within 60 ft dies,
+                  either gain <strong><code>1d4</code> temp Concussion Hits</strong> or <strong>drop 1 Charge</strong>
+                  for free.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4>Set Bonuses (Regalia of the Bright Order)</h4>
+        <ul>
+          <li><strong>(2 Pieces) Fire-Tempered:</strong> Gain <strong>Resistance</strong> (half damage) to fire damage
+            (including fiery Backlash and Manual Venting Concussion Hits).</li>
+          <li><strong>(3 Pieces) Unburnt:</strong> Gain <strong>Immunity</strong> to the <strong>Burning
+            (Ablaze)</strong> condition.</li>
+          <li><strong>(4 Pieces) Living Furnace:</strong> Count as <strong>+1 Charge</strong> higher for Critical Cast
+            range and <code>[Dump]</code> spell scaling (max 5; does not widen Backlash range), and gain <strong>+1
+            Attunement slot</strong> usable only for items in this Fire set.</li>
+          <li><strong>(5 Pieces) Wildfire Touch:</strong> Any fire attack or fire spell you deal automatically inflicts
+            the <strong>Burning (Ablaze)</strong> condition on a hit or failed save.</li>
+          <li><strong>(6 Pieces) Phoenix Rebirth:</strong> <em>(1/Long Rest)</em> When you reach <strong>0 HP</strong>
+            (0 Concussion Hits / entering dying), you ignite and become <strong>Burning</strong> (bypassing your
+            3-piece immunity; cannot be extinguished until you stabilize or trigger rebirth). When you reach
+            <strong>&minus;10 HP</strong>, you <strong>explode</strong> in a 20-ft radius (<code>6d6</code> fire
+            damage, DEX save half; resets Charge to 0) and <strong>rise from the ashes at <code>1d4</code> HP rolled
+            per character level</strong>.</li>
+        </ul>
+
+        <h3 id="defiler-spells">Defiler &mdash; Spell List Modifications</h3>
+        <p>
+          <strong>Defilers</strong> draw from the Evoker spell list above with the following removals and exclusive
+          additions (alongside their Lv 1 signature ritual <em>Ash-Mantle</em>):
+        </p>
+
+        <h4>Removed from Defiler Spell List</h4>
+        <ul>
+          <li><strong>All Concentration Spells (Base Evoker List):</strong> Removes <em>Heat Haze</em>, <em>Witch
+            Bolt</em>, <em>Darkness</em>, <em>Gust of Wind</em>, <em>Searing Beam</em>, <em>Flame Blade</em>,
+            <em>Flaming Sphere</em>, <em>Cacophonic Shield</em>, <em>Fulminating Flame Cage</em>, <em>Wall of Fire</em>,
+            <em>Wall of Force</em>, <em>Wall of Stone</em>, <em>Flame Storm</em>, <em>Pillar of Fire</em>,
+            <em>Bigby's Hand</em>, <em>Forcecage</em>, <em>Rain of Burning Ash &amp; Cinders</em>, <em>Incarnate of
+            Aqshy</em>, <em>Delayed Blast Fireball</em>, and <em>Mordenkainen's Sword</em>. <em>Ash-Mantle</em> is the
+            Defiler's sole Concentration spell.</li>
+          <li><strong>All Cold / Ice Damage Spells:</strong> Removes <em>Ice Storm</em>, <em>Cone of Cold</em>,
+            <em>Otiluke's Freezing Sphere</em>, <em>Wall of Ice</em>, and the Cold options of <em>Chromatic Orb</em>,
+            <em>Fire Shield</em>, <em>Elminster's Effulgent Spheres</em>, and <em>Prismatic Spray</em>.</li>
+          <li><strong>All Radiant Damage Spells:</strong> Removes <em>Spellfire Flare</em>, <em>Spellfire Storm</em>,
+            <em>Jallarzi's Storm of Radiance</em>, and <em>Sunbeam</em>.</li>
+          <li><strong>Utility Removal:</strong> Removes <em>Leomund's Tiny Hut</em>.</li>
+        </ul>
+
+        <h4>Added Defiler Spells</h4>
+        <ul>
+          <li><strong>2nd Level (DC 12) &mdash; Orb of Power</strong> &mdash; <em>Touch | Permanent
+            (until shattered).</em> Prepares up to 6 flawless obsidian spheres to store drained life-force or stolen
+            spell energy (prerequisite for <em>Empower Orb</em> and <em>Steal Energy</em>).</li>
+          <li><strong>3rd Level (DC 13) &mdash; Empower Orb</strong> &mdash;
+            <em>Touch | Instant.</em> Channels drained life energy from your Defiling Radius (or a slain living
+            creature) into a prepared <em>Orb of Power</em>, storing up to <strong>3 Charge</strong> to fuel later casts
+            without defiling the ground.</li>
+          <li><strong>3rd Level (DC 13) &mdash; Death Mark</strong> &mdash;
+            <em>90 ft | 1 turn.</em> Curses one living creature (CON save); its skin turns gray, clammy, and rubbery.
+            While marked, it suffers <strong>&minus;2</strong> on all saves and takes <strong><code>+1d6</code> necrotic
+            damage</strong> whenever struck by your spells or Defiling Radius.</li>
+          <li><strong>4th Level (DC 14) &mdash; Raze</strong> &mdash;
+            <em>60 ft (30-ft radius) | Instant (6 months sterility).</em> Uses defiler ash and salt to deliberately
+            scorch ground into a lifeless circular scar where nothing grows for half a year, dealing <code>4d6</code>
+            necrotic damage to living creatures inside (CHA save half) and granting <strong>+2 Charge</strong> (or
+            charging one prepared <em>Orb of Power</em>).</li>
+          <li><strong>5th Level (DC 15) &mdash; Steal Energy</strong>
+            <em>(Defiler-only)</em> &mdash; <em>60 ft | Instant.</em> Uses an obsidian focus to siphon spell energy
+            directly from another wizard (INT or CHA save). On a failure, the target takes <code>3d6</code> necrotic
+            damage and loses one prepared/unlocked spell (locked until Long Rest), while you store the energy in your
+            obsidian orb to fuel your next cast with <strong>Advantage</strong> and no Backlash risk.</li>
+          <li><strong>7th Level (DC 17) &mdash; Doom Legion</strong> &mdash;
+            <em>Self (360-ft / 120-yd radius) | Cast: 7 rounds | Permanent (until destroyed).</em> Animates all fallen
+            humanoid remains across a 120-yard battlefield as an army of <strong>skeletons and zombies</strong>
+            (controlling up to <code>2 HD</code> per caster level; excess undead rampage against the nearest living
+            creatures).</li>
+        </ul>
+      </section>
+
+      <!-- 3.6 Book of Sorcery: Sorcerer -->
+      <section class="rule-section" id="book-of-sorcery">
+        <div class="section-head">
+          <h2>Book of Sorcery &mdash; Sorcerer</h2>
+          <span class="badge badge-draft">Confirmed Draft</span>
+        </div>
+
+        <p>
+          Sorcerers channel innate magic woven through <strong>Illusion</strong>, <strong>Abjuration</strong>, and
+          <strong>Conjuration (Air &amp; Space)</strong>, casting spontaneously from a fixed repertoire of
+          <strong>Known Spells</strong> using daily <strong>Spell Slots</strong> and <strong>Sorcery Points</strong>.
+        </p>
+
+        <h3>Class Chassis</h3>
+        <ul>
+          <li><strong>Vitality:</strong> <strong>1d4</strong> Concussion Hits (Lv 1&ndash;10) + CON modifier once +
+            <strong>Wounds</strong> (1/level + highest ability modifier once).</li>
+          <li><strong>Saving Throws:</strong> <strong>Strong (+2):</strong> Charisma, Constitution |
+            <strong>Medium (+1):</strong> Dexterity, Wisdom | <strong>Weak (+0):</strong> Strength, Intelligence.
+            <em>(All tracks improve by +1 at levels 5, 10, 15, 20+.)</em></li>
+          <li><strong>Proficiency Tracks:</strong> <strong>Specialised</strong> in Spellcasting;
+            <strong>Basic</strong> in Combat.</li>
+          <li><strong>Armor &amp; Weapons:</strong> No armor or shields while casting arcane spells. Proficient with
+            quarterstaff, dagger, dart, sling, and light crossbow.</li>
+          <li><strong>Skills:</strong> <strong>Basic</strong> in <em>Arcana &amp; Thaumaturgy</em>;
+            <strong>Skilled</strong> in <strong>1</strong> choice from <em>Deception, Insight, Intimidation,
+            Persuasion,</em> or <em>Cosmology &amp; Planar Lore</em>.</li>
+          <li><strong>Primary Stats &amp; Ceiling:</strong> Charisma &amp; Constitution (cap 20 below Lv 20; 30 at Lv
+            20+); <strong>7th-Level Spell Cap</strong> (no 8th- or 9th-level slots).</li>
+        </ul>
+
+        <h3>Casting Rules</h3>
+        <ul>
+          <li><strong>Casting Stat &amp; Checks:</strong> Governed by <strong>Charisma</strong>. Spell Save DC =
+            <code>8 + Spellcasting bonus + CHA modifier</code>; Spell Attack =
+            <code>1d20 + Spellcasting bonus + CHA modifier</code>.</li>
+          <li><strong>Known Spells:</strong> You know a fixed repertoire from the Book of Sorcery Spell List (per the
+            progression table below). <strong>Origin Spells</strong> do not count against your Spells Known limit. At
+            every <strong>odd Sorcerer level</strong>, you may swap <strong>1</strong> known Book of Sorcery spell for
+            another castable spell on the list (fixed Origin Spells cannot be swapped).</li>
+          <li><strong>Spell Slots:</strong> To cast any known spell, expend <strong>one available Spell Slot of that
+            spell's level or higher</strong>. The spell takes effect immediately&mdash;no roll-to-cast check, no spell
+            locking, and no Arcane Mishap.</li>
+          <li><strong>Upcasting &amp; Rituals:</strong> Casting a lower-level spell in a higher-level slot casts it at
+            the slot's level. Known spells tagged <em>(R)</em> may be cast as a Ritual without spending a slot by adding
+            <strong>+10 minutes</strong> to the casting time.</li>
+          <li><strong>Concentration, Components &amp; Actions:</strong> Only one <em>(C)</em> spell active at a time
+            (damage forces a CON save, <code>DC = max(10, half damage)</code>). An arcane focus replaces non-costly,
+            non-consumed Material components. Activated Sorcerer abilities and slot creation use a <strong>Magic
+            Action</strong>.</li>
+          <li><strong>Resting:</strong> A <strong>Long Rest</strong> (8 hours in safe camp, max 1/24h) restores
+            <strong>all expended Spell Slots</strong>, <strong>all Sorcery Points</strong>, and daily Origin features. A
+            <strong>Short Rest</strong> (1 hour) does not restore Spell Slots or Sorcery Points unless you have the
+            <em>Sorcerous Restoration</em> talent (<strong>1/Long Rest</strong>).</li>
+        </ul>
+
+        <h3>Font of Magic &amp; Metamagic</h3>
+        <p>
+          Beginning at <strong>Level 1</strong>, you hold a pool of <strong>Sorcery Points</strong> equal to your
+          Sorcerer level (refreshed on a Long Rest).
+        </p>
+        <ul>
+          <li><strong>Converting Spell Slots to Sorcery Points (No Action Required):</strong> Expend a Spell Slot to
+            gain Sorcery Points equal to the slot's level (up to your maximum).</li>
+          <li><strong>Creating Spell Slots (Magic Action):</strong> Spend Sorcery Points to create a temporary Spell
+            Slot (max <strong>5th level</strong>; unspent created slots vanish on a Long Rest):
+            <strong>1st</strong> (2 pts, Lv 2), <strong>2nd</strong> (3 pts, Lv 3), <strong>3rd</strong> (5 pts, Lv 5),
+            <strong>4th</strong> (6 pts, Lv 7), <strong>5th</strong> (7 pts, Lv 9).</li>
+          <li><strong>Metamagic (Learned via 2d6 Talent Table):</strong> Apply <strong>one</strong> Metamagic per spell
+            (or up to two with <em>Sorcery Incarnate</em>); you may swap one known Metamagic option whenever you gain a
+            Sorcerer level:
+            <ul>
+              <li><strong>Careful Spell (1 pt):</strong> Up to CHA mod creatures automatically succeed on their save.</li>
+              <li><strong>Distant Spell (1 pt):</strong> Double range (or Touch &rarr; 30 ft).</li>
+              <li><strong>Extended Spell (1 pt):</strong> Double duration (up to 24 hours).</li>
+              <li><strong>Heightened Spell (2 pts):</strong> Impose <strong>Disadvantage</strong> on one target's first save.</li>
+              <li><strong>Quickened Spell (2 pts):</strong> Swift-cast a 1-Action spell without using your Action (leaving
+                your Action free to Attack, Dash, Disengage, Dodge, or Use an Item; no second leveled spell that turn).</li>
+              <li><strong>Subtle Spell (1 pt):</strong> Cast without Verbal or Somatic components.</li>
+              <li><strong>Twinned Spell (1 pt / spell level):</strong> Target a second creature with a single-target
+                non-self spell.</li>
+            </ul>
+          </li>
+          <li><strong>Arcane Apotheosis (Level 21 &mdash; Bracket 3):</strong> Once per turn when you cast a Sorcerer
+            spell, apply <strong>one Metamagic option you know without spending Sorcery Points</strong> (reduces 3rd+
+            level <em>Twinned Spell</em> by 2 pts).</li>
+        </ul>
+
+        <h3>Sorcerer Spell Slot &amp; Known Spells Progression (Cap 7th &mdash; No 8th/9th Slots)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Lv</th>
+                <th>Known</th>
+                <th>Sorcery Pts</th>
+                <th>1st</th>
+                <th>2nd</th>
+                <th>3rd</th>
+                <th>4th</th>
+                <th>5th</th>
+                <th>6th</th>
+                <th>7th</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>2</td><td>1</td><td>2</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr>
+              <tr><td>2</td><td>3</td><td>2</td><td>3</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr>
+              <tr><td>3</td><td>4</td><td>3</td><td>4</td><td>2</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr>
+              <tr><td>4</td><td>5</td><td>4</td><td>4</td><td>3</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr>
+              <tr><td>5</td><td>6</td><td>5</td><td>4</td><td>3</td><td>2</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr>
+              <tr><td>6</td><td>7</td><td>6</td><td>4</td><td>3</td><td>3</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr>
+              <tr><td>7</td><td>8</td><td>7</td><td>4</td><td>3</td><td>3</td><td>1</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr>
+              <tr><td>8</td><td>9</td><td>8</td><td>4</td><td>3</td><td>3</td><td>2</td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td></tr>
+              <tr><td>9</td><td>10</td><td>9</td><td>4</td><td>3</td><td>3</td><td>3</td><td>1</td><td>&mdash;</td><td>&mdash;</td></tr>
+              <tr><td>10</td><td>11</td><td>10</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>&mdash;</td><td>&mdash;</td></tr>
+              <tr><td>11</td><td>12</td><td>11</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>&mdash;</td></tr>
+              <tr><td>12</td><td>12</td><td>12</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>&mdash;</td></tr>
+              <tr><td>13</td><td>13</td><td>13</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td></tr>
+              <tr><td>14</td><td>13</td><td>14</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td></tr>
+              <tr><td>15</td><td>14</td><td>15</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td></tr>
+              <tr><td>16</td><td>14</td><td>16</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td></tr>
+              <tr><td>17</td><td>15</td><td>17</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td></tr>
+              <tr><td>18</td><td>15</td><td>18</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>1</td><td>1</td></tr>
+              <tr><td>19</td><td>15</td><td>19</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td></tr>
+              <tr><td>20</td><td>15</td><td>20</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>2</td><td>2</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="sorcerous-origins">Sorcerous Origins &amp; Transformations</h3>
+        <p>
+          Choose one Sorcerous Origin at Level 1. Each Origin grants access to specific Transformations (except
+          <strong>Lunar Sorcery</strong>, which cannot take a Transformation).
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Sorcerous Origin</th>
+                <th>Transformation</th>
+                <th>Bonus Origin Spells</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Draconic Bloodline</strong></td>
+                <td>Can choose from <strong>Primordial</strong></td>
+                <td>Lv 3: <em>Alter Self, Chromatic Orb, Command, Dragon's Breath</em> | Lv 5: <em>Fear, Fly</em> | Lv 7: <em>Arcane Eye, Charm Monster</em> | Lv 9: <em>Legend Lore, Summon Dragon</em></td>
+              </tr>
+              <tr>
+                <td><strong>Wild Magic</strong></td>
+                <td><strong>Fey</strong></td>
+                <td>None</td>
+              </tr>
+              <tr>
+                <td><strong>Storm Sorcery</strong></td>
+                <td><strong>Primordial &mdash; Air</strong> only (<em>Elemental Surge</em> only; no dual option)</td>
+                <td>Base Book of Sorcery list</td>
+              </tr>
+              <tr>
+                <td><strong>Frost Sorcery</strong></td>
+                <td><strong>Primordial &mdash; Water</strong> only (<em>Elemental Surge</em> only; no dual option)</td>
+                <td>Base Book of Sorcery list</td>
+              </tr>
+              <tr>
+                <td><strong>Shadow Magic</strong></td>
+                <td>Must choose <strong>Spectre</strong> or <strong>Hag</strong></td>
+                <td>Lv 3: <em>Bane, Darkness, Inflict Wounds, Pass Without Trace</em> | Lv 5: <em>Hunger of Hadar, Nondetection</em> | Lv 7: <em>Greater Invisibility, Phantasmal Killer</em> | Lv 9: <em>Contagion, Creation</em></td>
+              </tr>
+              <tr>
+                <td><strong>Divine Soul</strong></td>
+                <td>Eligible (Seraph or Fiend matching planar lineage)</td>
+                <td>May learn Cleric prayers (1st&ndash;7th) as Sorcerer spells</td>
+              </tr>
+              <tr>
+                <td><strong>Aberrant Mind</strong></td>
+                <td><strong>Aberrant Horror</strong></td>
+                <td>Lv 3: <em>Arms of Hadar, Calm Emotions, Detect Thoughts, Dissonant Whispers, Mind Sliver</em> | Lv 5: <em>Hunger of Hadar, Sending</em> | Lv 7: <em>Evard's Black Tentacles, Summon Aberration</em> | Lv 9: <em>Rary's Telepathic Bond, Telekinesis</em></td>
+              </tr>
+              <tr>
+                <td><strong>Lunar Sorcery</strong></td>
+                <td><strong>None</strong> (cannot obtain a Transformation)</td>
+                <td>Alignment picks Tower &mdash; <strong>Good (Solinari):</strong> chosen Divination; <strong>Neutral (Lunitari):</strong> chosen Transmutation; <strong>Evil (Nuitari):</strong> chosen Enchantment &amp; Necromancy (4 at Lv 3, 2 at Lv 5/7/9)</td>
+              </tr>
+              <tr>
+                <td><strong>Haunted</strong></td>
+                <td>Must choose <strong>Lich</strong> or <strong>Spectre</strong></td>
+                <td>Base Book of Sorcery list</td>
+              </tr>
+              <tr>
+                <td><strong>Hungering Dark</strong></td>
+                <td>Must choose <strong>Aberration</strong> or <strong>Ooze</strong></td>
+                <td>Base Book of Sorcery list</td>
+              </tr>
+              <tr>
+                <td><strong>Skinshifter</strong></td>
+                <td><strong>Lycanthrope</strong> (must start with it at Level 1)</td>
+                <td>Base Book of Sorcery list</td>
+              </tr>
+              <tr>
+                <td><strong>Wretched Bloodline</strong></td>
+                <td>Must choose <strong>Ghoul</strong>, <strong>Spectre</strong>, or <strong>Vampire</strong></td>
+                <td>Base Book of Sorcery list</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="sorcerer-talents">Odd-Level Progression &amp; 2d6 Sorcerer Talent Table</h3>
+        <p>
+          <strong>Odd Levels:</strong> Level 1 grants 1st-level spells, <strong>Font of Magic</strong>, Lv 1 Origin, and
+          <strong>1 starting <code>2d6</code> Talent Roll</strong>. Odd levels 3/5/7/9/11/13 unlock 2nd&ndash;7th level
+          spells (with Origin milestones at Lv 3/5/7/9); <strong>Level 21</strong> unlocks <strong>Arcane
+          Apotheosis</strong> (Bracket 3). <strong>Even Levels (2, 4, 6, &hellip;, 20, 22, &hellip;):</strong> Roll
+          <code>2d6</code> on the Talent Table below.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>2d6</th>
+                <th>Result</th>
+                <th>Effect</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>2</strong></td>
+                <td><strong>Sorcery Incarnate or Magic Item</strong></td>
+                <td>Gain <strong>Sorcery Incarnate</strong> <em>(Limit 1: spend 2 Sorcery Points as a Magic Action to
+                  activate Innate Sorcery when out of uses; apply up to 2 Metamagics while Innate Sorcery is active or
+                  when casting a spell bound with permanent Innate Sorcery [One Spell])</em>, <strong>or</strong>
+                  <strong>make 1 random magic item of a type you choose</strong>.</td>
+              </tr>
+              <tr>
+                <td><strong>3&ndash;6</strong></td>
+                <td><strong>+2 Charisma or Innate Sorcery <em>(One Spell)</em></strong></td>
+                <td>Permanently increase <strong>Charisma by +2</strong> (cap 20 below Lv 20; 30 at Lv 20+),
+                  <strong>or</strong> permanently bind <strong>Innate Sorcery</strong> to one known Sorcerer spell (no
+                  duration, no limited uses: <strong>+1 Spell Save DC</strong> &amp; <strong>Advantage on Spell Attack
+                  rolls</strong> with that spell; stackable on different spells).</td>
+              </tr>
+              <tr>
+                <td><strong>7&ndash;9</strong></td>
+                <td><strong>Metamagic Option</strong></td>
+                <td>Learn <strong>1 Metamagic option</strong> (swap 1 known option on level-up; +2 max Sorcery Points
+                  once all options are known).</td>
+              </tr>
+              <tr>
+                <td><strong>10</strong></td>
+                <td><strong>Innate Sorcery <em>(Active)</em></strong></td>
+                <td><em>(Limit 1)</em> Gain active <strong>Innate Sorcery</strong> (<em>Magic Action, 1 minute,
+                  2/Long Rest:</em> +1 Spell Save DC &amp; Advantage on all Sorcerer spell attacks; +2 max Sorcery
+                  Points if already known).</td>
+              </tr>
+              <tr>
+                <td><strong>11</strong></td>
+                <td><strong>Sorcerous Restoration or Extra Spell</strong></td>
+                <td>Gain <strong>Sorcerous Restoration</strong> <em>(Limit 1: on a Short Rest, regain Sorcery Points up
+                  to half your Sorcerer level [rounded down], 1/Long Rest)</em>, <strong>or</strong> <strong>learn 1
+                  additional Sorcerer spell</strong> of any level you can cast.</td>
+              </tr>
+              <tr>
+                <td><strong>12</strong></td>
+                <td><strong>Birthright Awakened</strong></td>
+                <td>Choose <strong>any result</strong> on this table, <strong>or</strong> distribute <strong>+2
+                  points</strong> among <strong>Intelligence, Wisdom, and/or Charisma</strong> (non-primary cap 18;
+                  primary cap 20 below Lv 20, 30 at Lv 20+).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="sorcerer-spells">Book of Sorcery Spell List (1st&ndash;7th Level)</h3>
+        <p>
+          Spans <strong>Illusion</strong>, <strong>Abjuration</strong>, and <strong>Conjuration (Air &amp;
+          Space)</strong>.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Level</th>
+                <th>Illusion</th>
+                <th>Abjuration</th>
+                <th>Conjuration (Air &amp; Space)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>1st</strong></td>
+                <td><em>Color Spray, Disguise Self, Illusory Script (R), Silent Image (C)</em></td>
+                <td><em>Alarm (R), Mage Armor, Protection from Evil and Good (C), Shield, Wardaway</em></td>
+                <td><em>Find Familiar (R), Fog Cloud (C), Grease, Tenser's Floating Disk (R), Unseen Servant (R)</em></td>
+              </tr>
+              <tr>
+                <td><strong>2nd</strong></td>
+                <td><em>Blur (C), Invisibility (C), Magic Mouth (R), Mirror Image, Nystul's Magic Aura, Phantasmal Force (C), Silence (C, R), Uncertain Footing (C)</em></td>
+                <td><em>Arcane Lock, Disruptive Tune (C), Dueling Ground (R), Elminster's Elusion (C)</em></td>
+                <td><em>Battle Familiar, Deryan's Helpful Homunculi (R), Misty Step</em></td>
+              </tr>
+              <tr>
+                <td><strong>3rd</strong></td>
+                <td><em>Fear (C), Hypnotic Pattern (C), Major Image (C), Phantom Steed (R)</em></td>
+                <td><em>Counterspell, Dispel Magic, Glyph of Warding, Magic Circle, Nondetection, Protection from Energy (C), Remove Curse</em></td>
+                <td>&mdash;</td>
+              </tr>
+              <tr>
+                <td><strong>4th</strong></td>
+                <td><em>Distorted Distance (C), Greater Invisibility (C), Hallucinatory Terrain, Phantasmal Killer (C)</em></td>
+                <td><em>Backlash, Banishment (C), Mordenkainen's Private Sanctum, Otiluke's Resilient Sphere (C)</em></td>
+                <td><em>Conjure Minor Elementals [Air] (C), Dimension Door, Leomund's Secret Chest, Mordenkainen's Faithful Hound, Summon Elemental [Air] (C)</em></td>
+              </tr>
+              <tr>
+                <td><strong>5th</strong></td>
+                <td><em>Creation, Dream, Mislead (C), Seeming</em></td>
+                <td><em>Circle of Power (C), Planar Binding</em></td>
+                <td><em>Conjure Elemental [Air] (C), Teleportation Circle</em></td>
+              </tr>
+              <tr>
+                <td><strong>6th</strong></td>
+                <td><em>Programmed Illusion</em></td>
+                <td><em>Contingency, Globe of Invulnerability (C), Guards and Wards</em></td>
+                <td><em>Arcane Gate (C), Drawmij's Instant Summons (R)</em></td>
+              </tr>
+              <tr>
+                <td><strong>7th</strong></td>
+                <td><em>Mirage Arcane, Project Image (C), Simulacrum</em></td>
+                <td><em>Aura of Evasion (C), Symbol</em></td>
+                <td><em>Etherealness, Mordenkainen's Magnificent Mansion, Plane Shift, Teleport</em></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small-note"><em>(C) = Concentration; (R) = Ritual.</em></p>
+      </section>
+
+      <!-- 3.7 Book of Disciplines: Power Points & Psionic Traditions -->
+      <section class="rule-section" id="book-of-disciplines">
+        <div class="section-head">
+          <h2>Book of Disciplines &mdash; Power Points &amp; Psionic Traditions</h2>
+          <span class="badge badge-draft">Working Draft</span>
+        </div>
+
+        <p>
+          Six traditions share a <strong>Power Point (PP) / Ki</strong> resource. Each class has its own selection of
+          powers or Ki techniques, organised by theme. Leveled powers run from <strong>level 1 to 7</strong>. There are
+          <strong>no cantrips</strong>; mundane training and passive class features remain available when PP runs out.
+          <em>(Note: Among the three monastic paths, <strong>Zen Monk</strong> and <strong>Ninja / Shinobi</strong> use
+          Ki; the <strong>Warrior Monk</strong> is a pure unarmed fighter and does not use Ki.)</em>
+        </p>
+
+        <h3>1. Core Rules</h3>
+        <ul>
+          <li><strong>Maximum Power Points:</strong> <code>relevant ability score bonus &times; class level</code> for
+            full-pool traditions (e.g., a +4 bonus at level 10 gives <strong>40 PP</strong>). <strong>Zen Monk</strong>
+            and <strong>Ninja / Shinobi</strong> use a half-level <strong>Ki</strong> pool:
+            <code>governing ability bonus &times; &frac12; class level</code> (20 Ki at level 10 with +4). This uses the
+            ability <em>bonus</em>, not the ability score. <em>(A minimum PP rule for zero or negative bonuses, and
+            whether Bard also uses a half-level pool, remain to be decided.)</em></li>
+          <li><strong>Maximum Power Level:</strong> Follows spell access. <strong>Full progression</strong> (Psion /
+            Mentalist, Divine Channeler, Spellfire Caster) gains a new power level at character levels
+            <strong>1, 3, 5, 7, 9, 11, and 13</strong>, stopping at <strong>7th level</strong>. <strong>Bard</strong>
+            uses half-caster access (assuming 2014 D&amp;D half-caster timing, reaching 5th level at character level 17).
+            <strong>Zen Monk</strong> and <strong>Ninja / Shinobi</strong> use 5.5e-style <strong>Ki abilities</strong>
+            instead of a leveled spell list.</li>
+          <li><strong>Powers Known:</strong> <code>class level + 1</code> for full progression;
+            <code>ceiling(class level &divide; 2) + 1</code> for <strong>Bard</strong>. <strong>Zen Monk</strong>
+            gains monastic Ki techniques by class progression rather than a spells-known list: only <strong>base AC,
+            open-hand damage, movement rate, and skills</strong> are free; every other monk ability requires Ki, takes
+            an activation roll, and suffers Power Exhaustion penalties. <strong>Ninja / Shinobi</strong> follows the
+            same Ki rule for its <em>Shinobi Ki Arts</em> while retaining mundane stealth, Backstab, poisons, and
+            unusual weapons without Ki.</li>
+          <li><strong>Activation Cost &amp; Augmentation:</strong> Base activation cost = <strong>power level in
+            PP</strong> (or the technique's <strong>Ki cost</strong> for Zen Monk). Where a power permits augmentation,
+            additional PP may improve the effect. The default maximum total spend is the highest power level available;
+            individual powers can specify different limits.</li>
+          <li><strong>Recovery:</strong> Proposed recovery is a <strong>full pool after a Long Rest</strong>.
+            <em>(Short-rest recovery and class-specific replenishment remain open.)</em></li>
+        </ul>
+
+        <h3>2. Progression</h3>
+        <p>
+          Example assumes a <strong>+4 governing stat bonus</strong> throughout. Actual PP changes when the bonus
+          changes. <strong>Half PP (Ki)</strong> below illustrates <code>stat bonus &times; ceiling(level &divide; 2)</code>
+          for Zen Monk (and optionally Bard).
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Level</th>
+                <th>Full PP (+4)</th>
+                <th>Half PP / Ki (+4)</th>
+                <th>Full Max</th>
+                <th>Full Known</th>
+                <th>Bard Max</th>
+                <th>Bard Known</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>4</td><td>4</td><td>1</td><td>2</td><td>&mdash;</td><td>2</td></tr>
+              <tr><td>2</td><td>8</td><td>4</td><td>1</td><td>3</td><td>1</td><td>2</td></tr>
+              <tr><td>3</td><td>12</td><td>8</td><td>2</td><td>4</td><td>1</td><td>3</td></tr>
+              <tr><td>4</td><td>16</td><td>8</td><td>2</td><td>5</td><td>1</td><td>3</td></tr>
+              <tr><td>5</td><td>20</td><td>12</td><td>3</td><td>6</td><td>2</td><td>4</td></tr>
+              <tr><td>6</td><td>24</td><td>12</td><td>3</td><td>7</td><td>2</td><td>4</td></tr>
+              <tr><td>7</td><td>28</td><td>16</td><td>4</td><td>8</td><td>2</td><td>5</td></tr>
+              <tr><td>8</td><td>32</td><td>16</td><td>4</td><td>9</td><td>2</td><td>5</td></tr>
+              <tr><td>9</td><td>36</td><td>20</td><td>5</td><td>10</td><td>3</td><td>6</td></tr>
+              <tr><td>10</td><td>40</td><td>20</td><td>5</td><td>11</td><td>3</td><td>6</td></tr>
+              <tr><td>11</td><td>44</td><td>24</td><td>6</td><td>12</td><td>3</td><td>7</td></tr>
+              <tr><td>12</td><td>48</td><td>24</td><td>6</td><td>13</td><td>3</td><td>7</td></tr>
+              <tr><td>13</td><td>52</td><td>28</td><td>7</td><td>14</td><td>4</td><td>8</td></tr>
+              <tr><td>14</td><td>56</td><td>28</td><td>7</td><td>15</td><td>4</td><td>8</td></tr>
+              <tr><td>15</td><td>60</td><td>32</td><td>7</td><td>16</td><td>4</td><td>9</td></tr>
+              <tr><td>16</td><td>64</td><td>32</td><td>7</td><td>17</td><td>4</td><td>9</td></tr>
+              <tr><td>17</td><td>68</td><td>36</td><td>7</td><td>18</td><td>5</td><td>10</td></tr>
+              <tr><td>18</td><td>72</td><td>36</td><td>7</td><td>19</td><td>5</td><td>10</td></tr>
+              <tr><td>19</td><td>76</td><td>40</td><td>7</td><td>20</td><td>5</td><td>11</td></tr>
+              <tr><td>20</td><td>80</td><td>40</td><td>7</td><td>21</td><td>5</td><td>11</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small-note">
+          <em>Note:</em> At level 1 the proposed Bard known count is 2, but power access begins at level 2&mdash;decide
+          whether those powers are selected at level 1 and unlocked at level 2, or whether Bard gains level 1 powers
+          immediately. For Zen Monk, decide whether <code>&frac12; level</code> rounds up (4 Ki at level 1) or rounds
+          down (Ki begins at level 2, matching 5.5e Focus Points). Bard access reaches level 5 at character level 17.
+        </p>
+
+        <h3>3. Power Exhaustion</h3>
+        <p>
+          Use the <strong>percentage of maximum PP remaining</strong>. The d20 conversion divides the Rolemaster
+          modifier by five and applies to power activation checks in the proposed FifEd implementation.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>PP Remaining</th>
+                <th>Rolemaster Penalty</th>
+                <th>d20 Penalty</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>75&ndash;100%</strong></td><td>0</td><td>0</td></tr>
+              <tr><td><strong>50&ndash;&lt;75%</strong></td><td>&minus;10</td><td>&minus;2</td></tr>
+              <tr><td><strong>25&ndash;&lt;50%</strong></td><td>&minus;20</td><td>&minus;4</td></tr>
+              <tr><td><strong>1 PP&ndash;&lt;25%</strong></td><td>&minus;30</td><td>&minus;6</td></tr>
+              <tr><td><strong>0 PP</strong></td><td>Exhausted</td><td>Cannot activate powers</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          At <strong>40 maximum PP</strong>, the bands are <strong>30&ndash;40</strong> (0),
+          <strong>20&ndash;29</strong> (&minus;2), <strong>10&ndash;19</strong> (&minus;4),
+          <strong>1&ndash;9</strong> (&minus;6), and <strong>0</strong> (exhausted). Record the thresholds on the
+          character sheet. Exact 75%, 50%, and 25% boundaries use the less severe band.
+        </p>
+
+        <div class="callout">
+          <strong>Activation Check (Proposed):</strong> Roll
+          <code>1d20 + governing ability bonus + proficiency bonus + exhaustion modifier</code> against
+          <code>DC 10 + power level</code>. Apply the penalty <em>before</em> spending PP. As a playtest starting
+          point, pay the PP even if the check fails.<br />
+          <em>Example:</em> At 15/40 PP, a level 4 power has DC 14. With +4 ability, +4 proficiency, and &minus;4
+          exhaustion, the player needs a <strong>10 or higher</strong>. Whether all powers require checks, and whether
+          the penalty also affects attack rolls or save DCs, remains open&mdash;avoid applying it twice to the same
+          activation.
+        </div>
+
+        <h3>4. Traditions</h3>
+        <p>
+          The governing abilities and class mechanics below are suggestions. A class can share a power with another
+          class while expressing it differently.
+        </p>
+        <ul>
+          <li><strong>Psion or Mentalist (Full Progression &mdash; Suggested Stat: Intelligence):</strong> Themes include
+            <em>telepathy, clairsentience, psychokinesis, psychometabolism, psychoportation,</em> and <em>mental
+            defence</em>. Consider Psion as the broad class and Mentalist as a specialist.</li>
+          <li><strong>Zen Monk (Ki Progression &mdash; Suggested Stat: Wisdom, Pool = <code>WIS bonus &times; &frac12;
+            level</code>):</strong> Uses a <strong>5.5e Ki / Focus Point model</strong> instead of a spell list. Themes
+            include <em>body, movement, awareness, empowered strikes, breath,</em> and <em>spirit</em>. Only
+            <strong>base AC</strong> (Unarmored Defense), <strong>open-hand damage</strong>, <strong>movement
+            rate</strong>, and <strong>skills</strong> operate without Ki; every other monk ability requires spending
+            Ki, making an activation check (<code>DC 10 + Ki cost</code>), and suffering Power Exhaustion penalties as
+            the pool drains. <em>(Distinct from the <strong>Warrior Monk</strong>, an unarmed fighter specialist that
+            uses no Ki.)</em></li>
+          <li><strong>Ninja / Shinobi (Ki Progression &mdash; Suggested Stat: Wisdom or Intelligence, Pool =
+            <code>stat bonus &times; &frac12; level</code>):</strong> A <strong>monk&ndash;assassin hybrid</strong>
+            combining Ki arts with <strong>poisons</strong> and <strong>unusual clan weapons</strong> (<em>ninjato,
+            shuko, shuriken, blowgun, kusarigama, garrote, metsubushi, smoke bombs</em>). Themes include <em>shadow,
+            infiltration, breath, agility, misdirection,</em> and <em>lethal strikes</em>. Base AC, unarmed strikes,
+            movement, skills, Backstab, poisons, and unusual weapons work without Ki; all <em>Shinobi Ki Arts</em>
+            require Ki, an activation roll, and suffer Power Exhaustion.</li>
+          <li><strong>Divine Channeler (Full Progression &mdash; Suggested Stat: Wisdom):</strong> The <em>Book of
+            Prayers</em> covers blessings and protection; other proposed books cover <em>Restoration, Revelations,
+            Invocations, Summoning,</em> and <em>Curses</em>. A deity may restrict or expand access to particular
+            powers.</li>
+          <li><strong>Spellfire Caster (Full Progression &mdash; Suggested Stat: Constitution or Charisma):</strong>
+            Themes include <em>absorption, projection, conversion, protection, release,</em> and <em>overload</em>. A
+            separate stored-spellfire reserve is an optional design direction; if adopted, specify capacity, decay,
+            release, and consequences before playtesting.</li>
+          <li><strong>Bard (Half Progression &mdash; Suggested Stat: Charisma):</strong> Themes include <em>inspiration,
+            discord, charm, memory, resonance,</em> and <em>glamour</em>. Sustained performance could distinguish some
+            powers. Ordinary music and training remain available without PP.</li>
+        </ul>
+
+        <h3>5. Candidate Powers by Level</h3>
+        <p>
+          Starting candidates using familiar D&amp;D spell names and their 2014 spell levels where possible. Class
+          access is proposed for FifEd; a spell listed under a new class requires an explicit decision about components,
+          concentration, and saves. Custom options are marked. This is a candidate catalogue, separate from the smaller
+          number of powers a character knows.
+        </p>
+
+        <h4>Psion &mdash; Full Progression</h4>
+        <ul>
+          <li><strong>Level 1:</strong> <em>Dissonant Whispers</em> (mental assault); <em>Tasha's Hideous Laughter</em> (mental disruption).</li>
+          <li><strong>Level 2:</strong> <em>Detect Thoughts</em> (telepathy); <em>Mind Spike</em> (psychic tracking and damage).</li>
+          <li><strong>Level 3:</strong> <em>Clairvoyance</em> (remote perception); <em>Sending</em> (mental communication).</li>
+          <li><strong>Level 4:</strong> <em>Confusion</em> (mental disruption); <em>Dimension Door</em> (short-range transit).</li>
+          <li><strong>Level 5:</strong> <em>Telekinesis</em> (psychokinesis); <em>Rary's Telepathic Bond</em> (mental communication).</li>
+          <li><strong>Level 6:</strong> <em>Mass Suggestion</em> (mental influence); <em>True Seeing</em> (enhanced perception).</li>
+          <li><strong>Level 7:</strong> <em>Plane Shift</em> (planar transit); <em>Project Image</em> (remote projection, adapted as a mental image).</li>
+        </ul>
+
+        <h4>Zen Monk &mdash; Ki Abilities (5.5e Model)</h4>
+        <p class="small-note">
+          Rather than a leveled spell list, the Zen Monk fuels monastic abilities with <strong>Ki</strong>
+          (<code>WIS bonus &times; &frac12; level</code>). <strong>Base AC, open-hand damage, movement rate, and
+          skills</strong> remain always-on; every ability below requires Ki, an activation check
+          (<code>DC 10 + Ki cost</code>), and suffers Power Exhaustion penalties. <em>(Costs below are playtest
+          starting points.)</em>
+        </p>
+        <ul>
+          <li><strong>1 Ki (Core Techniques):</strong> <em>Flurry of Blows</em> (extra unarmed strikes);
+            <em>Patient Defense</em> (Disengage / Dodge); <em>Step of the Wind</em> (Dash / Disengage and doubled jump);
+            <em>Deflect Attacks</em> (reduce and redirect incoming strike); <em>Slow Fall</em> (mitigate falling damage);
+            <em>Stunning Strike</em> (CON save or Stunned).</li>
+          <li><strong>2 Ki (Adept Techniques):</strong> <em>Acrobatic Movement</em> (run along vertical surfaces and
+            across liquids); <em>Self-Restoration</em> (end Charmed, Frightened, or Poisoned); <em>Deflect Energy</em>
+            (deflect non-physical damage); <em>Disciplined Survivor</em> (reroll a failed saving throw).</li>
+          <li><strong>3 Ki (Master Techniques):</strong> <em>Heightened Focus</em> (upgraded Flurry, Patient Defense,
+            or Step of the Wind); <em>Superior Defense</em> (resistance to all damage except Force for 1 minute).</li>
+          <li><strong>4&ndash;5 Ki (Grandmaster Techniques):</strong> <em>Quivering Palm</em> (delayed lethal
+            vibrations); <em>Empty Body / Astral Projection</em> (invisibility or planar spirit travel).</li>
+        </ul>
+
+        <h4>Ninja / Shinobi &mdash; Shinobi Ki Arts (Warrior of Shadow Model)</h4>
+        <p class="small-note">
+          Monk&ndash;assassin hybrid drawing its core Ki progression from the <strong>5.5e Warrior of Shadow</strong>
+          before layering on poisons, unusual clan weapons, and stealth gear (<em>tabi</em> footwear, <em>shuko</em>
+          climbing claws, <em>metsubushi</em>). Uses <strong>Ki</strong>
+          (<code>WIS or INT bonus &times; &frac12; level</code>). Every Shinobi Ki Art below requires Ki, an activation
+          check (<code>DC 10 + Ki cost</code>), and suffers Power Exhaustion penalties (no free cantrips). <em>(Costs
+          and level unlocks below are playtest starting points.)</em>
+        </p>
+        <ul>
+          <li><strong>1 Ki &mdash; Shadow Arts &amp; Basics:</strong>
+            <em>Darkness</em> (conjure movable darkness within 60 ft that you can see through, no components);
+            <em>Shadowy Figments</em> (<em>Minor Illusion</em>-style sensory misdirection);
+            <em>Shadow Sight</em> (60 ft Darkvision, or +60 ft to existing Darkvision);
+            <em>Breath Control</em> (hold breath 1 round per level);
+            <em>Wall-Cling &amp; Slow Fall</em> (cling to sheer walls or negate fall damage near a surface).</li>
+          <li><strong>1&ndash;2 Ki &mdash; Shadow Step &amp; Infiltration:</strong>
+            <em>Shadow Step</em> (1 Ki: teleport up to 60 ft from Dim Light/Darkness to Dim Light/Darkness and gain
+            <strong>Advantage</strong> on your next melee strike this turn);
+            <em>Improved Shadow Step</em> (2 Ki: ignore the Dim Light/Darkness requirement and make an immediate
+            unarmed or clan-weapon strike on arrival);
+            <em>Water Stride</em> (2 Ki: run across calm liquids);
+            <em>Poison Purge</em> (2 Ki: end Poisoned or Charmed condition);
+            <em>Deflect Missile</em> (1 Ki: turn aside an incoming projectile).</li>
+          <li><strong>3 Ki &mdash; Cloak of Shadows (Master Art):</strong>
+            While in Dim Light or Darkness, shroud yourself in shadow for 1 minute (ends if Incapacitated or if you
+            end your turn in Bright Light), gaining <strong>Invisibility</strong>, <strong>Partially
+            Incorporeal</strong> movement (move through occupied spaces as difficult terrain), and <strong>Shadow
+            Flurry</strong> (use <em>Flurry of Blows</em> without spending additional Ki).</li>
+        </ul>
+
+        <h4>Ninja / Shinobi &mdash; Shinobi Ki Arts (Warrior of Shadow Model)</h4>
+        <p class="small-note">
+          Monk&ndash;assassin hybrid drawing its core Ki progression from the <strong>5.5e Warrior of Shadow</strong>
+          before layering on poisons, unusual clan weapons, and stealth gear (<em>tabi</em> footwear, <em>shuko</em>
+          climbing claws, <em>metsubushi</em>). Uses <strong>Ki</strong>
+          (<code>WIS or INT bonus &times; &frac12; level</code>). Every Shinobi Ki Art below requires Ki, an activation
+          check (<code>DC 10 + Ki cost</code>), and suffers Power Exhaustion penalties (no free cantrips). <em>(Costs
+          and level unlocks below are playtest starting points.)</em>
+        </p>
+        <ul>
+          <li><strong>1 Ki &mdash; Shadow Arts &amp; Basics:</strong>
+            <em>Darkness</em> (conjure movable darkness within 60 ft that you can see through, no components);
+            <em>Shadowy Figments</em> (<em>Minor Illusion</em>-style sensory misdirection);
+            <em>Shadow Sight</em> (60 ft Darkvision, or +60 ft to existing Darkvision);
+            <em>Breath Control</em> (hold breath 1 round per level);
+            <em>Wall-Cling &amp; Slow Fall</em> (cling to sheer walls or negate fall damage near a surface).</li>
+          <li><strong>1&ndash;2 Ki &mdash; Shadow Step &amp; Infiltration:</strong>
+            <em>Shadow Step</em> (1 Ki: teleport up to 60 ft from Dim Light/Darkness to Dim Light/Darkness and gain
+            <strong>Advantage</strong> on your next melee strike this turn);
+            <em>Improved Shadow Step</em> (2 Ki: ignore the Dim Light/Darkness requirement and make an immediate
+            unarmed or clan-weapon strike on arrival);
+            <em>Water Stride</em> (2 Ki: run across calm liquids);
+            <em>Poison Purge</em> (2 Ki: end Poisoned or Charmed condition);
+            <em>Deflect Missile</em> (1 Ki: turn aside an incoming projectile).</li>
+          <li><strong>3 Ki &mdash; Cloak of Shadows (Master Art):</strong>
+            While in Dim Light or Darkness, shroud yourself in shadow for 1 minute (ends if Incapacitated or if you
+            end your turn in Bright Light), gaining <strong>Invisibility</strong>, <strong>Partially
+            Incorporeal</strong> movement (move through occupied spaces as difficult terrain), and <strong>Shadow
+            Flurry</strong> (use <em>Flurry of Blows</em> without spending additional Ki).</li>
+        </ul>
+
+        <h4>Divine Channeler &mdash; Full Progression</h4>
+        <ul>
+          <li><strong>Level 1:</strong> <em>Bless</em> (prayer); <em>Cure Wounds</em> (restoration); <em>Protection from Evil and Good</em> (warding).</li>
+          <li><strong>Level 2:</strong> <em>Lesser Restoration</em> (cleansing); <em>Augury</em> (revelation).</li>
+          <li><strong>Level 3:</strong> <em>Revivify</em> (life restoration); <em>Spirit Guardians</em> (divine invocation).</li>
+          <li><strong>Level 4:</strong> <em>Death Ward</em> (preservation); <em>Divination</em> (revelation).</li>
+          <li><strong>Level 5:</strong> <em>Commune</em> (divine answers); <em>Raise Dead</em> (restoration); <em>Geas</em> (divine binding).</li>
+          <li><strong>Level 6:</strong> <em>Heal</em> (restoration); <em>Word of Recall</em> (return to a sacred refuge).</li>
+          <li><strong>Level 7:</strong> <em>Resurrection</em> (restoration); <em>Divine Word</em> (divine authority).</li>
+        </ul>
+
+        <h4>Spellfire Caster &mdash; Full Progression</h4>
+        <ul>
+          <li><strong>Level 1:</strong> <em>Absorb Elements</em> (limited elemental absorption); <em>Magic Missile</em> (energy projection).</li>
+          <li><strong>Level 2:</strong> <em>Scorching Ray</em> (projection); <em>Melf's Acid Arrow</em> (lingering energy, optional).</li>
+          <li><strong>Level 3:</strong> <em>Fireball</em> (area release); <em>Counterspell</em> (interrupt magic; absorption requires a custom rule).</li>
+          <li><strong>Level 4:</strong> <em>Fire Shield</em> (protective mantle); <em>Wall of Fire</em> (sustained projection).</li>
+          <li><strong>Level 5:</strong> <em>Bigby's Hand</em> (shaped force); <em>Dawn</em> (sustained radiant release).</li>
+          <li><strong>Level 6:</strong> <em>Sunbeam</em> (repeated release); <em>Disintegrate</em> (focused destructive energy).</li>
+          <li><strong>Level 7:</strong> <em>Delayed Blast Fireball</em> (stored energy release); <em>Prismatic Spray</em> (varied energy projection).</li>
+        </ul>
+        <p class="small-note">
+          <em>Custom candidates:</em> <strong>Spell Absorption</strong>, <strong>Stored Release</strong>, and
+          <strong>Overload</strong>. <em>Counterspell</em> and <em>Dispel Magic</em> do not ordinarily grant energy to
+          the caster; any conversion to stored spellfire needs its own rules.
+        </p>
+
+        <h4>Bard &mdash; Half Progression</h4>
+        <ul>
+          <li><strong>Level 1:</strong> <em>Heroism</em> (inspiration); <em>Dissonant Whispers</em> (discord); <em>Charm Person</em> (charm).</li>
+          <li><strong>Level 2:</strong> <em>Shatter</em> (resonance); <em>Suggestion</em> (influence); <em>Invisibility</em> (glamour).</li>
+          <li><strong>Level 3:</strong> <em>Hypnotic Pattern</em> (fascination); <em>Fear</em> (emotional influence); <em>Sending</em> (communication).</li>
+          <li><strong>Level 4:</strong> <em>Compulsion</em> (influence); <em>Greater Invisibility</em> (glamour).</li>
+          <li><strong>Level 5:</strong> <em>Modify Memory</em> (memory); <em>Synaptic Static</em> (disruption); <em>Geas</em> (binding).</li>
+        </ul>
+
+        <h3>6. Designing Powers</h3>
+        <p>
+          Use a consistent entry for each power: <strong>name</strong>, <strong>class</strong>, <strong>theme</strong>,
+          <strong>level</strong>, <strong>PP cost</strong>, <strong>activation time</strong>, <strong>range</strong>,
+          <strong>target</strong>, <strong>duration</strong>, <strong>concentration</strong>, <strong>save or
+          attack</strong>, <strong>effect</strong>, and any <strong>augmentation</strong>. Existing spell descriptions
+          can serve as references during playtesting.
+        </p>
+        <div class="callout">
+          <strong>Example Design &mdash; Telekinetic Push</strong> <em>(Psion, Level 1, 1 PP):</em> As an action,
+          attempt to move a nearby creature a short distance on a failed Strength save. Define range, size limit, and
+          distance during balancing. An augmented version may increase distance or affect larger targets.
+        </div>
+        <p>
+          A <strong>discipline</strong> can group related powers for browsing or learning. The default known-power
+          count tracks individual powers; if learning a whole discipline grants multiple powers, recalculate the
+          progression.
+        </p>
+
+        <h3>7. Playtest Questions</h3>
+        <div class="placeholder-box">
+          <strong>Open Playtest &amp; Balancing Items:</strong>
+          <ul>
+            <li>Measure how many powers are used per encounter and per rest. Test exhaustion penalties at low levels,
+              where 1 PP can cross a threshold, and check whether a failed activation feels too costly.</li>
+            <li>Compare full and half progression at equal character levels. Decide whether Bard should also use the
+              half-level PP pool (<code>stat &times; &frac12; level</code>), settle Bard's level 1 access, and test the
+              effect of increasing the governing stat on total PP.</li>
+            <li>Playtest <strong>Zen Monk Ki</strong> costs, activation DCs (<code>DC 10 + Ki cost</code>), and
+              <code>&frac12; level</code> rounding (ceiling at Lv 1 vs. floor starting at Lv 2), checking whether
+              requiring a roll + exhaustion on defensive reactions (<em>Deflect Attacks, Slow Fall</em>) feels tense or
+              too punishing.</li>
+            <li>Set rules for saving throws, concentration, interruptions, and magic resistance. Decide whether power
+              use counts as spellcasting for countering and suppression.</li>
+            <li>Resolve whether <strong>Spellfire</strong> can gain PP from absorption while preventing unlimited
+              recycling.</li>
+          </ul>
+        </div>
+
+        <h3>Sources &amp; Influences</h3>
+        <ul>
+          <li><strong>Wizards of the Coast, <em>Unearthed Arcana: The Mystic Class</em> (2017):</strong> Source for the
+            point pool, expenditure limit, and discipline structure.
+            (<a href="https://media.wizards.com/2017/dnd/downloads/UAMystic3.pdf" target="_blank" rel="noopener">UAMystic3.pdf</a>)</li>
+          <li><strong>Rolemaster Standard System, <em>Power Point Exhaustion</em>:</strong> Source for the
+            percentage-based casting modifiers.
+            (<a href="https://skippern.github.io/iRoleMaster.help/Contents/Resources/books/5500.html" target="_blank" rel="noopener">iRoleMaster Help</a>)</li>
+          <li><strong>D&amp;D Beyond, <em>Spell Descriptions</em>:</strong> Reference for spell names and effects
+            (2014 versions as the intended baseline for candidate levels).
+            (<a href="https://www.dndbeyond.com/sources/dnd/basic-rules-2014/spells" target="_blank" rel="noopener">Basic Rules 2014 Spells</a>)</li>
+        </ul>
       </section>
 
       <footer class="chapter-footer">

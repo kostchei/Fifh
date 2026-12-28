@@ -83,23 +83,36 @@ After 10th level, a Magic-User gains `+1` hit point per level instead of rolling
 
 ## Saving Throws
 
-Each class rates its saving throws by ability as Strong, Medium, or Weak.
+Each class rates its saving throws by ability as **Strong**, **Medium**, or **Weak** (two abilities each).
 
-| Save Affinity | Proficiency Applied |
-|---|---|
-| Strong | Full proficiency |
-| Medium | Half proficiency |
-| Weak | No proficiency |
+**Saving Throw Formula:** `Proficiency Contribution + Level Bonus + Ability Modifier`
+- **Proficiency Contribution** (using the D&D 2024 proficiency bonus: `+2` at Lv 1–4, `+3` at Lv 5–8, `+4` at Lv 9–12, `+5` at Lv 13–16, `+6` at Lv 17–20):
+  - **Strong** saves add **full proficiency** (`+2` → `+6`).
+  - **Medium** saves add **half proficiency, rounded down** (`+1` → `+3`).
+  - **Weak** saves add **no proficiency** (`+0`).
+- **Level Bonus:** All characters add `+1` every 5 levels (`+0` at Lv 1–4, `+1` at Lv 5–9, `+2` at Lv 10–14, `+3` at Lv 15–19, `+4` at Lv 20+).
+- **Ability Modifier:** Add the relevant ability score modifier to the total.
 
-All characters also add the following level-based saving throw bonus.
+| Save Group | Proficiency Contribution | Level Bonus (Lv 1→20) | Total Class Bonus (Lv 1→20) |
+|---|---|---:|---:|
+| Strong (2 stats) | Full proficiency (`+2` → `+6`) | `+0` → `+4` | `+2` → `+10` (+ stat mod) |
+| Medium (2 stats) | Half proficiency, rounded down (`+1` → `+3`) | `+0` → `+4` | `+1` → `+7` (+ stat mod) |
+| Weak (2 stats) | None (`+0`) | `+0` → `+4` | `+0` → `+4` (+ stat mod) |
 
-| Character Level | Saving Throw Bonus |
-|---:|---:|
-| 1-4 | +0 |
-| 5-9 | +1 |
-| 10-14 | +2 |
-| 15-19 | +3 |
-| 20+ | +4 |
+### Saving Throw Progression (Levels 1–20)
+
+*(Only levels where at least one bonus changes are shown. Add the relevant ability modifier to all totals.)*
+
+| Level | Strong | Medium | Weak |
+|---|---:|---:|---:|
+| 1–4 | +2 | +1 | +0 |
+| 5–8 | +4 | +2 | +1 |
+| 9 | +5 | +3 | +1 |
+| 10–12 | +6 | +4 | +2 |
+| 13–14 | +7 | +4 | +2 |
+| 15–16 | +8 | +5 | +3 |
+| 17–19 | +9 | +6 | +3 |
+| 20 | +10 | +7 | +4 |
 
 ### Fighter Saving Throws
 

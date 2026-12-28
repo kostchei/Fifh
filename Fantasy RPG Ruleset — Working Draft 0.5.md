@@ -32,9 +32,40 @@ Design status: Confirmed core rules appear in Sections 1–5 and 7\. Section 6 r
 
 # 3\. Saving Throws
 
-Saving throws are rolled by ability score using three class-assigned progression tracks. Each class receives **\+2** in two stats (Strong / Primary), **\+1** in two stats (Medium), and **\+0** in two stats (Weak). All three tracks improve by **\+1 every five levels** (levels 5, 10, 15, 20, 25, etc.).
+Saving throws are rolled by ability score using three class-assigned progression tracks (**Strong**, **Medium**, and **Weak**), with two abilities assigned to each track.
 
-| Class | Strong (+2 Base) | Medium (+1 Base) | Weak (+0 Base) |
+**Saving Throw Formula:** `Proficiency Contribution + Level Bonus + Ability Modifier`
+- **Proficiency Bonus** follows the standard progression (`+2` at Lv 1–4, `+3` at Lv 5–8, `+4` at Lv 9–12, `+5` at Lv 13–16, `+6` at Lv 17–20):
+  - **Strong** saves add **full proficiency** (`+2` → `+6`).
+  - **Medium** saves add **half proficiency, rounded down** (`+1` → `+3`).
+  - **Weak** saves add **no proficiency** (`+0`).
+- **Level Bonus:** All characters add `+1` to all saving throws every 5 levels (`+0` at Lv 1–4, `+1` at Lv 5–9, `+2` at Lv 10–14, `+3` at Lv 15–19, `+4` at Lv 20+).
+- **Ability Modifier:** Add the relevant ability score modifier to the result.
+
+| Save Group | Proficiency Contribution | Level Bonus (Lv 1→20) | Total Class Bonus (Lv 1→20) |
+| :---- | :---- | :---: | :---: |
+| **Strong** (2 stats) | Full proficiency (`+2` → `+6`) | `+0` → `+4` | **+2 → +10** *(+ stat mod)* |
+| **Medium** (2 stats) | Half proficiency, rounded down (`+1` → `+3`) | `+0` → `+4` | **+1 → +7** *(+ stat mod)* |
+| **Weak** (2 stats) | None (`+0`) | `+0` → `+4` | **+0 → +4** *(+ stat mod)* |
+
+## Saving Throw Progression Chart (Levels 1–20)
+
+*(Only levels where at least one bonus changes are shown; bonuses remain unchanged on unlisted levels. Add the relevant ability modifier to all totals.)*
+
+| Level | Strong | Medium | Weak |
+| :---: | :---: | :---: | :---: |
+| **1–4** | **+2** | **+1** | **+0** |
+| **5–8** | **+4** | **+2** | **+1** |
+| **9** | **+5** | **+3** | **+1** |
+| **10–12** | **+6** | **+4** | **+2** |
+| **13–14** | **+7** | **+4** | **+2** |
+| **15–16** | **+8** | **+5** | **+3** |
+| **17–19** | **+9** | **+6** | **+3** |
+| **20** | **+10** | **+7** | **+4** |
+
+## Class Saving Throw Assignments
+
+| Class | Strong (Full Prof) | Medium (Half Prof) | Weak (No Prof) |
 | :---- | :---- | :---- | :---- |
 | **Fighter / Cavalier / Bushi / Mamluk** | Strength, Constitution | Dexterity, Charisma | Intelligence, Wisdom |
 | **Samurai** | Strength, Wisdom | Constitution, Charisma | Dexterity, Intelligence |
@@ -52,26 +83,39 @@ Saving throws are rolled by ability score using three class-assigned progression
 | **Rogue (Thief) / Assassin / Ninja / Holy Slayer** | Dexterity, Intelligence | Strength, Constitution | Wisdom, Charisma |
 | **Yakuza / Barber** | Dexterity, Charisma | Intelligence, Constitution | Strength, Wisdom |
 | **Sage** | Intelligence, Wisdom | Constitution, Charisma | Strength, Dexterity |
-| **Magic-User / Wu Jen / Evoker / Dark Magist / Defiler / Necromancer / Alchemist / Ghul Lord** | Intelligence, Wisdom | Constitution, Charisma | Strength, Dexterity |
+| **Magic-User / Wu Jen / Evoker / Maleficant / Defiler / Necromancer / Alchemist / Ghul Lord** | Intelligence, Wisdom | Constitution, Charisma | Strength, Dexterity |
 | **Illusionist / Zakharan Elemental Mage** | Intelligence, Dexterity | Wisdom, Charisma | Strength, Constitution |
 | **Mentalist** | Intelligence, Charisma | Wisdom, Constitution | Strength, Dexterity |
 | **Sha'ir / Sorcerer / Warlock / Spellfire Caster** | Charisma, Constitution | Dexterity, Wisdom | Strength, Intelligence |
 
 # 4\. Unified Proficiency & Complete Master Skill List
 
-Class combat accuracy, roll-to-cast bonuses, and trained skills share four diminishing-bracket progression tracks with hard caps:
+## Combat & Spellcasting Advancement
 
-| Tier | Bracket 1 (Lv 1–10) | Bracket 2 (Lv 11–20) | Bracket 3 (Lv 21+) | Hard Cap | Primary Applications |
-| :---- | :---- | :---- | :---- | :---- | :---- |
-| **Specialised** | \+1 / lv | \+2/3 / lv | \+1/2 / lv | **\+20** (Lv 26\) | Fighter, Barbarian & Duelist Combat; Cavalier & Paladin (Weapons of Choice); Magic-User & Specialist Wizard Spellcasting |
-| **Expert** | \+2/3 / lv | \+1/2 / lv | \+1/3 / lv | **\+15** (Lv 29\) | Cleric & Druid Combat & Spellcasting; Ranger, The Open Hand (Monk), Bandit & Cavalier/Paladin (other melee) Combat; Thief/Assassin core skills; Sage focal specialties |
-| **Skilled** | \+1/2 / lv | \+1/3 / lv | \+1/3 / lv | **\+10** (Lv 26\) | Thief, Assassin & Bard Combat; general trained class skills; Sage secondary-domain specialty |
-| **Basic** | \+1/3 / lv | \+1/3 / lv | — | **\+6** (Lv 19\) | Sage, Magic-User & Specialist Wizard Combat; Cavalier & Paladin (ranged & peasant polearms); background & aging skills; class lore baselines |
+Class combat accuracy (to-hit) and roll-to-cast spellcasting bonuses use **linear progression with no diminishing returns**, topping out at **20th level** (fractions round down; only integer bonuses are added to rolls):
+
+| Track | Rate | Max (Lv 20\) | Combat Applications | Spellcasting Applications |
+| :---- | :---- | :---- | :---- | :---- |
+| **Specialised** | \+1 / lv | **\+20** | Fighter, Barbarian, Duelist (blades), Samurai, Bushi, Kensai (chosen weapon), Mamluk, Corsair, Desert Rider; Cavalier & Paladin (Weapons of Choice) | Magic-User, Specialist Wizards, Sorcerer, Warlock, Evoker, Maleficant, Wu Jen, Sha'ir, Ghul Lord, Zakharan Elemental Mage |
+| **Expert** | \+2/3 / lv | **\+13** | Cleric, Druid, Ranger, The Open Hand (Monk), Bandit, Sohei, Faris; Cavalier & Paladin (other melee) | Cleric & Druid |
+| **Skilled** | \+1/2 / lv | **\+10** | Thief, Assassin, Bard, Yakuza, Ninja, Barber; Duelist (other weapons) | — |
+| **Basic** | \+1/3 / lv | **\+6** | Magic-User, Specialist Wizards, Sorcerer, Warlock, Evoker, Maleficant, Wu Jen, Sha'ir, Sage, Ghul Lord, Zakharan Elemental Mage; Cavalier & Paladin (ranged & peasant polearms); Kensai (other weapons) | — |
+
+## Trained Skill Proficiency Tracks
+
+Trained skills (other than Combat and Spellcasting) use four linear progression tracks with **no diminishing returns**, topping out at **20th level** (fractions round down; **Thieves** may continue advancing their core thief **Specialised** skills beyond 20th level):
+
+| Tier | Rate | Max (Lv 20\) | Primary Applications |
+| :---- | :---- | :---- | :---- |
+| **Specialised** | \+1 / lv | **\+20** | Thief core skills (*Pick Pockets, Open Locks, Find/Remove/Set Traps, Move Silently, Hide in Shadows, Climb Walls* — may advance beyond Lv 20) |
+| **Expert** | \+2/3 / lv | **\+13** | Assassin core skills; Monk *Acrobatics* & *Athletics*; Sage focal specialties; class-specific specialist skills |
+| **Skilled** | \+1/2 / lv | **\+10** | General trained class skills; Sage secondary-domain specialty |
+| **Basic** | \+1/3 / lv | **\+6** | Background & aging skills; class lore baselines |
 
 ## Skill Stacking Rules
 
-* **Background \+ Class Stacking:** Class skill proficiencies stack with background and aging **Basic** skills (stepping Basic up to Skilled, or Skilled up to Expert where permitted by class ceiling).  
-* **Class-Locked Tracks:Combat** and **Spellcasting** progressions are determined strictly by class features and cannot be acquired or upgraded via background or aging skill picks.
+* **Background \+ Class Stacking:** Class skill proficiencies stack with background and aging **Basic** skills (stepping **Basic** up to **Skilled**, **Skilled** up to **Expert**, or **Expert** up to **Specialised** where permitted by class ceiling).  
+* **Class-Locked Tracks:** **Combat** and **Spellcasting** progressions are determined strictly by class features and cannot be acquired or upgraded via background or aging skill picks.
 
 ## Part A: Adventuring, Subterfuge, Wilderness, Social & Trade Skills
 
@@ -146,9 +190,9 @@ All primary arcane casters are **Specialised** in Spellcasting, **Basic** in Com
 | **Book of Prayers** | Faith roll-to-cast | Cleric, Paladin, Shukenja, Hakima, Sohei, Faris | *You ask, and your god may refuse.* |
 | **Book of Secrets** | Stonetop Arcana | Druid, Kahin, Ranger, Necromancer | *You find magic, then pay to unlock it.* |
 | **Book of Disciplines** | Rolemaster Power Points | Mentalist, Divine Channeler, Spellfire Caster, Bard | *You train in set paths and tire as you draw on them.* |
-| **Book of Birthrights** | 5e spell slots | Sorcerer | *You were born with it.* |
+| **Book of Sorcery** | 5e spell slots | Sorcerer | *You were born with it.* |
 | **Book of Fickle Arts** | Shadowdark roll-to-cast | Illusionist, Alchemist, Diviner, Zakharan Elemental Mage | *It works until it doesn't.* |
-| **Book of Ruin** | Charge & Backlash | Evoker, Dark Magist, Defiler, Ghul Lord | *Power builds until it ruins your enemy or you.* |
+| **Book of Ruin** | Charge & Backlash | Evoker, Maleficant, Defiler, Ghul Lord | *Power builds until it ruins your enemy or you.* |
 | **Book of Pacts** | Patron Debt | Warlock (including Sha'ir & Dark Sun Templar) | *You borrowed it, and the debt will be called in.* |
 
 ### 1. Book of Memory *(Vancian)*
@@ -178,16 +222,22 @@ All primary arcane casters are **Specialised** in Spellcasting, **Basic** in Com
 * **Mentalist \[Enchantment\], Divine Channeler & Spellfire Caster (Cap 7th):** Full Power Point progression.
 * **Bard (Cap 3rd, starts Lv 2):** **Slow-progression** Power Point casting.
 
-### 5. Book of Birthrights *(5e Spell Slots)*
+### 5. Book of Sorcery *(5e Spell Slots)*
 *You were born with it.*
-* **Sorcerer \[Abjuration & Air\] (Cap 7th):** Uses **5e spell slots** (capped at 7th level) and chooses a **Sorcerous Origin (Subclass)** at Level 1:
-  * **Draconic Bloodline (Draconic Sorcery):** Dragon-blooded resilience (natural scales/extra vitality) and elemental affinity.
-  * **Wild Magic:** Chaotic surges, Tides of Chaos, and fate-bending rolls.
-  * **Storm Sorcery:** Air, wind, and lightning mastery with tempestuous mobility.
-  * **Shadow Magic:** Shadowfell lineage with darkvision, death-warding, and Hound of Ill Omen.
+* Standalone class book: [`Classes/Sorcerer.md`](Classes/Sorcerer.md).
+* **Sorcerer \[Illusion, Abjuration & Conjuration (Air)\] (Cap 7th):** Uses **5e spell slots** (capped at 7th level), **Font of Magic / Metamagic**, links to ***Grim Hollow* Transformations** (except *Lunar Sorcery*, which controls its bloodline through the Towers of High Sorcery), and chooses a **Sorcerous Origin (Subclass)** at Level 1:
+  * **Draconic Bloodline (Draconic Sorcery):** Dragon-blooded resilience (natural scales/extra vitality), elemental affinity, and Draconic Spells (can choose from **Primordial** Transformation).
+  * **Wild Magic:** Chaotic Feywild surges, Tides of Chaos, and fate-bending rolls (no extra Origin spells; **Fey** Transformation).
+  * **Storm Sorcery:** Air, wind, and lightning mastery with tempestuous mobility (**Primordial [Air]** Transformation — *Elemental Surge* only, no dual option).
+  * **Frost Sorcery:** Primordial winter and rime wards (**Primordial [Water]** Transformation — *Elemental Surge* only, no dual option).
+  * **Shadow Magic:** Shadowfell lineage with darkvision, death-warding, Hound of Ill Omen, and Shadow Spells (must choose **Spectre** or **Hag** Transformation).
   * **Divine Soul:** Celestial or planar bloodline granting access to Cleric prayers alongside Sorcerer spells.
-  * **Aberrant Mind (Aberrant Sorcery):** Far-Realm psionic telepathy and mind-warping spells.
-  * **Lunar Sorcery:** Shifting Full, New, and Crescent moon phases granting phase-bound spell sets.
+  * **Aberrant Mind (Aberrant Sorcery):** Far-Realm psionic telepathy and Psionic Spells (**Aberrant Horror** Transformation).
+  * **Haunted:** Restless-spirit sorcery (must choose **Lich** or **Spectre** Transformation).
+  * **Hungering Dark:** Void-devouring sorcery (must choose **Aberration** or **Ooze** Transformation).
+  * **Skinshifter:** Feral shapeshifting bloodline (**Lycanthrope** Transformation — must start with it at Level 1).
+  * **Wretched Bloodline:** Cursed undead-tainted lineage (must choose **Ghoul**, **Spectre**, or **Vampire** Transformation).
+  * **Lunar Sorcery:** Alignment-bound Three Moons / Towers of High Sorcery—**Full Moon / Solinari** (Good: White Robes, Abjuration & chosen Divination bonus spells), **Crescent Moon / Lunitari** (Neutral: Red Robes, Illusion & chosen Transmutation bonus spells), or **New Moon / Nuitari** (Evil: Black Robes, chosen Enchantment & Necromancy bonus spells); **cannot** obtain a Transformation.
 
 ### 6. Book of Fickle Arts *(Shadowdark Roll-to-Cast)*
 *It works until it doesn't.*
@@ -199,9 +249,9 @@ All primary arcane casters are **Specialised** in Spellcasting, **Basic** in Com
 
 ### 7. Book of Ruin *(Charge & Backlash)*
 *Power builds until it ruins your enemy or you.*
-* Standalone class book: [`Classes/Evoker-and-Dark-Magist.md`](Classes/Evoker-and-Dark-Magist.md). Uses Shadowdark roll-to-cast paired with a 0–5 **Charge & Backlash** meter—continued volatile casting widens both your Critical Cast range (up to 15–20) and your self-damaging Backlash range (up to 1–6).
+* Standalone class book: [`Classes/Book_of_Ruin.md`](Classes/Book_of_Ruin.md). Uses Shadowdark roll-to-cast paired with a 0–5 **Charge & Backlash** meter—continued volatile casting widens both your Critical Cast range (up to 15–20) and your self-damaging Backlash range (up to 1–6).
 * **Evoker (Cap 7th):** *Combustion* (flame, lightning, force).
-* **Dark Magist (Cap 7th):** *Dark Magic / Dhar* (shadow, frost, curse, soul-siphon).
+* **Maleficant (Cap 7th):** *Dark Magic / Dhar* (shadow, frost, curse, soul-siphon).
 * **Defiler (Cap 7th — *Dark Sun*):** Self-inclusive necrotic/Charisma-save defiling radius paired with the *Ash-Mantle* concentration ritual.
 * **Ghul Lord (Cap 7th — *Al-Qadim*):** Taboo desert necromancer commanding 1 HD/level undead with progressive corruption.
 
@@ -312,10 +362,10 @@ Only four baseline classes gain permanent **Advantage on all d20 rolls** with th
 
 * **Bandit (1d6 Concussion \| Expert Combat):** Light/Medium armor & shields. \+1 to hit and \+1d4 damage when outnumbering 2-to-1 or in Round 1 ambush (may deal nonlethal knockout); 1/encounter *Dirty Trick* (grit/trip, DEX save); **2 attacks at Lv 7**.  
 * **Bard (1d6 Concussion \| Skilled Combat \| Cap 3rd-Lv Spells):** Light armor (no shield); **Charisma Advantage**; **Expert** *Performance & Persuasion*. *Battle Chant / Fascinate* (**1/day** \+ 1/4 levels: allies within 30 ft gain \+1 to hit and Fear saves while chanting). 1st–3rd level **slow-progression Power Point** spells from Lv 2 *(or spell-less* **Warden**: Medium armor/shield, Expert Combat, rumor network).  
-* **Rogue / Thief (1d4 Concussion \| Skilled Combat):** Light armor (no shield); **Dexterity Advantage**; **Expert** in 8 core thief skills; **Basic** *Runes & Ciphers*; *Thieves' Cant*. **Backstab:** Unaware/behind melee strike (or hidden shot \<=30 ft) grants **\+4 to hit** and **x2 weapon die** (Lv 1), **x3** (Lv 5), **x4** (Lv 9), **x5** (Lv 13). *Decipher Script* (Lv 4); *Read Scrolls* (Lv 10, backfire on fail). *(No Uncanny Dodge/Evasion.)*  
+* **Rogue / Thief (1d4 Concussion \| Skilled Combat):** Light armor (no shield); **Dexterity Advantage**; **Specialised** in the 8 core thief skills (*Pick Pockets, Open Locks, Find Traps, Remove Traps, Set Traps, Move Silently, Hide in Shadows,* and *Climb Walls*—which may continue advancing beyond 20th level); **Basic** *Runes & Ciphers*; *Thieves' Cant*. **Backstab:** Unaware/behind melee strike (or hidden shot \<=30 ft) grants **\+4 to hit** and **x2 weapon die** (Lv 1), **x3** (Lv 5), **x4** (Lv 9), **x5** (Lv 13). *Decipher Script* (Lv 4); *Read Scrolls* (Lv 10, backfire on fail). *(No Uncanny Dodge/Evasion.)*  
 * **Assassin (1d4 Concussion \| Skilled Combat):** Light armor (no shield); **Expert** thief skills \+ *Disguise* & *Poisons*; Advantage on *Disguise, Hide, Move Silently* (no blanket DEX Advantage); 1 Weapon Mastery; Backstab (x2\-\>x5); **Lv 3 Death Study:** 3-round unseen study \+ melee Backstab forces CON save or 1d4 direct Wounds.  
 * **Sage (1d4 Concussion \| Basic Combat \| Cap 6th-Lv Spells):** No armor; **Intelligence Advantage**; **Basic** 1 Knowledge Domain, **Expert** 1–2 specialties, **Skilled** 1 cross-domain specialty. \+2 on 10-min+ book inquiry; **1/day** *Held Spell* (Lv 3); \+2 *Monograph* tome (Lv 5); scholarly **Vancian** magic unlocking 1 spell level from research at **Lv 1, 3, 7, 11, 15, and 19** (up to **INT modifier** spells known/researched per spell level; max **1 memorized spell per spell level**; max spell level **`INT − 12`**; research `DC = 5 x spell level`).  
-* **Primary Arcane Casters (1d4 Concussion \| Specialised Spellcasting, Basic Combat):** No armor; governed by Section 5 engines (*Magic-User* \[9th Vancian\], *Illusionist, Necromancer, Alchemist, Diviner, Sorcerer, Mentalist, Spellfire Caster* \[7th cap\]). **Warlock** ([`Classes/Warlock.md`](Classes/Warlock.md)) and **Evoker & Dark Magist** ([`Classes/Evoker-and-Dark-Magist.md`](Classes/Evoker-and-Dark-Magist.md)) each have their own standalone class books.
+* **Primary Arcane Casters (1d4 Concussion \| Specialised Spellcasting, Basic Combat):** No armor; governed by Section 5 engines (*Magic-User* \[9th Vancian\], *Illusionist, Necromancer, Alchemist, Diviner, Mentalist, Spellfire Caster* \[7th cap\]). **Sorcerer** ([`Classes/Sorcerer.md`](Classes/Sorcerer.md)), **Warlock** ([`Classes/Warlock.md`](Classes/Warlock.md)), and **Evoker & Maleficant** ([`Classes/Book_of_Ruin.md`](Classes/Book_of_Ruin.md)) each have their own standalone class books.
 
 ## Part II: 1st Edition *Oriental Adventures* Classes
 
@@ -427,7 +477,7 @@ Eastern / Kara-Tur classes observe **Honor** (dishonorable acts impose \-4 on cl
 * **Kahin — Idol-Priest (1d6 Concussion \| Expert Spellcasting, Skilled Combat \| Cap 7th):** Cloth/leather desert nature-priest; **Expert** *Survival (Desert)* & *Geology*. Sense water/oases & sandstorms within 5 miles (**1/day**); sun/sand/stone/beast magic via ancient idols as a **lower-speed Stonetop Arcana** user; **Lv 7 Desert Beast Form** (2/day hawk, jackal, or serpent).  
 * **Rawun — Poet of Fate (1d6 Concussion \| Skilled Combat \| Cap 3rd-Lv Spells):** **Expert** *Performance (Poetry), History, Law & Heraldry* (trades blanket CHA Advantage for the *Evil Eye*). **1/day** (+1/4 levels) *Verse of Fate*: grant allies within 30 ft \+1 to hit/saves for 1 turn OR curse a foe with \-2 to attacks/checks for 1 turn (CHA save negates). 1st–3rd level spells from Lv 2\.  
 * **Zakharan Elemental Mage (1d4 Concussion \| Specialised Spellcasting \| Cap 7th):** Masters **Flame, Sand, Sea, or Wind** (barred from opposing element) via **Shadowdark roll-to-cast** (\+1 to chosen element; mundane element hazard immunity at Lv 5).  
-* **Ghul Lord (1d4 Concussion \| Specialised Spellcasting \| Cap 7th):** Taboo necromancer (*Complete Sha'ir's Handbook*) using the **Critical & Backlash** casting engine ([`Classes/Evoker-and-Dark-Magist.md`](Classes/Evoker-and-Dark-Magist.md)); commands 1 HD/level desert undead/ghuls with darkvision, paying progressive corruption costs (cadaverous pallor, \-2 reaction with living folk/beasts, \-1 in direct midday sun from Lv 5).  
+* **Ghul Lord (1d4 Concussion \| Specialised Spellcasting \| Cap 7th):** Taboo necromancer (*Complete Sha'ir's Handbook*) using the **Critical & Backlash** casting engine ([`Classes/Book_of_Ruin.md`](Classes/Book_of_Ruin.md)); commands 1 HD/level desert undead/ghuls with darkvision, paying progressive corruption costs (cadaverous pallor, \-2 reaction with living folk/beasts, \-1 in direct midday sun from Lv 5).  
 * *Kit Variants:* **Askar** (city-watch Fighter), **Sa'luk** (freebooter Bandit), **Matrud** (outcast Ranger/Bandit), **Beggar-Thief / Merchant-Rogue** (urban Thieves), **Pragmatist / Ethoist / Moralist** (Cleric orders).
 
 # 7\. Hit Points & Level Advancement
@@ -438,7 +488,7 @@ Eastern / Kara-Tur classes observe **Honor** (dishonorable acts impose \-4 on cl
   * **1d10:** Barbarian, Duelist  
   * **1d8:** Fighter, Cavalier, Samurai, Bushi, Kensai, Sohei, Mamluk, Corsair, Desert Rider, Faris, Ranger, Paladin  
   * **1d6:** Cleric, Druid, Shukenja, Hakima, Kahin, The Open Hand (Monk), Bandit, Yakuza, Bard, Rawun  
-  * **1d4:** Rogue (Thief), Assassin, Ninja, Holy Slayer, Barber, Sage, Magic-User, Wu Jen, Sha'ir, Zakharan Elemental Mage, Ghul Lord, Dark Magist, Defiler, Specialist Wizards  
+  * **1d4:** Rogue (Thief), Assassin, Ninja, Holy Slayer, Barber, Sage, Magic-User, Wu Jen, Sha'ir, Zakharan Elemental Mage, Ghul Lord, Maleficant, Defiler, Specialist Wizards  
 * **Wounds (Uncapped):** Gain **1 Wound per level** across all levels, plus your **highest ability modifier added once** (which may also be Constitution).
 
 ## Odd & Even Level Progression

@@ -20,7 +20,7 @@ Use this page for Monk class features, odd-level automatic progression, and the 
 
 ## Starting Training & Skills
 
-- **Combat:** **Expert** (`+2/3` per level Lv 1–10, `+1/2` Lv 11–20, `+1/3` Lv 21+, cap `+15`).
+- **Combat:** **Expert** (`+2/3` per level, no diminishing returns, max `+13` at 20th level).
 - **Armor & Shields:** None.
 - **Weapons:** Proficient with Monk weapons (*bo/staff, club, dagger, hand axe, javelin, spear, shortsword, crossbow, polearms*).
 - **Skills:**

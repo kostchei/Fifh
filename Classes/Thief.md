@@ -20,7 +20,8 @@ Use this page for Thief class features, sneak attacks, skill expertise, and crit
 - Proficient with simple weapons, hand crossbows, longswords, rapiers, and shortswords.
 - Trained in light armour.
 - Proficient with thieves' tools.
-- Proficient in Move Silently and Hide in Shadows.
+- **Specialised (`+1` / level, may continue advancing beyond 20th level):** Pick Pockets, Open Locks, Find Traps, Remove Traps, Set Traps, Move Silently, Hide in Shadows, and Climb Walls.
+- **Basic (`+1/3` / level):** Runes & Ciphers.
 - Choose one from Athletics or Acrobatics.
 - Choose one from Perception or Investigation.
 - Choose one from Sleight of Hand or Deception.

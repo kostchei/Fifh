@@ -182,16 +182,16 @@ Choose your Patron at **Level 1**. Your Patron defines your thematic spell list,
 | 8 | +8 | +2 | 4th | 5 | 4 | *Even-Level 2d6 Talent Roll* |
 | 9 | +9 | +3 | 5th | 6 | 5 | 5th-level spells, +1 Invocation, Lv 9 Patron Feature |
 | 10 | +10 | +3 | 5th | 6 | 5 | *Even-Level 2d6 Talent Roll*, Saves +1 |
-| 11 | +10 | +3 | 6th | 7 | 6 | 6th-level spells, +1 Invocation |
-| 12 | +11 | +4 | 6th | 7 | 6 | *Even-Level 2d6 Talent Roll* |
-| 13 | +12 | +4 | 7th | 8 | 7 | 7th-level spells, +1 Invocation |
-| 14 | +12 | +4 | 7th | 8 | 7 | *Even-Level 2d6 Talent Roll* |
-| 15 | +13 | +5 | 7th | 9 | 8 | +1 Invocation, Saves +1 |
-| 16 | +14 | +5 | 7th | 9 | 8 | *Even-Level 2d6 Talent Roll* |
-| 17 | +14 | +5 | 7th | 10 | 9 | +1 Invocation |
-| 18 | +15 | +6 | 7th | 10 | 9 | *Even-Level 2d6 Talent Roll* |
-| 19 | +16 | +6 | 7th | 10 | 9 | — |
-| 20 | +16 | +6 | 7th | 10 | 10 | +1 Invocation, Saves +1, Primary Stat Cap 30 |
+| 11 | +11 | +3 | 6th | 7 | 6 | 6th-level spells, +1 Invocation |
+| 12 | +12 | +4 | 6th | 7 | 6 | *Even-Level 2d6 Talent Roll* |
+| 13 | +13 | +4 | 7th | 8 | 7 | 7th-level spells, +1 Invocation |
+| 14 | +14 | +4 | 7th | 8 | 7 | *Even-Level 2d6 Talent Roll* |
+| 15 | +15 | +5 | 7th | 9 | 8 | +1 Invocation, Saves +1 |
+| 16 | +16 | +5 | 7th | 9 | 8 | *Even-Level 2d6 Talent Roll* |
+| 17 | +17 | +5 | 7th | 10 | 9 | +1 Invocation |
+| 18 | +18 | +6 | 7th | 10 | 9 | *Even-Level 2d6 Talent Roll* |
+| 19 | +19 | +6 | 7th | 10 | 9 | — |
+| 20 | +20 | +6 | 7th | 10 | 10 | +1 Invocation, Saves +1, Primary Stat Cap 30 |
 
 ### Even-Level 2d6 Talent Table
 

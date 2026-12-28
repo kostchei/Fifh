@@ -41,7 +41,10 @@
         { id: "character-spells", label: "Character Spells" },
         { id: "spell-tables", label: "Spell Tables" },
         { id: "spell-explanations", label: "Spell Explanations" },
-        { id: "spell-casting", label: "Spell Casting" }
+        { id: "spell-casting", label: "Spell Casting" },
+        { id: "book-of-ruin", label: "Book of Ruin & Lore of Fire" },
+        { id: "book-of-sorcery", label: "Book of Sorcery (Sorcerer)" },
+        { id: "book-of-disciplines", label: "Book of Disciplines (Power Points)" }
       ]
     },
     {
@@ -90,18 +93,12 @@
   const currentFile =
     window.location.pathname.split("/").pop() || "index.html";
 
-  // Restore saved theme
-  const savedTheme = localStorage.getItem("fifed-theme");
-  if (savedTheme === "light") {
-    document.documentElement.setAttribute("data-theme", "light");
-  }
+  // Clear any legacy dark/light theme attribute so the printable white/black style is always active
+  document.documentElement.removeAttribute("data-theme");
 
   function renderSidebar() {
     const sidebar = document.getElementById("sidebar");
     if (!sidebar) return;
-
-    const isLight =
-      document.documentElement.getAttribute("data-theme") === "light";
 
     let html = `
       <div class="sidebar-header">
@@ -109,8 +106,8 @@
           FifEd
           <span>Fantasy RPG Ruleset 0.5</span>
         </a>
-        <button class="theme-btn" id="themeToggle" type="button" title="Toggle light/dark theme">
-          ${isLight ? "Dark" : "Light"}
+        <button class="theme-btn" id="printPageBtn" type="button" title="Print this chapter">
+          Print
         </button>
       </div>
       <nav aria-label="Rulebook navigation">
@@ -137,22 +134,23 @@
     html += `</nav>`;
     sidebar.innerHTML = html;
 
-    const themeBtn = document.getElementById("themeToggle");
-    if (themeBtn) {
-      themeBtn.addEventListener("click", () => {
-        const light =
-          document.documentElement.getAttribute("data-theme") === "light";
-        if (light) {
-          document.documentElement.removeAttribute("data-theme");
-          localStorage.setItem("fifed-theme", "dark");
-          themeBtn.textContent = "Light";
-        } else {
-          document.documentElement.setAttribute("data-theme", "light");
-          localStorage.setItem("fifed-theme", "light");
-          themeBtn.textContent = "Dark";
-        }
+    const printBtn = document.getElementById("printPageBtn");
+    if (printBtn) {
+      printBtn.addEventListener("click", () => {
+        window.print();
       });
     }
+
+    // Automatically expand all collapsible <details> blocks when printing
+    let closedDetails = [];
+    window.addEventListener("beforeprint", () => {
+      closedDetails = Array.from(document.querySelectorAll("details:not([open])"));
+      closedDetails.forEach((el) => el.setAttribute("open", ""));
+    });
+    window.addEventListener("afterprint", () => {
+      closedDetails.forEach((el) => el.removeAttribute("open"));
+      closedDetails = [];
+    });
 
     // Mobile drawer toggle
     const menuBtn = document.getElementById("menuToggle");

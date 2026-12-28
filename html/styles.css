@@ -1,41 +1,24 @@
 :root {
-  --bg: #0f1117;
-  --bg-elevated: #171a23;
-  --bg-sidebar: #13161e;
-  --bg-card: #1b1f2b;
-  --bg-table-stripe: rgba(255, 255, 255, 0.025);
-  --text: #e6e8ef;
-  --text-muted: #9aa3b5;
-  --heading: #f5f0e1;
-  --accent: #c9a25e;
-  --accent-soft: rgba(201, 162, 94, 0.14);
-  --border: #282e3e;
-  --draft-bg: rgba(74, 169, 108, 0.16);
-  --draft-text: #72d697;
-  --stub-bg: rgba(217, 155, 67, 0.15);
-  --stub-text: #ebb463;
+  --bg: #ffffff;
+  --bg-elevated: #f4f4f4;
+  --bg-sidebar: #ffffff;
+  --bg-card: #ffffff;
+  --bg-table-stripe: #f9f9f9;
+  --text: #000000;
+  --text-muted: #333333;
+  --heading: #000000;
+  --accent: #000000;
+  --accent-soft: #efefef;
+  --border: #cccccc;
+  --border-strong: #000000;
+  --draft-bg: #ffffff;
+  --draft-text: #000000;
+  --stub-bg: #f4f4f4;
+  --stub-text: #333333;
   --sidebar-width: 290px;
   --font-serif: "Georgia", "Palatino Linotype", "Book Antiqua", serif;
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
-}
-
-[data-theme="light"] {
-  --bg: #faf7f0;
-  --bg-elevated: #ffffff;
-  --bg-sidebar: #f2ede2;
-  --bg-card: #ffffff;
-  --bg-table-stripe: rgba(0, 0, 0, 0.025);
-  --text: #252830;
-  --text-muted: #5c6370;
-  --heading: #1c1917;
-  --accent: #8c5a18;
-  --accent-soft: rgba(140, 90, 24, 0.1);
-  --border: #ded6c5;
-  --draft-bg: rgba(34, 122, 68, 0.12);
-  --draft-text: #1c6b3a;
-  --stub-bg: rgba(168, 104, 18, 0.12);
-  --stub-text: #8c550a;
 }
 
 * {
@@ -56,8 +39,9 @@ body {
 }
 
 a {
-  color: var(--accent);
-  text-decoration: none;
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 a:hover {
@@ -100,6 +84,11 @@ a:hover {
   font-weight: 700;
   color: var(--heading);
   letter-spacing: 0.02em;
+  text-decoration: none;
+}
+
+.brand:hover {
+  text-decoration: none;
 }
 
 .brand span {
@@ -139,12 +128,13 @@ a:hover {
   color: var(--heading);
   padding: 0.4rem 0.6rem;
   border-radius: 6px;
+  text-decoration: none;
 }
 
 .nav-chapter-link:hover,
 .nav-chapter-link.active {
   background: var(--accent-soft);
-  color: var(--accent);
+  color: var(--heading);
   text-decoration: none;
 }
 
@@ -165,6 +155,7 @@ a:hover {
   color: var(--text-muted);
   padding: 0.2rem 0.45rem;
   border-radius: 4px;
+  text-decoration: none;
 }
 
 .nav-sublist a:hover {
@@ -205,7 +196,7 @@ a:hover {
 }
 
 .page-header {
-  border-bottom: 2px solid var(--border);
+  border-bottom: 2px solid var(--border-strong);
   padding-bottom: 1.25rem;
   margin-bottom: 2rem;
 }
@@ -288,11 +279,13 @@ h4 {
 .badge-draft {
   background: var(--draft-bg);
   color: var(--draft-text);
+  border: 1px solid var(--border-strong);
 }
 
 .badge-stub {
   background: var(--stub-bg);
   color: var(--stub-text);
+  border: 1px dashed var(--text-muted);
 }
 
 /* Callouts & Placeholders */
@@ -382,6 +375,7 @@ th {
   color: var(--heading);
   font-weight: 600;
   white-space: nowrap;
+  border-bottom: 2px solid var(--border-strong);
 }
 
 tbody tr:nth-child(even) {
@@ -427,6 +421,7 @@ code {
   border-radius: 8px;
   font-weight: 600;
   font-size: 0.92rem;
+  text-decoration: none;
 }
 
 .chapter-footer a:hover {
@@ -449,6 +444,63 @@ summary {
   color: var(--heading);
 }
 
+/* 1e PHB-style Class Entries */
+.class-entry {
+  margin: 2rem 0 2.25rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.class-entry:first-of-type {
+  margin-top: 1.25rem;
+}
+
+.class-entry-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin-bottom: 0.4rem;
+}
+
+.class-entry h4 {
+  margin: 0;
+  font-size: 1.2rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--heading);
+}
+
+.class-subclass {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.94rem;
+  color: var(--accent);
+}
+
+.class-meta {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 6px;
+  padding: 0.45rem 0.85rem;
+  margin: 0.45rem 0 1rem;
+}
+
+.class-meta strong {
+  color: var(--text);
+}
+
+.class-entry p {
+  margin: 0 0 0.85rem;
+}
+
+.class-entry p:last-child {
+  margin-bottom: 0;
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .mobile-bar {
@@ -461,11 +513,131 @@ summary {
 
   .sidebar.open {
     transform: translateX(0);
-    box-shadow: 4px 0 24px rgba(0, 0, 0, 0.45);
+    box-shadow: 4px 0 24px rgba(0, 0, 0, 0.18);
   }
 
   .content {
     margin-left: 0;
     padding: 1.5rem 1.25rem 4rem;
+  }
+}
+
+/* Print Styles — Crisp Black-on-White Printable Book */
+@page {
+  margin: 0.75in;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 10.5pt;
+    line-height: 1.45;
+  }
+
+  .sidebar,
+  .mobile-bar,
+  .chapter-footer,
+  .theme-btn {
+    display: none !important;
+  }
+
+  .layout {
+    display: block;
+    min-height: auto;
+  }
+
+  .content {
+    margin-left: 0 !important;
+    max-width: none !important;
+    padding: 0 !important;
+  }
+
+  a {
+    color: #000000 !important;
+    text-decoration: none !important;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .section-head,
+  .class-entry-head {
+    color: #000000 !important;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .callout,
+  .placeholder-box,
+  .card,
+  .class-meta,
+  details,
+  tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .table-wrap {
+    overflow: visible;
+    border: 1px solid #000000;
+    border-radius: 0;
+  }
+
+  table {
+    font-size: 9pt;
+    width: 100%;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+
+  th {
+    background: #f0f0f0 !important;
+    color: #000000 !important;
+    border-bottom: 1.5px solid #000000;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  td {
+    border-bottom: 1px solid #cccccc;
+  }
+
+  tbody tr:nth-child(even) {
+    background: #f9f9f9 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.6rem;
+  }
+
+  .card,
+  .callout,
+  .placeholder-box,
+  .class-meta,
+  details {
+    background: #ffffff !important;
+    border-color: #999999;
+    border-radius: 0;
+  }
+
+  .callout,
+  .class-meta {
+    border-left-color: #000000;
+  }
+
+  code {
+    background: #f4f4f4 !important;
+    color: #000000 !important;
+    border: 1px solid #dddddd;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 }

@@ -48,8 +48,8 @@
         <ul>
           <li><strong>Attack Resolution:</strong> Roll <code>1d20 + Combat Proficiency + STR/DEX modifier + situational modifiers</code> against the target's Armor Class (AC).</li>
           <li><strong>Stat to Hit Only:</strong> STR and DEX modifiers apply to attack rolls only, never to damage rolls.</li>
-          <li><strong>No Bonus Actions:</strong> Each combatant gets Movement, one standard Action, and applicable Reactions (such as Duelist <em>Parry</em>, Monk <em>Deflect Missiles</em>, or Yakuza <em>Ki Grit</em>).</li>
-          <li><strong>Combat Proficiency Tracks:</strong> Fighters/Barbarians/Duelists/Samurai/Bushi/Mamluks/Corsairs/Desert Riders use <strong>Specialised</strong> (+1/lv Lv 1&ndash;10, cap +20); Clerics/Druids/Rangers/Monks/Bandits/Sohei/Faris use <strong>Expert</strong> (+2/3/lv, cap +15); Thieves/Assassins/Bards/Yakuza/Ninja/Barbers use <strong>Skilled</strong> (+1/2/lv, cap +10); Wizards/Sages use <strong>Basic</strong> (+1/3/lv, cap +6).</li>
+          <li><strong>Turn Economy:</strong> Each combatant gets Movement, one standard Action, and applicable Reactions (such as Duelist <em>Parry</em>, Monk <em>Deflect Missiles</em>, or Yakuza <em>Ki Grit</em>).</li>
+          <li><strong>Combat Proficiency Tracks (Linear, Cap at 20th Level):</strong> No diminishing returns on to-hit. Fighters/Barbarians/Duelists/Samurai/Bushi/Mamluks/Corsairs/Desert Riders use <strong>Specialised</strong> (+1/lv, max +20); Clerics/Druids/Rangers/Monks/Bandits/Sohei/Faris use <strong>Expert</strong> (+2/3/lv, max +13); Thieves/Assassins/Bards/Yakuza/Ninja/Barbers use <strong>Skilled</strong> (+1/2/lv, max +10); Wizards/Sorcerers/Warlocks/Sages use <strong>Basic</strong> (+1/3/lv, max +6).</li>
         </ul>
       </section>
 
@@ -82,16 +82,12 @@
         </p>
 
         <h3>Critical Hits</h3>
-        <p>
-          Critical hits represent unusually decisive attacks creating extra damage, tactical openings, lasting injuries,
-          or death spiral pressure.
-        </p>
         <ol>
           <li>Resolve whether the attack hits.</li>
-          <li>Determine whether the hit is critical (default triggers: natural 20, exceeding AC by a threshold, or class/weapon/spell upgrade).</li>
+          <li>Determine whether the hit is critical (natural 20, exceeding AC by a threshold, or a class/weapon/spell trigger).</li>
           <li>Identify the damage type (Slashing, Piercing, Bludgeoning, Fire, Cold, Lightning, Acid, Poison, Psychic, Necrotic, Radiant).</li>
-          <li>Roll or select a critical result from the matching table (backed by <code>Data/criticals.yml</code>).</li>
-          <li>Apply immediate effects and record ongoing conditions, injuries, recovery checks, or death effects.</li>
+          <li>Roll on the matching Critical Hit table for that damage type.</li>
+          <li>Apply immediate effects and record any ongoing conditions, injuries, recovery checks, or death effects.</li>
         </ol>
 
         <div class="table-wrap">
@@ -111,6 +107,18 @@
             </tbody>
           </table>
         </div>
+
+        <h3 id="burning-hazard">Burning (Ablaze) Hazard</h3>
+        <ul>
+          <li><strong>Damage:</strong> A <strong>Burning</strong> (or <strong>Ablaze</strong>) creature or object takes
+            <code>1d4</code> fire damage at the start of each of its turns.</li>
+          <li><strong>Extinguishing:</strong> As an <strong>Action</strong>, a Burning creature can extinguish itself by
+            dropping <strong>Prone</strong> and rolling on the ground (or an adjacent ally can spend an Action to beat
+            out or douse the flames). The hazard also ends automatically if doused with sufficient liquid, submerged in
+            water, or suffocated.</li>
+          <li><strong>Non-Stacking:</strong> Multiple instances of Burning do not stack damage by default; apply only
+            the highest active burning die unless a specific spell or effect states otherwise.</li>
+        </ul>
 
         <h3>Death &amp; Dying</h3>
         <div class="placeholder-box">
